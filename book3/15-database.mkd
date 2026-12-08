@@ -338,7 +338,7 @@ plays for each track.  A simple approach might be to simply add another
 column to the database called `artist` and put the name of the artist
 in the column as follows:
 
-~~~~ {.python}
+~~~~ {.sql}
 DROP TABLE IF EXISTS Track;
 CREATE TABLE Track (title TEXT, plays INTEGER, artist TEXT);
 ~~~~
@@ -765,9 +765,9 @@ cur = conn.cursor()
 handle = open('tracks.csv')
 
 for line in handle:
-    line = line.strip();
+    line = line.strip()
     pieces = line.split(',')
-    if len(pieces) != 6 : continue
+    if len(pieces) < 6 : continue
 
     name = pieces[0]
     artist = pieces[1]
@@ -890,8 +890,8 @@ If SQL supported the notion of arrays, we might try to define this:
 ~~~~ {.sql}
 CREATE TABLE Course (
     id     INTEGER PRIMARY KEY,
-    title  TEXT UNIQUE
-    student_ids ARRAY OF INTEGER;
+    title  TEXT UNIQUE,
+    student_ids ARRAY OF INTEGER
 );
 ~~~~
 
@@ -906,8 +906,8 @@ primary keys into a long string separated by commas.
 ~~~~ {.sql}
 CREATE TABLE Course (
     id     INTEGER PRIMARY KEY,
-    title  TEXT UNIQUE
-    student_ids ARRAY OF INTEGER;
+    title  TEXT UNIQUE,
+    student_ids TEXT
 );
 
 INSERT INTO Course (title, student_ids)

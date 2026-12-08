@@ -417,7 +417,7 @@ allow you to quickly look through a list without writing your own loops:
 >>> print(sum(nums))
 154
 >>> print(sum(nums)/len(nums))
-25
+25.666666666666668
 ~~~~
 
 The `sum()` function only works when the list elements are
@@ -732,7 +732,7 @@ None
 
 >>> t3 = t1 + [3]
 >>> print(t3)
-[1, 2, 3]
+[1, 2, 3, 3]
 >>> t1 is t3
 False
 ~~~~
@@ -906,8 +906,9 @@ of debugging. Here are some common pitfalls and ways to avoid them:
     python search8.py
     Sat
     Traceback (most recent call last):
-      File "search8.py", line 5, in <module>
+      File "search8.py", line 4, in <module>
         if words[0] != 'From' : continue
+           ~~~~~^^^
     IndexError: list index out of range
     ~~~~
 
@@ -945,8 +946,9 @@ of debugging. Here are some common pitfalls and ways to avoid them:
     Debug: ['X-DSPAM-Probability:', '0.0000']
     Debug: []
     Traceback (most recent call last):
-      File "search9.py", line 6, in <module>
+      File "search9.py", line 5, in <module>
         if words[0] != 'From' : continue
+           ~~~~~^^^
     IndexError: list index out of range
     ~~~~
 

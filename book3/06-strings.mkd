@@ -65,7 +65,11 @@ get:
 
 ~~~~ {.python}
 >>> letter = fruit[1.5]
-TypeError: string indices must be integers
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+    letter = fruit[1.5]
+             ~~~~~^^^^^
+TypeError: string indices must be integers, not 'float'
 ~~~~
 
 Getting the length of a string using `len`
@@ -623,8 +627,9 @@ hello there
 print this!
 >
 Traceback (most recent call last):
-  File "copytildone.py", line 3, in <module>
+  File "copytildone2.py", line 3, in <module>
     if line[0] == '#':
+       ~~~~^^^
 IndexError: string index out of range
 ~~~~
 

@@ -194,7 +194,7 @@ When using the Python interpreter, you must leave a blank line at the end of a b
 ... print('Done')
   File "<stdin>", line 3
     print('Done')
-        ^
+    ^^^^^
 SyntaxError: invalid syntax
 ~~~~
 
@@ -463,6 +463,8 @@ False
 >>> x >= 2 and (x/y) > 2
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
+    x >= 2 and (x/y) > 2
+                ~^~
 ZeroDivisionError: division by zero
 >>>
 ~~~~
@@ -490,6 +492,8 @@ False
 >>> x >= 2 and (x/y) > 2 and y != 0
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
+    x >= 2 and (x/y) > 2 and y != 0
+                ~^~
 ZeroDivisionError: division by zero
 >>>
 ~~~~
@@ -532,7 +536,6 @@ and we are used to ignoring them.
 >>>  y = 6
   File "<stdin>", line 1
     y = 6
-    ^
 IndentationError: unexpected indent
 ~~~~
 

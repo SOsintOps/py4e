@@ -72,7 +72,7 @@ corresponding values:
 
 ~~~~ {.python}
 >>> print(eng2sp['two'])
-'dos'
+dos
 ~~~~
 
 The key `'two'` always maps to the value "dos" so the order
@@ -85,6 +85,10 @@ If the key isn't in the dictionary, you get an exception:
 
 ~~~~ {.python}
 >>> print(eng2sp['four'])
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+    print(eng2sp['four'])
+          ~~~~~~^^^^^^^^
 KeyError: 'four'
 ~~~~
 

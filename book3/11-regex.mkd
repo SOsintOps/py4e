@@ -587,9 +587,9 @@ If you know what module you want to use, you can use the
 ~~~~ {.python}
 >>> import re
 >>> dir(re)
-[.. 'compile', 'copy_reg', 'error', 'escape', 'findall',
-'finditer', 'match', 'purge', 'search', 'split', 'sre_compile',
-'sre_parse', 'sub', 'subn', 'sys', 'template']
+[.. 'compile', 'copyreg', 'enum', 'error', 'escape', 'findall',
+'finditer', 'fullmatch', 'functools', 'match', 'prefixmatch',
+'purge', 'search', 'split', 'sub', 'subn']
 ~~~~
 
 You can also get a small amount of documentation on a particular method
@@ -601,7 +601,7 @@ Help on function search in module re:
 
 search(pattern, string, flags=0)
     Scan through string looking for a match to the pattern, returning
-    a match object, or None if no match was found.
+    a Match object, or None if no match was found.
 >>>
 ~~~~
 

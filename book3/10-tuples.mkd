@@ -48,7 +48,7 @@ comma:
 ~~~~ {.python}
 >>> t1 = ('a',)
 >>> type(t1)
-<type 'tuple'>
+<class 'tuple'>
 ~~~~
 
 Without the comma Python treats `('a')` as an expression with a string
@@ -57,7 +57,7 @@ in parentheses that evaluates to a string:
 ~~~~ {.python}
 >>> t2 = ('a')
 >>> type(t2)
-<type 'str'>
+<class 'str'>
 ~~~~
 
 Another way to construct a tuple is the built-in function
@@ -94,7 +94,7 @@ element:
 ~~~~ {.python}
 >>> t = ('a', 'b', 'c', 'd', 'e')
 >>> print(t[0])
-'a'
+a
 ~~~~
 
 And the slice operator selects a range of elements.
@@ -119,7 +119,11 @@ error:
 
 ~~~~ {.python}
 >>> t[0] = 'A'
-TypeError: object doesn't support item assignment
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+    t[0] = 'A'
+    ~^^^
+TypeError: 'tuple' object does not support item assignment
 ~~~~
 
 You can't modify the elements of a tuple, but you can replace one tuple
@@ -295,7 +299,11 @@ right must be the same:
 
 ~~~~ {.python}
 >>> a, b = 1, 2, 3
-ValueError: too many values to unpack
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+    a, b = 1, 2, 3
+    ^^^^
+ValueError: too many values to unpack (expected 2, got 3)
 ~~~~
 
 More generally, the right side can be any kind of sequence (string,
