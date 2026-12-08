@@ -18,7 +18,6 @@ the characters one at a time with the bracket operator:
 ~~~~
 
 \index{index}
-\index{}
 
 The second statement extracts the character at index position 1 from the
 `fruit` variable and assigns it to the `letter`
@@ -59,7 +58,6 @@ index, but the value of the index has to be an integer. Otherwise you
 get:
 
 \index{index}
-\index{}
 \index{exception!TypeError}
 \index{TypeError}
 
@@ -685,7 +683,6 @@ index
 :   An integer value used to select an item in a sequence, such as a
     character in a string.
 \index{index}
-\index{}
 
 item
 :   One of the values in a sequence.
