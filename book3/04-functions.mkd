@@ -725,7 +725,7 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `temperatura.py`.
 
-2.  Definisci una funzione `fahrenheit_da_celsius(celsius)` che restituisca con `return` il valore di `celsius * 9 / 5 + 32`.
+2.  Definisci una funzione `celsius_to_fahrenheit(celsius)` che restituisca con `return` il valore di `celsius * 9 / 5 + 32`.
 
 3.  Chiama la funzione tre volte, con 0, 37 e 100 gradi, e stampa ogni risultato. Scrivi le tre chiamate una dopo l'altra: i cicli, che ripetono le istruzioni al posto tuo, arrivano nel Capitolo 5.
 
@@ -740,17 +740,17 @@ Facciamolo assieme
 ~~~~ {.python}
 import random
 
-def fahrenheit_da_celsius(celsius):
+def celsius_to_fahrenheit(celsius):
     return celsius * 9 / 5 + 32
 
-print(fahrenheit_da_celsius(0))
-print(fahrenheit_da_celsius(37))
-print(fahrenheit_da_celsius(100))
+print(celsius_to_fahrenheit(0))
+print(celsius_to_fahrenheit(37))
+print(celsius_to_fahrenheit(100))
 
-celsius_casuale = random.randint(-10, 40)
-fahrenheit_casuale = fahrenheit_da_celsius(celsius_casuale)
-print("Temperatura casuale: " + str(celsius_casuale) + " gradi C")
-print("In Fahrenheit: " + str(fahrenheit_casuale) + " gradi F")
+random_celsius = random.randint(-10, 40)
+random_fahrenheit = celsius_to_fahrenheit(random_celsius)
+print("Temperatura casuale: " + str(random_celsius) + " gradi C")
+print("In Fahrenheit: " + str(random_fahrenheit) + " gradi F")
 ~~~~
 
 Quando lo esegui, stampa ad esempio:
@@ -769,22 +769,22 @@ Le prime tre righe sono sempre uguali. Le ultime due cambiano a ogni esecuzione,
 Prova da solo
 -------------
 
-**Consegna:** Scrivi due funzioni produttive. La prima, `e_pari(n)` ("è pari", senza accento), restituisce `True` se `n` è pari e `False` altrimenti. La seconda, `area_cerchio(raggio)`, restituisce l'area di un cerchio, cioè pi greco per il quadrato del raggio. Per pi greco puoi usare `3.14159`, oppure `math.pi`, che hai visto in questo capitolo. Chiama ogni funzione un paio di volte con valori diversi, per controllare che funzioni.
+**Consegna:** Scrivi due funzioni produttive. La prima, `is_even(n)` (in inglese "è pari"), restituisce `True` se `n` è pari e `False` altrimenti. La seconda, `circle_area(radius)`, restituisce l'area di un cerchio, cioè pi greco per il quadrato del raggio. Per pi greco puoi usare `3.14159`, oppure `math.pi`, che hai visto in questo capitolo. Chiama ogni funzione un paio di volte con valori diversi, per controllare che funzioni.
 
 **Una possibile soluzione:**
 
 ~~~~ {.python}
-def e_pari(n):
+def is_even(n):
     return n % 2 == 0
 
-def area_cerchio(raggio):
-    pi_greco = 3.14159
-    return pi_greco * raggio ** 2
+def circle_area(radius):
+    pi = 3.14159
+    return pi * radius ** 2
 
-print(e_pari(4))
-print(e_pari(7))
-print(area_cerchio(2))
-print(area_cerchio(5))
+print(is_even(4))
+print(is_even(7))
+print(circle_area(2))
+print(circle_area(5))
 ~~~~
 
 Se salvi il programma in `funzioni.py` e lo esegui, stampa:

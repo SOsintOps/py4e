@@ -707,13 +707,13 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `secolo.py`.
 
-2.  Chiedi il nome all'utente con `input()` e memorizzalo in una variabile `nome`.
+2.  Chiedi il nome all'utente con `input()` e memorizzalo in una variabile `name`.
 
-3.  Chiedi l'età con `input()`. Metti la chiamata a `input()` dentro `int(...)`, così la risposta viene subito convertita in un numero intero, e memorizza il risultato in una variabile `eta`. Il nome è senza accento, come consiglia la nota sui nomi delle variabili in questo capitolo.
+3.  Chiedi l'età con `input()`. Metti la chiamata a `input()` dentro `int(...)`, così la risposta viene subito convertita in un numero intero, e memorizza il risultato in una variabile `age`.
 
-4.  Calcola quanti anni mancano ai 100 con `100 - eta` e memorizza il risultato in `anni_al_secolo`.
+4.  Calcola quanti anni mancano ai 100 con `100 - age` e memorizza il risultato in `years_to_century`.
 
-5.  Supponi che l'anno corrente sia il 2026 e calcola l'anno in cui l'utente compirà 100 anni: somma `anni_al_secolo` all'anno corrente.
+5.  Supponi che l'anno corrente sia il 2026 e calcola l'anno in cui l'utente compirà 100 anni: somma `years_to_century` all'anno corrente.
 
 6.  Stampa un saluto e poi l'anno, unendo testo e valori con l'operatore `+`. Per unire un numero a una stringa devi prima trasformare il numero in una stringa con la funzione `str()`: ad esempio `str(2096)` restituisce la stringa `'2096'`. Vedrai meglio la funzione `str()` nel Capitolo 4.
 
@@ -722,13 +722,13 @@ Facciamolo assieme
 **Il programma finito:**
 
 ~~~~ {.python}
-nome = input("Come ti chiami? ")
-eta = int(input("Quanti anni hai? "))
-anni_al_secolo = 100 - eta
-anno_corrente = 2026
-anno_del_secolo = anno_corrente + anni_al_secolo
-print("Ciao " + nome + "!")
-print("Compirai 100 anni nel " + str(anno_del_secolo) + ".")
+name = input("Come ti chiami? ")
+age = int(input("Quanti anni hai? "))
+years_to_century = 100 - age
+current_year = 2026
+century_year = current_year + years_to_century
+print("Ciao " + name + "!")
+print("Compirai 100 anni nel " + str(century_year) + ".")
 ~~~~
 
 Quando lo esegui e rispondi `Alex` e `30`, stampa:

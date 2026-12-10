@@ -587,7 +587,7 @@ Facciamolo assieme
 
 2.  Chiedi un voto con `input()` e convertilo in un intero con `int()`.
 
-3.  Con una condizione concatenata assegna un giudizio a una variabile `giudizio`: `"ottimo"` da 28 in su, `"buono"` da 24 a 27, `"sufficiente"` da 18 a 23, `"insufficiente"` sotto il 18.
+3.  Con una condizione concatenata assegna un giudizio a una variabile `rating`: `"ottimo"` da 28 in su, `"buono"` da 24 a 27, `"sufficiente"` da 18 a 23, `"insufficiente"` sotto il 18.
 
 4.  Stampa il giudizio.
 
@@ -604,7 +604,7 @@ $ python giudizio.py
 Inserisci un voto da 0 a 30: abc
 Traceback (most recent call last):
   File "giudizio.py", line 1, in <module>
-    voto = int(input("Inserisci un voto da 0 a 30: "))
+    grade = int(input("Inserisci un voto da 0 a 30: "))
 ValueError: invalid literal for int() with base 10: 'abc'
 ~~~~
 
@@ -614,16 +614,16 @@ Il traceback dice che il problema è alla riga 1 (`line 1`): `int()` non riesce 
 
 ~~~~ {.python}
 try:
-    voto = int(input("Inserisci un voto da 0 a 30: "))
-    if voto >= 28:
-        giudizio = "ottimo"
-    elif voto >= 24:
-        giudizio = "buono"
-    elif voto >= 18:
-        giudizio = "sufficiente"
+    grade = int(input("Inserisci un voto da 0 a 30: "))
+    if grade >= 28:
+        rating = "ottimo"
+    elif grade >= 24:
+        rating = "buono"
+    elif grade >= 18:
+        rating = "sufficiente"
     else:
-        giudizio = "insufficiente"
-    print("Giudizio: " + giudizio)
+        rating = "insufficiente"
+    print("Giudizio: " + rating)
 except:
     print("Devi inserire un numero intero.")
 ~~~~
@@ -647,18 +647,18 @@ Prova da solo
 **Una possibile soluzione:**
 
 ~~~~ {.python}
-numero = int(input("Inserisci un numero intero: "))
-if numero > 0:
-    segno = "positivo"
-elif numero < 0:
-    segno = "negativo"
+number = int(input("Inserisci un numero intero: "))
+if number > 0:
+    sign = "positivo"
+elif number < 0:
+    sign = "negativo"
 else:
-    segno = "zero"
-if numero % 2 == 0:
-    parita = "pari"
+    sign = "zero"
+if number % 2 == 0:
+    parity = "pari"
 else:
-    parita = "dispari"
-print(str(numero) + " è " + segno + " e " + parita)
+    parity = "dispari"
+print(str(number) + " è " + sign + " e " + parity)
 ~~~~
 
 Se salvi il programma in `pari_dispari.py` e lo esegui con `-4`, stampa:

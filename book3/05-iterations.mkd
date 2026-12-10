@@ -404,13 +404,13 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `conta_positivi.py`.
 
-2.  Inizializza un contatore: `conteggio = 0`.
+2.  Inizializza un contatore: `count = 0`.
 
-3.  Scrivi un ciclo `while True:` che a ogni iterazione chieda con `input()` un numero o la parola `fine`. Memorizza la risposta in una variabile `riga`.
+3.  Scrivi un ciclo `while True:` che a ogni iterazione chieda con `input()` un numero o la parola `fine`. Memorizza la risposta in una variabile `line`.
 
 4.  Se l'utente digita `fine`, esci dal ciclo con `break`.
 
-5.  Altrimenti converti `riga` in un intero con `int()`. Se il numero non è positivo, usa `continue` per passare all'iterazione successiva senza contarlo.
+5.  Altrimenti converti `line` in un intero con `int()`. Se il numero non è positivo, usa `continue` per passare all'iterazione successiva senza contarlo.
 
 6.  Se il numero è positivo, aumenta il contatore di uno.
 
@@ -421,16 +421,16 @@ Facciamolo assieme
 **Il programma finito:**
 
 ~~~~ {.python}
-conteggio = 0
+count = 0
 while True:
-    riga = input("Inserisci un numero positivo (o 'fine' per finire): ")
-    if riga == "fine":
+    line = input("Inserisci un numero positivo (o 'fine' per finire): ")
+    if line == "fine":
         break
-    numero = int(riga)
-    if numero <= 0:
+    number = int(line)
+    if number <= 0:
         continue
-    conteggio = conteggio + 1
-print("Numeri positivi inseriti:", conteggio)
+    count = count + 1
+print("Numeri positivi inseriti:", count)
 ~~~~
 
 Quando lo esegui e inserisci `5`, `-2`, `7` e poi `fine`, stampa:
@@ -454,21 +454,21 @@ Prova da solo
 **Una possibile soluzione:**
 
 ~~~~ {.python}
-conteggio = 0
-somma = 0
-massimo = None
+count = 0
+total = 0
+largest = None
 while True:
-    riga = input("Inserisci un numero (o 'fatto' per finire): ")
-    if riga == "fatto":
+    line = input("Inserisci un numero (o 'fatto' per finire): ")
+    if line == "fatto":
         break
-    numero = float(riga)
-    conteggio = conteggio + 1
-    somma = somma + numero
-    if massimo is None or numero > massimo:
-        massimo = numero
-print("Quanti numeri:", conteggio)
-print("Somma:", somma)
-print("Il più grande:", massimo)
+    number = float(line)
+    count = count + 1
+    total = total + number
+    if largest is None or number > largest:
+        largest = number
+print("Quanti numeri:", count)
+print("Somma:", total)
+print("Il più grande:", largest)
 ~~~~
 
 Se salvi il programma in `numeri.py` e lo esegui con `4`, `10`, `2` e poi `fatto`, stampa:
