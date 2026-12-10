@@ -945,8 +945,8 @@ cur.execute('INSERT INTO Libro (titolo, anno) VALUES (?, ?)',
 conn.commit()
 
 cur.execute('SELECT titolo, anno FROM Libro ORDER BY anno')
-for riga in cur:
-    print(riga)
+for row in cur:
+    print(row)
 
 cur.execute('DELETE FROM Libro')
 conn.commit()
@@ -988,18 +988,18 @@ cur.execute('''CREATE TABLE Studente (
 
 cur.execute("INSERT INTO Classe (nome) VALUES ('3A')")
 cur.execute("SELECT id FROM Classe WHERE nome = '3A'")
-classe_id = cur.fetchone()[0]
+class_id = cur.fetchone()[0]
 
 cur.execute('INSERT INTO Studente (nome, classe_id) VALUES (?, ?)',
-            ('Anna', classe_id))
+            ('Anna', class_id))
 cur.execute('INSERT INTO Studente (nome, classe_id) VALUES (?, ?)',
-            ('Marco', classe_id))
+            ('Marco', class_id))
 conn.commit()
 
 cur.execute('''SELECT Studente.nome, Classe.nome
     FROM Studente JOIN Classe ON Studente.classe_id = Classe.id''')
-for riga in cur:
-    print(riga)
+for row in cur:
+    print(row)
 
 conn.close()
 ~~~~

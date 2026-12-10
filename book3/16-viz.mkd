@@ -355,13 +355,13 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `parole.py`.
 
-2.  Memorizza alcune frasi in una variabile `testo`. Per scrivere una stringa su più righe usa le virgolette triple, come hai visto nel Capitolo 13 (e nei comandi SQL su più righe del Capitolo 15).
+2.  Memorizza alcune frasi in una variabile `text`. Per scrivere una stringa su più righe usa le virgolette triple, come hai visto nel Capitolo 13 (e nei comandi SQL su più righe del Capitolo 15).
 
-3.  Trasforma il testo in minuscolo con `lower()`. Togli la punteggiatura con il metodo `replace`: ad esempio `parole.replace('.', '')` restituisce una copia della stringa senza i punti. Poi dividi il testo in parole con `split()`.
+3.  Trasforma il testo in minuscolo con `lower()`. Togli la punteggiatura con il metodo `replace`: ad esempio `words.replace('.', '')` restituisce una copia della stringa senza i punti. Poi dividi il testo in parole con `split()`.
 
-4.  Costruisci un dizionario `conteggio` che conta quante volte compare ogni parola, con `conteggio.get(parola, 0) + 1`.
+4.  Costruisci un dizionario `counts` che conta quante volte compare ogni parola, con `counts.get(word, 0) + 1`.
 
-5.  Ordina le parole per frequenza, come nella sezione "Le parole più comuni" del Capitolo 10: costruisci una lista di tuple `(volte, parola)`, con il conteggio come primo elemento, e ordinala con `sort(reverse=True)`.
+5.  Ordina le parole per frequenza, come nella sezione "Le parole più comuni" del Capitolo 10: costruisci una lista di tuple `(count, word)`, con il conteggio come primo elemento, e ordinala con `sort(reverse=True)`.
 
 6.  Stampa il numero totale di parole, il numero di parole distinte e le tre parole più frequenti.
 
@@ -370,29 +370,29 @@ Facciamolo assieme
 **Il programma finito:**
 
 ~~~~ {.python}
-testo = """Python è un linguaggio semplice. Python è anche potente.
+text = """Python è un linguaggio semplice. Python è anche potente.
 Imparare Python apre molte porte: con Python puoi fare automazione,
 analisi dei dati e molto altro."""
 
-parole = testo.lower()
-for segno in [',', '.', ':']:
-    parole = parole.replace(segno, '')
-parole = parole.split()
+words = text.lower()
+for mark in [',', '.', ':']:
+    words = words.replace(mark, '')
+words = words.split()
 
-conteggio = dict()
-for parola in parole:
-    conteggio[parola] = conteggio.get(parola, 0) + 1
+counts = dict()
+for word in words:
+    counts[word] = counts.get(word, 0) + 1
 
-classifica = list()
-for parola, volte in list(conteggio.items()):
-    classifica.append((volte, parola))
-classifica.sort(reverse=True)
+ranking = list()
+for word, count in list(counts.items()):
+    ranking.append((count, word))
+ranking.sort(reverse=True)
 
-print('Parole totali:', len(parole))
-print('Parole distinte:', len(conteggio))
+print('Parole totali:', len(words))
+print('Parole distinte:', len(counts))
 print('Le 3 parole più frequenti:')
-for volte, parola in classifica[:3]:
-    print(' ', parola, '->', volte)
+for count, word in ranking[:3]:
+    print(' ', word, '->', count)
 ~~~~
 
 Quando lo esegui, stampa:
@@ -412,7 +412,7 @@ Le parole sono 25, ma quelle distinte sono 21, perché `python` compare quattro 
 Prova da solo
 -------------
 
-**Consegna:** Il programma `geoload.py` di questo capitolo usa il database come cache: prima di chiamare l'API di geocodifica controlla se ha già i dati di una località. Prova la stessa idea con un dizionario usato come cache. Scrivi una funzione `calcola_quadrato(numero)` che prima controlla se il numero è già nella cache: se c'è, restituisce subito il suo quadrato senza ricalcolarlo; altrimenti lo calcola, lo memorizza nella cache e lo restituisce. Chiama la funzione su una lista di numeri con qualche ripetizione e stampa, per ogni numero, se il risultato era già nella cache o è stato calcolato. Alla fine stampa quanti valori distinti sono stati calcolati davvero.
+**Consegna:** Il programma `geoload.py` di questo capitolo usa il database come cache: prima di chiamare l'API di geocodifica controlla se ha già i dati di una località. Prova la stessa idea con un dizionario usato come cache. Scrivi una funzione `compute_square(number)` che prima controlla se il numero è già nella cache: se c'è, restituisce subito il suo quadrato senza ricalcolarlo; altrimenti lo calcola, lo memorizza nella cache e lo restituisce. Chiama la funzione su una lista di numeri con qualche ripetizione e stampa, per ogni numero, se il risultato era già nella cache o è stato calcolato. Alla fine stampa quanti valori distinti sono stati calcolati davvero.
 
 **Una possibile soluzione:**
 
@@ -421,19 +421,19 @@ import time
 
 cache = dict()
 
-def calcola_quadrato(numero):
-    if numero in cache:
-        print(numero, '-> trovato in cache:', cache[numero])
-        return cache[numero]
+def compute_square(number):
+    if number in cache:
+        print(number, '-> trovato in cache:', cache[number])
+        return cache[number]
     time.sleep(0.2)
-    risultato = numero ** 2
-    cache[numero] = risultato
-    print(numero, '-> calcolato ora:', risultato)
-    return risultato
+    result = number ** 2
+    cache[number] = result
+    print(number, '-> calcolato ora:', result)
+    return result
 
-numeri = [3, 5, 3, 8, 5, 3]
-for n in numeri:
-    calcola_quadrato(n)
+numbers = [3, 5, 3, 8, 5, 3]
+for n in numbers:
+    compute_square(n)
 
 print('Valori distinti calcolati:', len(cache))
 ~~~~
