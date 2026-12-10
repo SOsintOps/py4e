@@ -504,34 +504,34 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `conta_lettere.py`.
 
-2.  Memorizza una parola in una variabile `parola`, ad esempio `'programmazione'`.
+2.  Memorizza una parola in una variabile `word`, ad esempio `'programmazione'`.
 
-3.  Crea un dizionario vuoto `conteggio` con `dict()`.
+3.  Crea un dizionario vuoto `counts` con `dict()`.
 
-4.  Scorri la parola lettera per lettera con un ciclo `for`. Per ogni lettera aggiorna il conteggio con `conteggio[lettera] = conteggio.get(lettera, 0) + 1`: se la lettera non è ancora nel dizionario, `get` restituisce 0.
+4.  Scorri la parola lettera per lettera con un ciclo `for`. Per ogni lettera aggiorna il conteggio con `counts[letter] = counts.get(letter, 0) + 1`: se la lettera non è ancora nel dizionario, `get` restituisce 0.
 
 5.  Stampa la parola, poi ogni lettera con il suo conteggio, scorrendo il dizionario con un ciclo `for`.
 
-6.  Chiedi all'utente una lettera con `input()` e memorizzala in una variabile `cercata`. Poi stampa quante volte compare, con `conteggio.get(cercata, 0)`.
+6.  Chiedi all'utente una lettera con `input()` e memorizzala in una variabile `target`. Poi stampa quante volte compare, con `counts.get(target, 0)`.
 
 7.  Esegui il programma con `python conta_lettere.py` (su Linux e macOS spesso `python3 conta_lettere.py`) e, quando ti chiede una lettera, digita `x`.
 
 **Il programma finito:**
 
 ~~~~ {.python}
-parola = 'programmazione'
+word = 'programmazione'
 
-conteggio = dict()
-for lettera in parola:
-    conteggio[lettera] = conteggio.get(lettera, 0) + 1
+counts = dict()
+for letter in word:
+    counts[letter] = counts.get(letter, 0) + 1
 
-print('Parola:', parola)
-for lettera in conteggio:
-    print(lettera, '->', conteggio[lettera])
+print('Parola:', word)
+for letter in counts:
+    print(letter, '->', counts[letter])
 
-cercata = input('Quale lettera cerchi? ')
-volte = conteggio.get(cercata, 0)
-print('La lettera', cercata, 'compare', volte, 'volte')
+target = input('Quale lettera cerchi? ')
+times = counts.get(target, 0)
+print('La lettera', target, 'compare', times, 'volte')
 ~~~~
 
 Quando lo esegui e digiti `x`, stampa:
@@ -553,7 +553,7 @@ Quale lettera cerchi? x
 La lettera x compare 0 volte
 ~~~~
 
-Le lettere compaiono nell'ordine in cui sono state inserite nel dizionario, cioè nell'ordine in cui compaiono per la prima volta nella parola. La `x` non è nel dizionario, quindi `get` restituisce il valore predefinito 0. Con `conteggio[cercata]` al posto di `get`, Python avrebbe segnalato un `KeyError`, come hai visto all'inizio di questo capitolo.
+Le lettere compaiono nell'ordine in cui sono state inserite nel dizionario, cioè nell'ordine in cui compaiono per la prima volta nella parola. La `x` non è nel dizionario, quindi `get` restituisce il valore predefinito 0. Con `counts[target]` al posto di `get`, Python avrebbe segnalato un `KeyError`, come hai visto all'inizio di questo capitolo.
 
 Prova da solo
 -------------
@@ -561,8 +561,8 @@ Prova da solo
 **Consegna:** Hai un dizionario con i prezzi in euro di alcuni articoli e una lista di articoli da comprare:
 
 ~~~~ {.python}
-prezzi = {'pane': 2, 'latte': 1, 'uova': 3, 'pasta': 1}
-da_comprare = ['pane', 'uova', 'formaggio']
+prices = {'pane': 2, 'latte': 1, 'uova': 3, 'pasta': 1}
+to_buy = ['pane', 'uova', 'formaggio']
 ~~~~
 
 Scrivi un programma che stampi il prezzo di ogni articolo della lista, o dica che non lo trova, e poi calcoli il totale degli articoli trovati. Usa l'operatore `in` per sapere se un articolo è nel dizionario e il metodo `get` per il totale.
@@ -570,21 +570,21 @@ Scrivi un programma che stampi il prezzo di ogni articolo della lista, o dica ch
 **Una possibile soluzione:**
 
 ~~~~ {.python}
-prezzi = {'pane': 2, 'latte': 1, 'uova': 3, 'pasta': 1}
+prices = {'pane': 2, 'latte': 1, 'uova': 3, 'pasta': 1}
 
-da_comprare = ['pane', 'uova', 'formaggio']
+to_buy = ['pane', 'uova', 'formaggio']
 
-for articolo in da_comprare:
-    if articolo in prezzi:
-        print(articolo, '->', prezzi[articolo], 'euro')
+for item in to_buy:
+    if item in prices:
+        print(item, '->', prices[item], 'euro')
     else:
-        print(articolo, '-> prezzo non trovato')
+        print(item, '-> prezzo non trovato')
 
-totale = 0
-for articolo in da_comprare:
-    totale = totale + prezzi.get(articolo, 0)
+total = 0
+for item in to_buy:
+    total = total + prices.get(item, 0)
 
-print('Totale articoli trovati:', totale, 'euro')
+print('Totale articoli trovati:', total, 'euro')
 ~~~~
 
 Se salvi il programma in `prezzi.py` e lo esegui, stampa:

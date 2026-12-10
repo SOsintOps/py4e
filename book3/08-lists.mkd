@@ -945,13 +945,13 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `spesa.py`.
 
-2.  Crea una lista `spesa` con tre articoli: `'pane'`, `'latte'` e `'uova'`.
+2.  Crea una lista `shopping` con tre articoli: `'pane'`, `'latte'` e `'uova'`.
 
 3.  Aggiungi in fondo alla lista due articoli, `'mele'` e `'pasta'`, con `append`, poi stampa la lista.
 
 4.  Togli `'latte'` con `remove`. Ricorda che `remove` cerca l'elemento per valore, non per indice.
 
-5.  Ordina la lista con `sort` e stampala di nuovo. `sort` modifica la lista e restituisce `None`: scrivi `spesa.sort()`, non `spesa = spesa.sort()`.
+5.  Ordina la lista con `sort` e stampala di nuovo. `sort` modifica la lista e restituisce `None`: scrivi `shopping.sort()`, non `shopping = shopping.sort()`.
 
 6.  Stampa il numero di articoli con `len`.
 
@@ -960,16 +960,16 @@ Facciamolo assieme
 **Il programma finito:**
 
 ~~~~ {.python}
-spesa = ['pane', 'latte', 'uova']
+shopping = ['pane', 'latte', 'uova']
 
-spesa.append('mele')
-spesa.append('pasta')
-print('Dopo le aggiunte:', spesa)
+shopping.append('mele')
+shopping.append('pasta')
+print('Dopo le aggiunte:', shopping)
 
-spesa.remove('latte')
-spesa.sort()
-print('Lista aggiornata:', spesa)
-print('Numero di articoli:', len(spesa))
+shopping.remove('latte')
+shopping.sort()
+print('Lista aggiornata:', shopping)
+print('Numero di articoli:', len(shopping))
 ~~~~
 
 Quando lo esegui, stampa:
@@ -989,7 +989,7 @@ Prova da solo
 **Consegna:** Hai le temperature di una settimana in una lista:
 
 ~~~~ {.python}
-temperature = [18, 22, 25, 19, 30, 27, 21]
+temperatures = [18, 22, 25, 19, 30, 27, 21]
 ~~~~
 
 Scrivi un programma che metta in una nuova lista le temperature che superano una soglia, ad esempio 23 gradi, e stampi quella lista e quante temperature contiene. Poi calcola la media della settimana con le funzioni `sum` e `len`, come nella sezione "Liste e funzioni", e stampala.
@@ -997,19 +997,19 @@ Scrivi un programma che metta in una nuova lista le temperature che superano una
 **Una possibile soluzione:**
 
 ~~~~ {.python}
-temperature = [18, 22, 25, 19, 30, 27, 21]
+temperatures = [18, 22, 25, 19, 30, 27, 21]
 
-soglia = 23
-sopra_soglia = list()
-for valore in temperature:
-    if valore > soglia:
-        sopra_soglia.append(valore)
+threshold = 23
+above_threshold = list()
+for value in temperatures:
+    if value > threshold:
+        above_threshold.append(value)
 
-media = sum(temperature) / len(temperature)
+average = sum(temperatures) / len(temperatures)
 
-print('Temperature sopra', soglia, 'gradi:', sopra_soglia)
-print('Quante:', len(sopra_soglia))
-print('Media della settimana:', media)
+print('Temperature sopra', threshold, 'gradi:', above_threshold)
+print('Quante:', len(above_threshold))
+print('Media della settimana:', average)
 ~~~~
 
 Se salvi il programma in `temperature.py` e lo esegui, stampa:

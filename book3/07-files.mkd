@@ -474,13 +474,13 @@ Facciamolo assieme
 
 2.  Crea un file chiamato `cerca_parola.py`.
 
-3.  Memorizza il nome del file in una variabile `nome_file`. Poi apri il file con `open` dentro un blocco `try`. Nel blocco `except` stampa un messaggio e termina il programma con `exit()`, come fa `search7.py` in questo capitolo.
+3.  Memorizza il nome del file in una variabile `fname`. Poi apri il file con `open` dentro un blocco `try`. Nel blocco `except` stampa un messaggio e termina il programma con `exit()`, come fa `search7.py` in questo capitolo.
 
-4.  Scegli la parola da cercare, scritta in minuscolo, ad esempio `"java"`, e memorizzala in una variabile `parola`.
+4.  Scegli la parola da cercare, scritta in minuscolo, ad esempio `"java"`, e memorizzala in una variabile `word`.
 
-5.  Prepara due contatori che partono da zero: `righe_totali` e `righe_con_parola`.
+5.  Prepara due contatori che partono da zero: `total_lines` e `lines_with_word`.
 
-6.  Scorri il file riga per riga con un ciclo `for`. Per ogni riga aumenta di uno `righe_totali`. Se la parola è contenuta nella riga convertita in minuscolo con `lower()`, aumenta di uno anche `righe_con_parola`. Così conti anche le righe in cui la parola è scritta `Java` o `JAVA`.
+6.  Scorri il file riga per riga con un ciclo `for`. Per ogni riga aumenta di uno `total_lines`. Se la parola è contenuta nella riga convertita in minuscolo con `lower()`, aumenta di uno anche `lines_with_word`. Così conti anche le righe in cui la parola è scritta `Java` o `JAVA`.
 
 7.  Dopo il ciclo, stampa i due contatori.
 
@@ -489,23 +489,23 @@ Facciamolo assieme
 **Il programma finito:**
 
 ~~~~ {.python}
-nome_file = "mbox-short.txt"
+fname = "mbox-short.txt"
 try:
-    file_testo = open(nome_file)
+    fhand = open(fname)
 except:
-    print("Impossibile aprire il file", nome_file)
+    print("Impossibile aprire il file", fname)
     exit()
 
-parola = "java"
-righe_totali = 0
-righe_con_parola = 0
-for riga in file_testo:
-    righe_totali = righe_totali + 1
-    if parola in riga.lower():
-        righe_con_parola = righe_con_parola + 1
+word = "java"
+total_lines = 0
+lines_with_word = 0
+for line in fhand:
+    total_lines = total_lines + 1
+    if word in line.lower():
+        lines_with_word = lines_with_word + 1
 
-print("Righe totali:", righe_totali)
-print("Righe che contengono '" + parola + "':", righe_con_parola)
+print("Righe totali:", total_lines)
+print("Righe che contengono '" + word + "':", lines_with_word)
 ~~~~
 
 Quando lo esegui, stampa:
@@ -531,24 +531,24 @@ Prova da solo
 **Una possibile soluzione:**
 
 ~~~~ {.python}
-nome_file = input("Nome del file da leggere: ")
+fname = input("Nome del file da leggere: ")
 try:
-    file_testo = open(nome_file)
+    fhand = open(fname)
 except:
-    print("Il file", nome_file, "non esiste.")
+    print("Il file", fname, "non esiste.")
     exit()
 
-parola_cercata = input("Parola da cercare: ").lower()
-righe_trovate = 0
-for riga in file_testo:
-    if parola_cercata in riga.lower():
-        righe_trovate = righe_trovate + 1
+search_word = input("Parola da cercare: ").lower()
+found_lines = 0
+for line in fhand:
+    if search_word in line.lower():
+        found_lines = found_lines + 1
 
-uscita = open("risultato.txt", "w")
-uscita.write("File analizzato: " + nome_file + "\n")
-uscita.write("Parola cercata: " + parola_cercata + "\n")
-uscita.write("Righe che la contengono: " + str(righe_trovate) + "\n")
-uscita.close()
+fout = open("risultato.txt", "w")
+fout.write("File analizzato: " + fname + "\n")
+fout.write("Parola cercata: " + search_word + "\n")
+fout.write("Righe che la contengono: " + str(found_lines) + "\n")
+fout.close()
 print("Risultato scritto in risultato.txt")
 ~~~~
 

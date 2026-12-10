@@ -626,31 +626,31 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `spezza_data.py`.
 
-2.  Memorizza la stringa `"24/11/2026"` in una variabile `data`.
+2.  Memorizza la stringa `"24/11/2026"` in una variabile `date`.
 
 3.  Conta a mano le posizioni dei caratteri, ricordando che il primo carattere ha indice 0: il giorno occupa le posizioni 0 e 1, la prima barra la 2, il mese la 3 e la 4, la seconda barra la 5, l'anno le posizioni dalla 6 alla 9.
 
-4.  Con le slice (`data[inizio:fine]`) ricava `giorno`, `mese` e `anno`. La slice comprende il carattere in posizione `inizio` ma non quello in posizione `fine`: per il giorno ti serve quindi `data[0:2]`.
+4.  Con le slice (`date[start:end]`) ricava `day`, `month` e `year`. La slice comprende il carattere in posizione `start` ma non quello in posizione `end`: per il giorno ti serve quindi `date[0:2]`.
 
 5.  Stampa i tre pezzi, uno per riga.
 
-6.  Usa `data.find("/")` per trovare la posizione della prima barra e stampala.
+6.  Usa `date.find("/")` per trovare la posizione della prima barra e stampala.
 
 7.  Esegui il programma con `python spezza_data.py` (su Linux e macOS spesso `python3 spezza_data.py`).
 
 **Il programma finito:**
 
 ~~~~ {.python}
-data = "24/11/2026"
-giorno = data[0:2]
-mese = data[3:5]
-anno = data[6:10]
-print("Giorno:", giorno)
-print("Mese:", mese)
-print("Anno:", anno)
+date = "24/11/2026"
+day = date[0:2]
+month = date[3:5]
+year = date[6:10]
+print("Giorno:", day)
+print("Mese:", month)
+print("Anno:", year)
 
-posizione = data.find("/")
-print("La prima barra è alla posizione", posizione)
+position = date.find("/")
+print("La prima barra è alla posizione", position)
 ~~~~
 
 Quando lo esegui, stampa:
@@ -673,18 +673,18 @@ Prova da solo
 **Una possibile soluzione:**
 
 ~~~~ {.python}
-parola = input("Scrivi una parola: ")
-parola = parola.lower()
-e_palindroma = True
+word = input("Scrivi una parola: ")
+word = word.lower()
+is_palindrome = True
 i = 0
-while i < len(parola):
-    if parola[i] != parola[len(parola) - 1 - i]:
-        e_palindroma = False
+while i < len(word):
+    if word[i] != word[len(word) - 1 - i]:
+        is_palindrome = False
     i = i + 1
-if e_palindroma:
-    print(parola, "è palindroma")
+if is_palindrome:
+    print(word, "è palindroma")
 else:
-    print(parola, "non è palindroma")
+    print(word, "non è palindroma")
 ~~~~
 
 Se salvi il programma in `palindroma.py` e lo esegui due volte, prima con `Anna` e poi con `Python`, stampa:
@@ -698,4 +698,4 @@ Scrivi una parola: Python
 python non è palindroma
 ~~~~
 
-L'indice `len(parola) - 1 - i` conta dalla fine della parola: quando `i` vale 0 indica l'ultimo carattere, quando vale 1 il penultimo. Il programma stampa la parola in minuscolo perché, dopo `parola = parola.lower()`, la variabile `parola` contiene la versione in minuscolo.
+L'indice `len(word) - 1 - i` conta dalla fine della parola: quando `i` vale 0 indica l'ultimo carattere, quando vale 1 il penultimo. Il programma stampa la parola in minuscolo perché, dopo `word = word.lower()`, la variabile `word` contiene la versione in minuscolo.

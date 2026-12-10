@@ -570,11 +570,11 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `voti.py`.
 
-2.  Definisci una funzione `minimo_e_massimo(numeri)` che restituisca `min(numeri), max(numeri)`. I due valori sono separati da una virgola, quindi Python li mette insieme in una tupla, come in `t = 'a', 'b', 'c', 'd', 'e'` all'inizio di questo capitolo.
+2.  Definisci una funzione `min_and_max(numbers)` che restituisca `min(numbers), max(numbers)`. I due valori sono separati da una virgola, quindi Python li mette insieme in una tupla, come in `t = 'a', 'b', 'c', 'd', 'e'` all'inizio di questo capitolo.
 
-3.  Crea una lista `voti`, ad esempio `[7, 9, 6, 8, 10, 5]`.
+3.  Crea una lista `grades`, ad esempio `[7, 9, 6, 8, 10, 5]`.
 
-4.  Chiama la funzione e assegna il risultato a due variabili con un'assegnazione di tupla: `piccolo, grande = minimo_e_massimo(voti)`.
+4.  Chiama la funzione e assegna il risultato a due variabili con un'assegnazione di tupla: `smallest, largest = min_and_max(grades)`.
 
 5.  Stampa le due variabili, ognuna su una riga.
 
@@ -585,15 +585,15 @@ Facciamolo assieme
 **Il programma finito:**
 
 ~~~~ {.python}
-def minimo_e_massimo(numeri):
-    return min(numeri), max(numeri)
+def min_and_max(numbers):
+    return min(numbers), max(numbers)
 
-voti = [7, 9, 6, 8, 10, 5]
+grades = [7, 9, 6, 8, 10, 5]
 
-piccolo, grande = minimo_e_massimo(voti)
-print('Voto più basso:', piccolo)
-print('Voto più alto:', grande)
-print('Coppia completa:', minimo_e_massimo(voti))
+smallest, largest = min_and_max(grades)
+print('Voto più basso:', smallest)
+print('Voto più alto:', largest)
+print('Coppia completa:', min_and_max(grades))
 ~~~~
 
 Quando lo esegui, stampa:
@@ -610,30 +610,30 @@ Nell'ultima riga `print` stampa la tupla così com'è, tra parentesi tonde.
 Prova da solo
 -------------
 
-**Consegna:** Hai una lista di tuple `(nome, punteggio)`:
+**Consegna:** Hai una lista di tuple `(name, score)`:
 
 ~~~~ {.python}
-punteggi = [('Anna', 82), ('Marco', 95), ('Lucia', 78)]
+scores = [('Anna', 82), ('Marco', 95), ('Lucia', 78)]
 ~~~~
 
-Scrivi un programma che ordini i concorrenti dal punteggio più alto al più basso, stampi la classifica e poi il nome del primo classificato. Ricorda che `sort` confronta le tuple a partire dal primo elemento: costruisci una nuova lista di tuple con il punteggio al primo posto, `(punteggio, nome)`, come nella sezione "Assegnazione multipla con i dizionari", e ordinala con `reverse=True`.
+Scrivi un programma che ordini i concorrenti dal punteggio più alto al più basso, stampi la classifica e poi il nome del primo classificato. Ricorda che `sort` confronta le tuple a partire dal primo elemento: costruisci una nuova lista di tuple con il punteggio al primo posto, `(score, name)`, come nella sezione "Assegnazione multipla con i dizionari", e ordinala con `reverse=True`.
 
 **Una possibile soluzione:**
 
 ~~~~ {.python}
-punteggi = [('Anna', 82), ('Marco', 95), ('Lucia', 78)]
+scores = [('Anna', 82), ('Marco', 95), ('Lucia', 78)]
 
-classifica = list()
-for nome, punti in punteggi:
-    classifica.append((punti, nome))
+ranking = list()
+for name, score in scores:
+    ranking.append((score, name))
 
-classifica.sort(reverse=True)
+ranking.sort(reverse=True)
 
 print('Classifica:')
-for punti, nome in classifica:
-    print(nome, '->', punti)
+for score, name in ranking:
+    print(name, '->', score)
 
-print('Primo classificato:', classifica[0][1])
+print('Primo classificato:', ranking[0][1])
 ~~~~
 
 Se salvi il programma in `classifica.py` e lo esegui, stampa:
@@ -647,4 +647,4 @@ Lucia -> 78
 Primo classificato: Marco
 ~~~~
 
-Dopo l'ordinamento ogni tupla è `(punti, nome)`, quindi il nome del primo classificato è `classifica[0][1]`: il secondo elemento della prima tupla.
+Dopo l'ordinamento ogni tupla è `(score, name)`, quindi il nome del primo classificato è `ranking[0][1]`: il secondo elemento della prima tupla.
