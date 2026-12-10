@@ -228,11 +228,11 @@ Facciamolo assieme
 
 2.  Importa la libreria con `import xml.etree.ElementTree as ET`.
 
-3.  Scrivi in una variabile `dati` una stringa XML con l'elemento di primo livello `rubrica`, che contiene due elementi `contatto`. Ogni `contatto` contiene un elemento `nome` e un elemento `telefono`. Come in `xml1.py`, metti la stringa tra tre virgolette singole (`'''`), così può occupare più righe.
+3.  Scrivi in una variabile `data` una stringa XML con l'elemento di primo livello `rubrica`, che contiene due elementi `contatto`. Ogni `contatto` contiene un elemento `nome` e un elemento `telefono`. Come in `xml1.py`, metti la stringa tra tre virgolette singole (`'''`), così può occupare più righe.
 
-4.  Converti la stringa in un albero con `ET.fromstring()` e memorizzalo in una variabile `albero`.
+4.  Converti la stringa in un albero con `ET.fromstring()` e memorizzalo in una variabile `tree`.
 
-5.  Chiama `albero.findall('contatto')` per ottenere la lista dei contatti e stampa quanti sono con `len()`.
+5.  Chiama `tree.findall('contatto')` per ottenere la lista dei contatti e stampa quanti sono con `len()`.
 
 6.  Scorri la lista con un ciclo `for`. Per ogni contatto prendi il testo del nome con `find('nome').text` e quello del telefono con `find('telefono').text`, poi stampali.
 
@@ -243,7 +243,7 @@ Facciamolo assieme
 ~~~~ {.python}
 import xml.etree.ElementTree as ET
 
-dati = '''
+data = '''
 <rubrica>
   <contatto>
     <nome>Anna</nome>
@@ -255,13 +255,13 @@ dati = '''
   </contatto>
 </rubrica>'''
 
-albero = ET.fromstring(dati)
-contatti = albero.findall('contatto')
-print('Numero di contatti:', len(contatti))
-for contatto in contatti:
-    nome = contatto.find('nome').text
-    telefono = contatto.find('telefono').text
-    print(nome, '->', telefono)
+tree = ET.fromstring(data)
+contacts = tree.findall('contatto')
+print('Numero di contatti:', len(contacts))
+for contact in contacts:
+    name = contact.find('nome').text
+    phone = contact.find('telefono').text
+    print(name, '->', phone)
 ~~~~
 
 Quando lo esegui, stampa:
@@ -285,20 +285,20 @@ Prova da solo
 ~~~~ {.python}
 import json
 
-dati = '''
+data = '''
 [
   {"titolo": "Il nome della rosa", "anno": 1980},
   {"titolo": "Se questo è un uomo", "anno": 1947},
   {"titolo": "Il visconte dimezzato", "anno": 1952}
 ]'''
 
-libri = json.loads(dati)
-print('Numero di libri:', len(libri))
-somma_anni = 0
-for libro in libri:
-    print(libro['titolo'], '-', libro['anno'])
-    somma_anni += libro['anno']
-print('Anno medio di pubblicazione:', round(somma_anni / len(libri)))
+books = json.loads(data)
+print('Numero di libri:', len(books))
+year_total = 0
+for book in books:
+    print(book['titolo'], '-', book['anno'])
+    year_total += book['anno']
+print('Anno medio di pubblicazione:', round(year_total / len(books)))
 ~~~~
 
 Se salvi il programma in `libri_json.py` e lo esegui, stampa:
@@ -312,4 +312,4 @@ Il visconte dimezzato - 1952
 Anno medio di pubblicazione: 1960
 ~~~~
 
-`json.loads()` restituisce una lista di dizionari, quindi ogni `libro` è un dizionario e `libro['anno']` è già un intero: puoi sommarlo senza convertirlo. Prima dell'arrotondamento la media è circa `1959.67`; `round` la arrotonda all'intero più vicino, `1960`.
+`json.loads()` restituisce una lista di dizionari, quindi ogni `book` è un dizionario e `book['anno']` è già un intero: puoi sommarlo senza convertirlo. Prima dell'arrotondamento la media è circa `1959.67`; `round` la arrotonda all'intero più vicino, `1960`.

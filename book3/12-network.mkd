@@ -463,13 +463,13 @@ Facciamolo assieme
 
 2.  Importa `urllib.request`.
 
-3.  Apri `http://data.pr4e.org/romeo.txt` con `urllib.request.urlopen()` e memorizza il risultato in una variabile `file_remoto`.
+3.  Apri `http://data.pr4e.org/romeo.txt` con `urllib.request.urlopen()` e memorizza il risultato in una variabile `fhand`.
 
-4.  Inizializza tre contatori a zero: `righe`, `parole` e `caratteri`.
+4.  Inizializza tre contatori a zero: `lines`, `words` e `chars`.
 
-5.  Scorri `file_remoto` riga per riga con un ciclo `for`, come faresti con un file locale. Ogni riga arriva come oggetto bytes: convertila in una stringa con il metodo `decode()` e memorizzala in una variabile `testo`.
+5.  Scorri `fhand` riga per riga con un ciclo `for`, come faresti con un file locale. Ogni riga arriva come oggetto bytes: convertila in una stringa con il metodo `decode()` e memorizzala in una variabile `text`.
 
-6.  A ogni riga aumenta `righe` di uno, `parole` del numero di parole della riga (`len(testo.split())`) e `caratteri` della lunghezza della riga (`len(testo)`). Puoi usare l'operatore `+=`, che hai visto nel Capitolo 9.
+6.  A ogni riga aumenta `lines` di uno, `words` del numero di parole della riga (`len(text.split())`) e `chars` della lunghezza della riga (`len(text)`). Puoi usare l'operatore `+=`, che hai visto nel Capitolo 9.
 
 7.  Dopo il ciclo, stampa i tre totali.
 
@@ -481,19 +481,19 @@ Facciamolo assieme
 import urllib.request
 
 url = 'http://data.pr4e.org/romeo.txt'
-file_remoto = urllib.request.urlopen(url)
-righe = 0
-parole = 0
-caratteri = 0
-for riga in file_remoto:
-    testo = riga.decode()
-    righe += 1
-    parole += len(testo.split())
-    caratteri += len(testo)
+fhand = urllib.request.urlopen(url)
+lines = 0
+words = 0
+chars = 0
+for line in fhand:
+    text = line.decode()
+    lines += 1
+    words += len(text.split())
+    chars += len(text)
 
-print('Righe:', righe)
-print('Parole:', parole)
-print('Caratteri:', caratteri)
+print('Righe:', lines)
+print('Parole:', words)
+print('Caratteri:', chars)
 ~~~~
 
 Quando lo esegui, stampa:
@@ -517,19 +517,19 @@ Prova da solo
 ~~~~ {.python}
 import urllib.request, ssl, re
 
-contesto = ssl.create_default_context()
-contesto.check_hostname = False
-contesto.verify_mode = ssl.CERT_NONE
+ctx = ssl.create_default_context()
+ctx.check_hostname = False
+ctx.verify_mode = ssl.CERT_NONE
 
 url = input('Inserisci un URL: ')
-pagina = urllib.request.urlopen(url, context=contesto)
-html = pagina.read().decode()
+page = urllib.request.urlopen(url, context=ctx)
+html = page.read().decode()
 
-tutti = re.findall(r'href="[^"]+"', html)
-assoluti = re.findall(r'href="http[s]?://[^"]+"', html)
-print('Link trovati:', len(tutti))
-print('Assoluti (http/https):', len(assoluti))
-print('Relativi o interni:', len(tutti) - len(assoluti))
+all_links = re.findall(r'href="[^"]+"', html)
+absolute = re.findall(r'href="http[s]?://[^"]+"', html)
+print('Link trovati:', len(all_links))
+print('Assoluti (http/https):', len(absolute))
+print('Relativi o interni:', len(all_links) - len(absolute))
 ~~~~
 
 Se salvi il programma in `conta_link.py` e lo esegui con l'URL `http://py4e-data.dr-chuck.net/`, stampa:

@@ -470,13 +470,13 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `estrai_cap.py`.
 
-2.  Importa il modulo `re` e crea una lista `indirizzi` con quattro indirizzi come stringhe: tre con il CAP e uno senza.
+2.  Importa il modulo `re` e crea una lista `addresses` con quattro indirizzi come stringhe: tre con il CAP e uno senza.
 
 3.  Scrivi l'espressione regolare `\b[0-9][0-9][0-9][0-9][0-9]\b`. Ogni `[0-9]` corrisponde a una cifra, quindi cinque `[0-9]` di seguito corrispondono a cinque cifre. `\b` corrisponde all'inizio o alla fine di una parola: così l'espressione non prende cinque cifre in mezzo a un numero più lungo. Scrivi l'espressione come stringa raw, con la `r` davanti.
 
-4.  Scorri la lista con un ciclo `for`. Per ogni indirizzo chiama `re.findall()` con l'espressione regolare e memorizza la lista restituita in una variabile `cap`.
+4.  Scorri la lista con un ciclo `for`. Per ogni indirizzo chiama `re.findall()` con l'espressione regolare e memorizza la lista restituita in una variabile `postcodes`.
 
-5.  Se la lista `cap` contiene almeno un elemento (`len(cap) > 0`), stampa l'indirizzo e il CAP trovato, cioè `cap[0]`. Altrimenti stampa che non è stato trovato nessun CAP.
+5.  Se la lista `postcodes` contiene almeno un elemento (`len(postcodes) > 0`), stampa l'indirizzo e il CAP trovato, cioè `postcodes[0]`. Altrimenti stampa che non è stato trovato nessun CAP.
 
 6.  Esegui il programma con `python estrai_cap.py` (su Linux e macOS spesso `python3 estrai_cap.py`).
 
@@ -485,19 +485,19 @@ Facciamolo assieme
 ~~~~ {.python}
 import re
 
-indirizzi = [
+addresses = [
     "Via Roma 12, 20100 Milano",
     "Piazza Garibaldi 3, 40121 Bologna",
     "Corso Italia, Napoli (senza CAP)",
     "Viale Europa 8, 00144 Roma",
 ]
 
-for indirizzo in indirizzi:
-    cap = re.findall(r'\b[0-9][0-9][0-9][0-9][0-9]\b', indirizzo)
-    if len(cap) > 0:
-        print(indirizzo, '->', cap[0])
+for address in addresses:
+    postcodes = re.findall(r'\b[0-9][0-9][0-9][0-9][0-9]\b', address)
+    if len(postcodes) > 0:
+        print(address, '->', postcodes[0])
     else:
-        print(indirizzo, '-> nessun CAP trovato')
+        print(address, '-> nessun CAP trovato')
 ~~~~
 
 Quando lo esegui, stampa:
@@ -522,18 +522,18 @@ Prova da solo
 ~~~~ {.python}
 import re
 
-testo = 'Oggi #python è bellissimo. Sto imparando #regex '
-testo = testo + 'con #python4e. Qualche hashtag si ripete: '
-testo = testo + '#python è ovunque, anche #programmazione conta.'
+text = 'Oggi #python è bellissimo. Sto imparando #regex '
+text = text + 'con #python4e. Qualche hashtag si ripete: '
+text = text + '#python è ovunque, anche #programmazione conta.'
 
-hashtag = re.findall(r'#[a-zA-Z0-9]+', testo)
-distinti = []
-for parola in hashtag:
-    if parola not in distinti:
-        distinti.append(parola)
-distinti.sort()
-print('Hashtag trovati:', len(hashtag))
-print('Hashtag distinti:', distinti)
+hashtags = re.findall(r'#[a-zA-Z0-9]+', text)
+unique = []
+for word in hashtags:
+    if word not in unique:
+        unique.append(word)
+unique.sort()
+print('Hashtag trovati:', len(hashtags))
+print('Hashtag distinti:', unique)
 ~~~~
 
 Se salvi il programma in `hashtag.py` e lo esegui, stampa:
