@@ -36,27 +36,27 @@ Esegui il programma `geoload.py`. Il programma leggerà le righe di input di `wh
 Ecco un esempio di esecuzione quando nel database ci sono già alcuni dati:
 
 ~~~~
-Found in database AGH University of Science and Technology
+Già nel database AGH University of Science and Technology
 
-Found in database Academy of Fine Arts Warsaw Poland
+Già nel database Academy of Fine Arts Warsaw Poland
 
-Found in database American University in Cairo
+Già nel database American University in Cairo
 
-Found in database Arizona State University
+Già nel database Arizona State University
 
-Found in database Athens Information Technology
+Già nel database Athens Information Technology
 
-Retrieving https://py4e-data.dr-chuck.net/
+Recupero di https://py4e-data.dr-chuck.net/
    opengeo?q=BITS+Pilani
-Retrieved 794 characters {"type":"FeatureColl
+Recuperati 794 caratteri {"type":"FeatureColl
 
-Retrieving https://py4e-data.dr-chuck.net/
+Recupero di https://py4e-data.dr-chuck.net/
    opengeo?q=Babcock+University
-Retrieved 760 characters {"type":"FeatureColl
+Recuperati 760 caratteri {"type":"FeatureColl
 
-Retrieving https://py4e-data.dr-chuck.net/
+Recupero di https://py4e-data.dr-chuck.net/
    opengeo?q=Banaras+Hindu+University
-Retrieved 866 characters {"type":"FeatureColl
+Recuperati 866 caratteri {"type":"FeatureColl
 ...
 ~~~~
 
@@ -72,8 +72,8 @@ Ecco un'esecuzione del programma `geodump.py`:
 AGH University of Science and Technology 50.0657583 19.9192221
 Academy of Fine Arts in Warsaw 52.2394966 21.0156931
 Ahmet Yesevi 40.8682556 29.3083772
-3 records written to where.js
-Open where.html to view the data in a browser
+3 righe scritte in where.js
+Apri where.html in un browser per vedere i dati
 ~~~~
 
 Il file `where.html` contiene HTML e JavaScript per visualizzare una mappa OpenStreetMap. Per sapere cosa visualizzare, legge i dati più recenti in `where.js`. Ecco il formato del file `where.js`:
