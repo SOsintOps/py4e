@@ -725,7 +725,7 @@ Facciamolo assieme
 
 1.  Crea un file chiamato `temperatura.py`.
 
-2.  Definisci una funzione `celsius_to_fahrenheit(celsius)` che restituisca con `return` il valore di `celsius * 9 / 5 + 32`.
+2.  Definisci una funzione `fahrenheit_from_celsius(celsius)` che restituisca con `return` il valore di `celsius * 9 / 5 + 32`.
 
 3.  Chiama la funzione tre volte, con 0, 37 e 100 gradi, e stampa ogni risultato. Scrivi le tre chiamate una dopo l'altra: i cicli, che ripetono le istruzioni al posto tuo, arrivano nel Capitolo 5.
 
@@ -740,15 +740,15 @@ Facciamolo assieme
 ~~~~ {.python}
 import random
 
-def celsius_to_fahrenheit(celsius):
+def fahrenheit_from_celsius(celsius):
     return celsius * 9 / 5 + 32
 
-print(celsius_to_fahrenheit(0))
-print(celsius_to_fahrenheit(37))
-print(celsius_to_fahrenheit(100))
+print(fahrenheit_from_celsius(0))
+print(fahrenheit_from_celsius(37))
+print(fahrenheit_from_celsius(100))
 
 random_celsius = random.randint(-10, 40)
-random_fahrenheit = celsius_to_fahrenheit(random_celsius)
+random_fahrenheit = fahrenheit_from_celsius(random_celsius)
 print("Temperatura casuale: " + str(random_celsius) + " gradi C")
 print("In Fahrenheit: " + str(random_fahrenheit) + " gradi F")
 ~~~~
