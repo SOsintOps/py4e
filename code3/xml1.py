@@ -2,7 +2,7 @@ import xml.etree.ElementTree as ET
 
 data = '''
 <person>
-  <name>Stefano</name>
+  <name>Chuck</name>
   <phone type="intl">
     +1 734 303 4456
   </phone>

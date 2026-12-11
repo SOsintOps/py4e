@@ -5,7 +5,7 @@ input = '''
   <users>
     <user x="2">
       <id>001</id>
-      <name>Stefano</name>
+      <name>Chuck</name>
     </user>
     <user x="7">
       <id>009</id>

@@ -4,7 +4,7 @@ data = '''
 [
   { "id" : "001",
     "x" : "2",
-    "name" : "Stefano"
+    "name" : "Chuck"
   } ,
   { "id" : "009",
     "x" : "7",

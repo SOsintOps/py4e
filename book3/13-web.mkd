@@ -13,7 +13,7 @@ XML somiglia molto a HTML, ma è più strutturato. Ecco un esempio di documento 
 
 ~~~~ {.xml}
 <person>
-  <name>Stefano</name>
+  <name>Chuck</name>
   <phone type="intl">
     +1 734 303 4456
   </phone>
@@ -43,7 +43,7 @@ Le triple virgolette singole (`'''`), così come le triple virgolette doppie (`"
 La chiamata a `fromstring` converte la stringa che rappresenta l'XML in un "albero" di elementi XML. Una volta che l'XML è in forma di albero, abbiamo una serie di metodi che possiamo chiamare per estrarre parti dei dati dalla stringa XML. Il metodo `find` cerca nell'albero XML e recupera l'elemento che corrisponde al tag indicato.
 
 ~~~~
-Name: Stefano
+Name: Chuck
 Attr: yes
 ~~~~
 
@@ -63,7 +63,7 @@ Il metodo `findall` recupera una lista Python di sottoalberi che rappresentano l
 
 ~~~~
 User count: 2
-Name Stefano
+Name Chuck
 Id 001
 Attribute 2
 Name Mattia
@@ -81,7 +81,7 @@ input = '''
   <users>
     <user x="2">
       <id>001</id>
-      <name>Stefano</name>
+      <name>Chuck</name>
     </user>
     <user x="7">
       <id>009</id>
@@ -118,7 +118,7 @@ Ecco una codifica JSON più o meno equivalente al semplice XML visto sopra:
 
 ~~~~ {.json}
 {
-  "name" : "Stefano",
+  "name" : "Chuck",
   "phone" : {
     "type" : "intl",
     "number" : "+1 734 303 4456"
@@ -150,7 +150,7 @@ L'output di questo programma è identico a quello della versione XML vista sopra
 
 ~~~~
 User count: 2
-Name Stefano
+Name Chuck
 Id 001
 Attribute 2
 Name Mattia
