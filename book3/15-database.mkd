@@ -28,10 +28,10 @@ Quando guardi un database per la prima volta, sembra un foglio di calcolo con pi
 
 Nelle descrizioni tecniche dei database relazionali i concetti di tabella, riga e colonna si chiamano, in modo più formale, rispettivamente *relazione*, *tupla* e *attributo*. In questo capitolo useremo i termini meno formali.
 
-Database Browser for SQLite
----------------------------
+DB Browser for SQLite
+---------------------
 
-Anche se questo capitolo si concentrerà sull'uso di Python per lavorare con i dati contenuti nei file di database SQLite, molte operazioni si possono fare più comodamente con un software chiamato *Database Browser for SQLite*, disponibile gratuitamente all'indirizzo:
+Anche se questo capitolo si concentrerà sull'uso di Python per lavorare con i dati contenuti nei file di database SQLite, molte operazioni si possono fare più comodamente con un software chiamato *DB Browser for SQLite*, disponibile gratuitamente all'indirizzo:
 
 <http://sqlitebrowser.org/>
 
@@ -850,7 +850,7 @@ Puoi costruire un semplice database con una sola tabella per soddisfare le esige
 Debug
 ---------
 
-Quando sviluppi un programma Python che si connette a un database SQLite, uno schema comune è eseguire il programma Python e controllare i risultati con il Database Browser for SQLite. Il browser ti permette di verificare rapidamente se il programma funziona correttamente.
+Quando sviluppi un programma Python che si connette a un database SQLite, uno schema comune è eseguire il programma Python e controllare i risultati con il DB Browser for SQLite. Il browser ti permette di verificare rapidamente se il programma funziona correttamente.
 
 Devi fare attenzione, perché SQLite fa in modo che due programmi non modifichino gli stessi dati allo stesso tempo. Ad esempio, se apri un database nel browser, fai una modifica e non hai ancora premuto il pulsante "salva" del browser, il browser "blocca" il file di database e impedisce a qualsiasi altro programma di accedervi. In particolare, il tuo programma Python non potrà accedere al file se è bloccato.
 
