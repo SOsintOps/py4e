@@ -249,12 +249,12 @@ Second Page</a>.
 Possiamo costruire un'espressione regolare ben formata che individui ed estragga i valori dei link dal testo qui sopra, in questo modo:
 
 ~~~~
-href="http[s]?://.+?"
+href="http[s]?://.*?"
 ~~~~
 
-L'espressione regolare cerca le stringhe che iniziano con `href="http://` o `href="https://`, seguite da uno o più caratteri (`.+?`) e poi da un'altra virgoletta doppia. Il punto interrogativo di `[s]?` indica di cercare la stringa `http` seguita da zero o una `s`.
+L'espressione regolare cerca le stringhe che iniziano con `href="http://` o `href="https://`, seguite da zero o più caratteri (`.*?`) e poi da un'altra virgoletta doppia. Il punto interrogativo di `[s]?` indica di cercare la stringa `http` seguita da zero o una `s`.
 
-Il punto interrogativo aggiunto a `.+?` indica che la corrispondenza va cercata in modo *non avido* (non-greedy) invece che in modo *avido* (greedy). Una corrispondenza non avida cerca la stringa corrispondente *più corta* possibile, mentre una corrispondenza avida cerca quella *più lunga* possibile.
+Il punto interrogativo aggiunto a `.*?` indica che la corrispondenza va cercata in modo *non avido* (non-greedy) invece che in modo *avido* (greedy). Una corrispondenza non avida cerca la stringa corrispondente *più corta* possibile, mentre una corrispondenza avida cerca quella *più lunga* possibile.
 
 \index{avido}
 \index{non avido}
