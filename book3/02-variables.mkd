@@ -731,13 +731,13 @@ print("Ciao " + name + "!")
 print("Compirai 100 anni nel " + str(century_year) + ".")
 ~~~~
 
-Quando lo esegui e rispondi `Alex` e `30`, stampa:
+Quando lo esegui e rispondi `Gaia` e `30`, stampa:
 
 ~~~~
 $ python secolo.py
-Come ti chiami? Alex
+Come ti chiami? Gaia
 Quanti anni hai? 30
-Ciao Alex!
+Ciao Gaia!
 Compirai 100 anni nel 2096.
 ~~~~
 

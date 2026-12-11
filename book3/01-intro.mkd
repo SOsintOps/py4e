@@ -644,7 +644,7 @@ Python indica la riga del problema (`line 2`) e, con il segno `^`, il punto in c
 **Il programma finito:**
 
 ~~~~ {.python}
-print("Mi chiamo Alex")
+print("Mi chiamo Marco")
 print("Il mio passatempo preferito è leggere")
 print("Sto imparando Python per automatizzare compiti noiosi")
 ~~~~
@@ -653,7 +653,7 @@ Quando lo esegui, stampa:
 
 ~~~~
 $ python biglietto.py
-Mi chiamo Alex
+Mi chiamo Marco
 Il mio passatempo preferito è leggere
 Sto imparando Python per automatizzare compiti noiosi
 ~~~~
