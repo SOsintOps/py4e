@@ -11,9 +11,9 @@ class CricketFan(PartyAnimal):
       self.party()
       print(self.name,"points",self.points)
 
-s = PartyAnimal("Sally")
+s = PartyAnimal("Marta")
 s.party()
-j = CricketFan("Jim")
+j = CricketFan("Marco")
 j.party()
 j.six()
 print(dir(j))

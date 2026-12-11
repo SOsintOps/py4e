@@ -9,9 +9,9 @@ class PartyAnimal:
      self.x = self.x + 1
      print(self.name,'party count',self.x)
 
-s = PartyAnimal('Sally')
+s = PartyAnimal('Marta')
 s.party()
-j = PartyAnimal('Jim')
+j = PartyAnimal('Marco')
 
 j.party()
 s.party()

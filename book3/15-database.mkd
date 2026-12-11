@@ -991,7 +991,7 @@ cur.execute("SELECT id FROM Class WHERE name = '3A'")
 class_id = cur.fetchone()[0]
 
 cur.execute('INSERT INTO Student (name, class_id) VALUES (?, ?)',
-            ('Anna', class_id))
+            ('Gaia', class_id))
 cur.execute('INSERT INTO Student (name, class_id) VALUES (?, ?)',
             ('Marco', class_id))
 conn.commit()
@@ -1008,7 +1008,7 @@ Se salvi il programma in `scuola.py` e lo esegui, stampa:
 
 ~~~~
 $ python scuola.py
-('Anna', '3A')
+('Gaia', '3A')
 ('Marco', '3A')
 ~~~~
 
