@@ -478,9 +478,9 @@ Facciamolo assieme
 
 4.  Scegli la parola da cercare, scritta in minuscolo, ad esempio `"java"`, e memorizzala in una variabile `word`.
 
-5.  Prepara due contatori che partono da zero: `total_lines` e `lines_with_word`.
+5.  Prepara due contatori che partono da zero: `total_lines` e `word_lines`.
 
-6.  Scorri il file riga per riga con un ciclo `for`. Per ogni riga aumenta di uno `total_lines`. Se la parola è contenuta nella riga convertita in minuscolo con `lower()`, aumenta di uno anche `lines_with_word`. Così conti anche le righe in cui la parola è scritta `Java` o `JAVA`.
+6.  Scorri il file riga per riga con un ciclo `for`. Per ogni riga aumenta di uno `total_lines`. Se la parola è contenuta nella riga convertita in minuscolo con `lower()`, aumenta di uno anche `word_lines`. Così conti anche le righe in cui la parola è scritta `Java` o `JAVA`.
 
 7.  Dopo il ciclo, stampa i due contatori.
 
@@ -498,14 +498,14 @@ except:
 
 word = "java"
 total_lines = 0
-lines_with_word = 0
+word_lines = 0
 for line in fhand:
     total_lines = total_lines + 1
     if word in line.lower():
-        lines_with_word = lines_with_word + 1
+        word_lines = word_lines + 1
 
 print("Righe totali:", total_lines)
-print("Righe che contengono '" + word + "':", lines_with_word)
+print("Righe che contengono '" + word + "':", word_lines)
 ~~~~
 
 Quando lo esegui, stampa:

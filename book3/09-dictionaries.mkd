@@ -512,7 +512,7 @@ Facciamolo assieme
 
 5.  Stampa la parola, poi ogni lettera con il suo conteggio, scorrendo il dizionario con un ciclo `for`.
 
-6.  Chiedi all'utente una lettera con `input()` e memorizzala in una variabile `target`. Poi stampa quante volte compare, con `counts.get(target, 0)`.
+6.  Chiedi all'utente una lettera con `input()` e memorizzala in una variabile `searched`. Poi stampa quante volte compare, con `counts.get(searched, 0)`.
 
 7.  Esegui il programma con `python conta_lettere.py` (su Linux e macOS spesso `python3 conta_lettere.py`) e, quando ti chiede una lettera, digita `x`.
 
@@ -529,9 +529,9 @@ print('Parola:', word)
 for letter in counts:
     print(letter, '->', counts[letter])
 
-target = input('Quale lettera cerchi? ')
-times = counts.get(target, 0)
-print('La lettera', target, 'compare', times, 'volte')
+searched = input('Quale lettera cerchi? ')
+times = counts.get(searched, 0)
+print('La lettera', searched, 'compare', times, 'volte')
 ~~~~
 
 Quando lo esegui e digiti `x`, stampa:
@@ -553,7 +553,7 @@ Quale lettera cerchi? x
 La lettera x compare 0 volte
 ~~~~
 
-Le lettere compaiono nell'ordine in cui sono state inserite nel dizionario, cioè nell'ordine in cui compaiono per la prima volta nella parola. La `x` non è nel dizionario, quindi `get` restituisce il valore predefinito 0. Con `counts[target]` al posto di `get`, Python avrebbe segnalato un `KeyError`, come hai visto all'inizio di questo capitolo.
+Le lettere compaiono nell'ordine in cui sono state inserite nel dizionario, cioè nell'ordine in cui compaiono per la prima volta nella parola. La `x` non è nel dizionario, quindi `get` restituisce il valore predefinito 0. Con `counts[searched]` al posto di `get`, Python avrebbe segnalato un `KeyError`, come hai visto all'inizio di questo capitolo.
 
 Prova da solo
 -------------
