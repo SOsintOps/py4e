@@ -458,7 +458,7 @@ File cannot be opened: missing.tyxt
 
 python egg.py
 Enter the file name: na na boo boo
-TI HO PRESO IN GIRO - Sei stato gabbato!
+GNE GNE GNE - Ci sei cascato!
 ~~~~
 
 Non ti stiamo incoraggiando a mettere Easter egg nei tuoi programmi; questo è solo un esercizio.

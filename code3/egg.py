@@ -1,6 +1,6 @@
 fname = input('Enter the file name: ')
 if fname == 'na na boo boo':
-    print('TI HO PRESO IN GIRO - Sei stato gabbato!')
+    print('GNE GNE GNE - Ci sei cascato!')
     exit()
 
 try:
