@@ -390,9 +390,9 @@ Facciamolo assieme
 
 2.  Definisci la classe `Book` con la parola chiave `class`: `class Book:`.
 
-3.  Scrivi il costruttore `__init__(self, title, author)`. Con la notazione puntata imposta gli attributi `self.title` e `self.author`, e inizializza a zero l'attributo `self.times_read`.
+3.  Scrivi il costruttore `__init__(self, title, author)`. Con la notazione puntata imposta gli attributi `self.title` e `self.author`, e inizializza a zero l'attributo `self.readings`.
 
-4.  Scrivi il metodo `describe(self)`: aumenta `self.times_read` di uno e stampa il titolo, l'autore e il numero di letture. La chiamata a `print` è lunga: puoi andare a capo dopo una virgola, perché Python sa che la chiamata continua finché non trova la parentesi di chiusura.
+4.  Scrivi il metodo `describe(self)`: aumenta `self.readings` di uno e stampa il titolo, l'autore e il numero di letture. La chiamata a `print` è lunga: puoi andare a capo dopo una virgola, perché Python sa che la chiamata continua finché non trova la parentesi di chiusura.
 
 5.  Crea due istanze di `Book`, `book1` e `book2`, con titoli e autori diversi.
 
@@ -408,12 +408,12 @@ class Book:
     def __init__(self, title, author):
         self.title = title
         self.author = author
-        self.times_read = 0
+        self.readings = 0
 
     def describe(self):
-        self.times_read = self.times_read + 1
+        self.readings = self.readings + 1
         print(self.title, 'di', self.author,
-              '- letture:', self.times_read)
+              '- letture:', self.readings)
 
 book1 = Book('Il nome della rosa', 'Umberto Eco')
 book2 = Book('Se questo è un uomo', 'Primo Levi')
@@ -432,12 +432,12 @@ Il nome della rosa di Umberto Eco - letture: 2
 Se questo è un uomo di Primo Levi - letture: 1
 ~~~~
 
-Il contatore di `book2` parte da 1 anche se `book1` è già stato letto due volte: ogni istanza ha il suo attributo `times_read`, e il metodo `describe` aumenta solo quello dell'istanza su cui lo chiami.
+Il contatore di `book2` parte da 1 anche se `book1` è già stato letto due volte: ogni istanza ha il suo attributo `readings`, e il metodo `describe` aumenta solo quello dell'istanza su cui lo chiami.
 
 Prova da solo
 -------------
 
-**Consegna:** Scrivi una classe `Animal` con un costruttore che imposta l'attributo `name` e con un metodo `speak()` che stampa un verso generico. Poi scrivi una classe `Dog` che estende `Animal` e definisce un suo metodo `speak()`, con lo stesso nome, che stampa l'abbaiare del cane. Crea un'istanza di ciascuna classe e chiama `speak()` su entrambe. Infine stampa il tipo dell'istanza di `Dog` con `type`, come nella sezione "Le classi come tipi".
+**Consegna:** Scrivi una classe `Animal` con un costruttore che imposta l'attributo `name` e con un metodo `sound()` che stampa un verso generico. Poi scrivi una classe `Dog` che estende `Animal` e definisce un suo metodo `sound()`, con lo stesso nome, che stampa l'abbaiare del cane. Crea un'istanza di ciascuna classe e chiama `sound()` su entrambe. Infine stampa il tipo dell'istanza di `Dog` con `type`, come nella sezione "Le classi come tipi".
 
 **Una possibile soluzione:**
 
@@ -447,19 +447,19 @@ class Animal:
     def __init__(self, name):
         self.name = name
 
-    def speak(self):
+    def sound(self):
         print(self.name, 'fa un verso generico')
 
 class Dog(Animal):
 
-    def speak(self):
+    def sound(self):
         print(self.name, 'abbaia: Bau!')
 
 animal = Animal('Creatura')
 dog = Dog('Fido')
 
-animal.speak()
-dog.speak()
+animal.sound()
+dog.sound()
 print(type(dog))
 ~~~~
 
@@ -472,4 +472,4 @@ Fido abbaia: Bau!
 <class '__main__.Dog'>
 ~~~~
 
-La classe `Dog` non ha un suo costruttore: eredita quello di `Animal`, che imposta `self.name`. Il metodo `speak()`, invece, è definito in tutte e due le classi, e per l'istanza `dog` Python usa quello della classe figlia. L'ultima riga dice che `dog` è un'istanza della classe `Dog`.
+La classe `Dog` non ha un suo costruttore: eredita quello di `Animal`, che imposta `self.name`. Il metodo `sound()`, invece, è definito in tutte e due le classi, e per l'istanza `dog` Python usa quello della classe figlia. L'ultima riga dice che `dog` è un'istanza della classe `Dog`.
