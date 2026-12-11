@@ -613,7 +613,7 @@ Prova da solo
 **Consegna:** Hai una lista di tuple `(name, score)`:
 
 ~~~~ {.python}
-scores = [('Anna', 82), ('Marco', 95), ('Lucia', 78)]
+scores = [('Gaia', 82), ('Marco', 95), ('Marta', 78)]
 ~~~~
 
 Scrivi un programma che ordini i concorrenti dal punteggio più alto al più basso, stampi la classifica e poi il nome del primo classificato. Ricorda che `sort` confronta le tuple a partire dal primo elemento: costruisci una nuova lista di tuple con il punteggio al primo posto, `(score, name)`, come nella sezione "Assegnazione multipla con i dizionari", e ordinala con `reverse=True`.
@@ -621,7 +621,7 @@ Scrivi un programma che ordini i concorrenti dal punteggio più alto al più bas
 **Una possibile soluzione:**
 
 ~~~~ {.python}
-scores = [('Anna', 82), ('Marco', 95), ('Lucia', 78)]
+scores = [('Gaia', 82), ('Marco', 95), ('Marta', 78)]
 
 ranking = list()
 for name, score in scores:
@@ -642,8 +642,8 @@ Se salvi il programma in `classifica.py` e lo esegui, stampa:
 $ python classifica.py
 Classifica:
 Marco -> 95
-Anna -> 82
-Lucia -> 78
+Gaia -> 82
+Marta -> 78
 Primo classificato: Marco
 ~~~~
 
