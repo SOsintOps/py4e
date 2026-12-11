@@ -176,7 +176,7 @@ A volte vogliamo scorrere un *insieme* di cose, come un elenco di parole, le rig
 La sintassi di un ciclo `for` è simile a quella del ciclo `while`, perché ci sono un'istruzione `for` e un corpo del ciclo:
 
 ~~~~ {.python}
-friends = ['Joseph', 'Glenn', 'Sally']
+friends = ['Mattia', 'Gaia', 'Marta']
 for friend in friends:
     print('Happy New Year:', friend)
 print('Done!')
@@ -186,9 +186,9 @@ print('Done!')
 In termini di Python, la variabile `friends` è una lista^[Esamineremo le liste più in dettaglio in un capitolo successivo.] di tre stringhe e il ciclo `for` scorre la lista ed esegue il corpo una volta per ognuna delle tre stringhe della lista, producendo questo output:
 
 ~~~~ {.python}
-Happy New Year: Joseph
-Happy New Year: Glenn
-Happy New Year: Sally
+Happy New Year: Mattia
+Happy New Year: Gaia
+Happy New Year: Marta
 Done!
 ~~~~
 
