@@ -907,7 +907,7 @@ Glossario
 Facciamolo assieme
 ------------------
 
-**Obiettivo:** Alla fine di questo esercizio avrai creato un piccolo database SQLite con una tabella `Libro`. Inserirai due righe, le leggerai in ordine di anno e alla fine svuoterai la tabella. Sono gli stessi passi dei programmi `db1.py` e `db2.py` di questo capitolo.
+**Obiettivo:** Alla fine di questo esercizio avrai creato un piccolo database SQLite con una tabella `Book`. Inserirai due righe, le leggerai in ordine di anno e alla fine svuoterai la tabella. Sono gli stessi passi dei programmi `db1.py` e `db2.py` di questo capitolo.
 
 **Passaggi:**
 
@@ -917,13 +917,13 @@ Facciamolo assieme
 
 3.  Ottieni il cursore con `conn.cursor()`.
 
-4.  Elimina la tabella `Libro`, se esiste già, con `DROP TABLE IF EXISTS`. Poi ricreala con `CREATE TABLE` e due colonne: `titolo` di tipo `TEXT` e `anno` di tipo `INTEGER`.
+4.  Elimina la tabella `Book`, se esiste già, con `DROP TABLE IF EXISTS`. Poi ricreala con `CREATE TABLE` e due colonne: `title` di tipo `TEXT` e `year` di tipo `INTEGER`.
 
 5.  Inserisci due righe con `INSERT`, usando i punti interrogativi al posto dei valori, e chiama `conn.commit()` per scrivere i dati nel file di database.
 
-6.  Recupera le righe con un `SELECT` e la clausola `ORDER BY anno`, e stampale scorrendo il cursore con un ciclo `for`.
+6.  Recupera le righe con un `SELECT` e la clausola `ORDER BY year`, e stampale scorrendo il cursore con un ciclo `for`.
 
-7.  Elimina tutte le righe con `DELETE FROM Libro`, chiama di nuovo `conn.commit()` e chiudi la connessione con `conn.close()`.
+7.  Elimina tutte le righe con `DELETE FROM Book`, chiama di nuovo `conn.commit()` e chiudi la connessione con `conn.close()`.
 
 8.  Esegui il programma con `python biblioteca.py` (su Linux e macOS spesso `python3 biblioteca.py`).
 
@@ -935,20 +935,20 @@ import sqlite3
 conn = sqlite3.connect('biblioteca.sqlite')
 cur = conn.cursor()
 
-cur.execute('DROP TABLE IF EXISTS Libro')
-cur.execute('CREATE TABLE Libro (titolo TEXT, anno INTEGER)')
+cur.execute('DROP TABLE IF EXISTS Book')
+cur.execute('CREATE TABLE Book (title TEXT, year INTEGER)')
 
-cur.execute('INSERT INTO Libro (titolo, anno) VALUES (?, ?)',
+cur.execute('INSERT INTO Book (title, year) VALUES (?, ?)',
             ('Il nome della rosa', 1980))
-cur.execute('INSERT INTO Libro (titolo, anno) VALUES (?, ?)',
+cur.execute('INSERT INTO Book (title, year) VALUES (?, ?)',
             ('Se questo è un uomo', 1947))
 conn.commit()
 
-cur.execute('SELECT titolo, anno FROM Libro ORDER BY anno')
+cur.execute('SELECT title, year FROM Book ORDER BY year')
 for row in cur:
     print(row)
 
-cur.execute('DELETE FROM Libro')
+cur.execute('DELETE FROM Book')
 conn.commit()
 conn.close()
 ~~~~
@@ -961,12 +961,12 @@ $ python biblioteca.py
 ('Il nome della rosa', 1980)
 ~~~~
 
-Ogni riga è una tupla con i valori delle due colonne. Le righe escono in ordine di anno, anche se le hai inserite nell'ordine opposto: è l'effetto di `ORDER BY anno`. Il comando `DELETE` del passaggio 7 non ha una clausola `WHERE`, quindi elimina tutte le righe della tabella. Puoi eseguire il programma tutte le volte che vuoi: a ogni esecuzione `DROP TABLE IF EXISTS` elimina la tabella, `CREATE TABLE` la ricrea da capo e l'output resta lo stesso.
+Ogni riga è una tupla con i valori delle due colonne. Le righe escono in ordine di anno, anche se le hai inserite nell'ordine opposto: è l'effetto di `ORDER BY year`. Il comando `DELETE` del passaggio 7 non ha una clausola `WHERE`, quindi elimina tutte le righe della tabella. Puoi eseguire il programma tutte le volte che vuoi: a ogni esecuzione `DROP TABLE IF EXISTS` elimina la tabella, `CREATE TABLE` la ricrea da capo e l'output resta lo stesso.
 
 Prova da solo
 -------------
 
-**Consegna:** Crea due tabelle collegate da una chiave esterna: `Classe`, con le colonne `id` e `nome`, e `Studente`, con le colonne `id`, `nome` e `classe_id`. Inserisci una classe e due studenti che ne fanno parte. Poi usa una query con `JOIN` per stampare il nome di ogni studente insieme al nome della sua classe. Per sapere quale `id` ha ricevuto la classe, usa lo stesso schema di `tracks.py`: un `SELECT` seguito da `fetchone()`.
+**Consegna:** Crea due tabelle collegate da una chiave esterna: `Class`, con le colonne `id` e `name`, e `Student`, con le colonne `id`, `name` e `class_id`. Inserisci una classe e due studenti che ne fanno parte. Poi usa una query con `JOIN` per stampare il nome di ogni studente insieme al nome della sua classe. Per sapere quale `id` ha ricevuto la classe, usa lo stesso schema di `tracks.py`: un `SELECT` seguito da `fetchone()`.
 
 **Una possibile soluzione:**
 
@@ -976,28 +976,28 @@ import sqlite3
 conn = sqlite3.connect('scuola.sqlite')
 cur = conn.cursor()
 
-cur.execute('DROP TABLE IF EXISTS Studente')
-cur.execute('DROP TABLE IF EXISTS Classe')
-cur.execute('''CREATE TABLE Classe (
+cur.execute('DROP TABLE IF EXISTS Student')
+cur.execute('DROP TABLE IF EXISTS Class')
+cur.execute('''CREATE TABLE Class (
     id INTEGER PRIMARY KEY,
-    nome TEXT UNIQUE)''')
-cur.execute('''CREATE TABLE Studente (
+    name TEXT UNIQUE)''')
+cur.execute('''CREATE TABLE Student (
     id INTEGER PRIMARY KEY,
-    nome TEXT,
-    classe_id INTEGER)''')
+    name TEXT,
+    class_id INTEGER)''')
 
-cur.execute("INSERT INTO Classe (nome) VALUES ('3A')")
-cur.execute("SELECT id FROM Classe WHERE nome = '3A'")
+cur.execute("INSERT INTO Class (name) VALUES ('3A')")
+cur.execute("SELECT id FROM Class WHERE name = '3A'")
 class_id = cur.fetchone()[0]
 
-cur.execute('INSERT INTO Studente (nome, classe_id) VALUES (?, ?)',
+cur.execute('INSERT INTO Student (name, class_id) VALUES (?, ?)',
             ('Anna', class_id))
-cur.execute('INSERT INTO Studente (nome, classe_id) VALUES (?, ?)',
+cur.execute('INSERT INTO Student (name, class_id) VALUES (?, ?)',
             ('Marco', class_id))
 conn.commit()
 
-cur.execute('''SELECT Studente.nome, Classe.nome
-    FROM Studente JOIN Classe ON Studente.classe_id = Classe.id''')
+cur.execute('''SELECT Student.name, Class.name
+    FROM Student JOIN Class ON Student.class_id = Class.id''')
 for row in cur:
     print(row)
 
@@ -1012,4 +1012,4 @@ $ python scuola.py
 ('Marco', '3A')
 ~~~~
 
-La colonna `classe_id` della tabella `Studente` è la chiave esterna: contiene l'`id` della riga di `Classe` a cui lo studente appartiene. La condizione `ON` del `JOIN` usa questo collegamento per affiancare a ogni studente il nome della sua classe.
+La colonna `class_id` della tabella `Student` è la chiave esterna: contiene l'`id` della riga di `Class` a cui lo studente appartiene. La condizione `ON` del `JOIN` usa questo collegamento per affiancare a ogni studente il nome della sua classe.
