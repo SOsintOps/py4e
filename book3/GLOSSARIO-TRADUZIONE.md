@@ -361,7 +361,7 @@ La colonna «Voce attuale» riporta la voce com'era prima della revisione. La co
 | attribute | Attributo | attributo |  |
 | constraint | Vincolo | vincolo | «uniqueness constraint» = «vincolo di unicità» |
 | cursor | Cursore | cursore |  |
-| database browser | Browser del database | browser di database | «Database Browser for SQLite» è il nome del prodotto e resta in inglese |
+| database browser | Browser del database | browser di database | «DB Browser for SQLite» è il nome del prodotto e resta in inglese; dal settembre 2014 è il nome ufficiale (README di sqlitebrowser/sqlitebrowser), mentre l'inglese del capitolo 15 usa ancora «Database Browser for SQLite», il nome di agosto 2014 |
 | foreign key | Chiave esterna | chiave esterna |  |
 | index | Indice | indice |  |
 | logical key | Chiave logica | chiave logica |  |
