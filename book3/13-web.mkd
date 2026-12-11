@@ -294,11 +294,11 @@ data = '''
 
 books = json.loads(data)
 print('Numero di libri:', len(books))
-year_total = 0
+year_sum = 0
 for book in books:
     print(book['titolo'], '-', book['anno'])
-    year_total += book['anno']
-print('Anno medio di pubblicazione:', round(year_total / len(books)))
+    year_sum += book['anno']
+print('Anno medio di pubblicazione:', round(year_sum / len(books)))
 ~~~~
 
 Se salvi il programma in `libri_json.py` e lo esegui, stampa:

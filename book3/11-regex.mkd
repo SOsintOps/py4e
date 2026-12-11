@@ -474,9 +474,9 @@ Facciamolo assieme
 
 3.  Scrivi l'espressione regolare `\b[0-9][0-9][0-9][0-9][0-9]\b`. Ogni `[0-9]` corrisponde a una cifra, quindi cinque `[0-9]` di seguito corrispondono a cinque cifre. `\b` corrisponde all'inizio o alla fine di una parola: così l'espressione non prende cinque cifre in mezzo a un numero più lungo. Scrivi l'espressione come stringa raw, con la `r` davanti.
 
-4.  Scorri la lista con un ciclo `for`. Per ogni indirizzo chiama `re.findall()` con l'espressione regolare e memorizza la lista restituita in una variabile `postcodes`.
+4.  Scorri la lista con un ciclo `for`. Per ogni indirizzo chiama `re.findall()` con l'espressione regolare e memorizza la lista restituita in una variabile `zip_code`.
 
-5.  Se la lista `postcodes` contiene almeno un elemento (`len(postcodes) > 0`), stampa l'indirizzo e il CAP trovato, cioè `postcodes[0]`. Altrimenti stampa che non è stato trovato nessun CAP.
+5.  Se la lista `zip_code` contiene almeno un elemento (`len(zip_code) > 0`), stampa l'indirizzo e il CAP trovato, cioè `zip_code[0]`. Altrimenti stampa che non è stato trovato nessun CAP.
 
 6.  Esegui il programma con `python estrai_cap.py` (su Linux e macOS spesso `python3 estrai_cap.py`).
 
@@ -493,9 +493,9 @@ addresses = [
 ]
 
 for address in addresses:
-    postcodes = re.findall(r'\b[0-9][0-9][0-9][0-9][0-9]\b', address)
-    if len(postcodes) > 0:
-        print(address, '->', postcodes[0])
+    zip_code = re.findall(r'\b[0-9][0-9][0-9][0-9][0-9]\b', address)
+    if len(zip_code) > 0:
+        print(address, '->', zip_code[0])
     else:
         print(address, '-> nessun CAP trovato')
 ~~~~

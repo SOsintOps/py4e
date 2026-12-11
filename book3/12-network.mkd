@@ -526,10 +526,10 @@ page = urllib.request.urlopen(url, context=ctx)
 html = page.read().decode()
 
 all_links = re.findall(r'href="[^"]+"', html)
-absolute = re.findall(r'href="http[s]?://[^"]+"', html)
+absolute_links = re.findall(r'href="http[s]?://[^"]+"', html)
 print('Link trovati:', len(all_links))
-print('Assoluti (http/https):', len(absolute))
-print('Relativi o interni:', len(all_links) - len(absolute))
+print('Assoluti (http/https):', len(absolute_links))
+print('Relativi o interni:', len(all_links) - len(absolute_links))
 ~~~~
 
 Se salvi il programma in `conta_link.py` e lo esegui con l'URL `http://py4e-data.dr-chuck.net/`, stampa:
