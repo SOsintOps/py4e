@@ -371,9 +371,9 @@ Prima di ricevere l'input dall'utente, è una buona idea stampare un prompt che 
 ~~~~ {.python}
 >>> name = input('What is your name?\n')
 What is your name?
-Stefano
+Chuck
 >>> print(name)
-Stefano
+Chuck
 ~~~~
 
 
@@ -659,8 +659,8 @@ Esercizi
 **Esercizio 2:** Scrivi un programma che usi `input` per chiedere all'utente il suo nome e poi gli dia il benvenuto.
 
 ~~~~
-Enter your name: Stefano
-Hello Stefano
+Enter your name: Chuck
+Hello Chuck
 ~~~~
 
 
