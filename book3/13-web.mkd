@@ -13,7 +13,7 @@ XML somiglia molto a HTML, ma è più strutturato. Ecco un esempio di documento 
 
 ~~~~ {.xml}
 <person>
-  <name>Chuck</name>
+  <name>Stefano</name>
   <phone type="intl">
     +1 734 303 4456
   </phone>
@@ -43,7 +43,7 @@ Le triple virgolette singole (`'''`), così come le triple virgolette doppie (`"
 La chiamata a `fromstring` converte la stringa che rappresenta l'XML in un "albero" di elementi XML. Una volta che l'XML è in forma di albero, abbiamo una serie di metodi che possiamo chiamare per estrarre parti dei dati dalla stringa XML. Il metodo `find` cerca nell'albero XML e recupera l'elemento che corrisponde al tag indicato.
 
 ~~~~
-Name: Chuck
+Name: Stefano
 Attr: yes
 ~~~~
 
@@ -63,10 +63,10 @@ Il metodo `findall` recupera una lista Python di sottoalberi che rappresentano l
 
 ~~~~
 User count: 2
-Name Chuck
+Name Stefano
 Id 001
 Attribute 2
-Name Brent
+Name Mattia
 Id 009
 Attribute 7
 ~~~~
@@ -81,11 +81,11 @@ input = '''
   <users>
     <user x="2">
       <id>001</id>
-      <name>Chuck</name>
+      <name>Stefano</name>
     </user>
     <user x="7">
       <id>009</id>
-      <name>Brent</name>
+      <name>Mattia</name>
     </user>
   </users>
 </stuff>'''
@@ -118,7 +118,7 @@ Ecco una codifica JSON più o meno equivalente al semplice XML visto sopra:
 
 ~~~~ {.json}
 {
-  "name" : "Chuck",
+  "name" : "Stefano",
   "phone" : {
     "type" : "intl",
     "number" : "+1 734 303 4456"
@@ -150,10 +150,10 @@ L'output di questo programma è identico a quello della versione XML vista sopra
 
 ~~~~
 User count: 2
-Name Chuck
+Name Stefano
 Id 001
 Attribute 2
-Name Brent
+Name Mattia
 Id 009
 Attribute 7
 ~~~~
@@ -246,7 +246,7 @@ import xml.etree.ElementTree as ET
 data = '''
 <rubrica>
   <contatto>
-    <nome>Anna</nome>
+    <nome>Gaia</nome>
     <telefono>02 1234567</telefono>
   </contatto>
   <contatto>
@@ -269,7 +269,7 @@ Quando lo esegui, stampa:
 ~~~~
 $ python rubrica.py
 Numero di contatti: 2
-Anna -> 02 1234567
+Gaia -> 02 1234567
 Marco -> 06 7654321
 ~~~~
 

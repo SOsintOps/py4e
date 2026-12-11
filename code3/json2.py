@@ -4,11 +4,11 @@ data = '''
 [
   { "id" : "001",
     "x" : "2",
-    "name" : "Chuck"
+    "name" : "Stefano"
   } ,
   { "id" : "009",
     "x" : "7",
-    "name" : "Brent"
+    "name" : "Mattia"
   }
 ]'''
 

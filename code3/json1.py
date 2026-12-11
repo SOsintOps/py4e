@@ -2,7 +2,7 @@ import json
 
 data = '''
 {
-  "name" : "Chuck",
+  "name" : "Stefano",
   "phone" : {
     "type" : "intl",
     "number" : "+1 734 303 4456"

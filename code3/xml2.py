@@ -5,11 +5,11 @@ input = '''
   <users>
     <user x="2">
       <id>001</id>
-      <name>Chuck</name>
+      <name>Stefano</name>
     </user>
     <user x="7">
       <id>009</id>
-      <name>Brent</name>
+      <name>Mattia</name>
     </user>
   </users>
 </stuff>'''
