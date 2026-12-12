@@ -356,7 +356,7 @@ Imparare l'"Arte di Python" o il "Pensare in modo Pythonic" significa anche rend
 Quella che segue è una versione abbreviata dell'output:
 
 ~~~~
-Enter the file name: romeo-full.txt
+Inserisci il nome del file: romeo-full.txt
 {'romeo': 40, 'and': 42, 'juliet': 32, 'act': 1, '2': 2, 'scene': 2,
 'ii': 1, 'capulets': 1, 'orchard': 2, 'enter': 1, 'he': 5, 'jests': 1,
 'at': 9, 'scars': 1, 'that': 30, 'never': 2, 'felt': 1, 'a': 24,
@@ -460,14 +460,14 @@ Esempio di esecuzione:
 
 ~~~~
 python dow.py
-Enter a file name: mbox-short.txt
+Inserisci il nome del file: mbox-short.txt
 {'Fri': 20, 'Thu': 6, 'Sat': 1}
 ~~~~
 
 **Esercizio 3:** Scrivi un programma che legga un log di posta, costruisca un istogramma usando un dizionario per contare quanti messaggi sono arrivati da ciascun indirizzo email, e stampi il dizionario.
 
 ~~~~
-Enter file name: mbox-short.txt
+Inserisci il nome del file: mbox-short.txt
 {'gopal.ramasammycook@gmail.com': 1, 'louis@media.berkeley.edu': 3,
 'cwen@iupui.edu': 5, 'antranig@caret.cam.ac.uk': 1,
 'rjlowe@iupui.edu': 2, 'gsilver@umich.edu': 3,
@@ -479,10 +479,10 @@ Enter file name: mbox-short.txt
 **Esercizio 4:** Aggiungi al programma qui sopra del codice per scoprire chi ha inviato più messaggi nel file. Una volta letti tutti i dati e creato il dizionario, scorri il dizionario usando un ciclo per il massimo (vedi Capitolo 5: Cicli per il massimo e il minimo) per trovare chi ha più messaggi e stampa quanti messaggi ha quella persona.
 
 ~~~~
-Enter a file name: mbox-short.txt
+Inserisci il nome del file: mbox-short.txt
 cwen@iupui.edu 5
 
-Enter a file name: mbox.txt
+Inserisci il nome del file: mbox.txt
 zqian@umich.edu 195
 ~~~~
 
@@ -490,7 +490,7 @@ zqian@umich.edu 195
 
 ~~~~
 python schoolcount.py
-Enter a file name: mbox-short.txt
+Inserisci il nome del file: mbox-short.txt
 {'media.berkeley.edu': 4, 'uct.ac.za': 6, 'umich.edu': 7,
 'gmail.com': 1, 'caret.cam.ac.uk': 1, 'iupui.edu': 8}
 ~~~~

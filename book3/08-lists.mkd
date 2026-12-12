@@ -148,7 +148,7 @@ Un ciclo `for` su una lista vuota non esegue mai il corpo:
 
 ~~~~ {.python}
 for x in empty:
-    print('This never happens.')
+    print('Questo non succede mai.')
 ~~~~
 
 Anche se una lista può contenere un'altra lista, la lista annidata conta comunque come un singolo elemento. La lunghezza di questa lista è quattro:
@@ -885,7 +885,7 @@ Usiamo invece Python per riuscirci. Elenca tutte le parole distinte, in ordine a
 Per cominciare, scarica una copia del file [www.py4e.com/code3/romeo.txt](http://www.py4e.com/code3/romeo.txt). Crea una lista di parole distinte, che conterrà il risultato finale. Scrivi un programma che apra il file `romeo.txt` e lo legga riga per riga. Dividi ogni riga in una lista di parole usando il metodo `split`. Per ogni parola, controlla se è già nella lista delle parole distinte. Se non c'è, aggiungila alla lista. Quando il programma ha finito, ordina e stampa la lista delle parole distinte in ordine alfabetico.
 
 ~~~~
-Enter file: romeo.txt
+Inserisci il nome del file: romeo.txt
 ['Arise', 'But', 'It', 'Juliet', 'Who', 'already',
 'and', 'breaks', 'east', 'envious', 'fair', 'grief',
 'is', 'kill', 'light', 'moon', 'pale', 'sick', 'soft',
@@ -907,33 +907,33 @@ Analizza la riga `From` e stampa la seconda parola di ogni riga `From`, poi cont
 
 ~~~~
 python fromcount.py
-Enter a file name: mbox-short.txt
+Inserisci il nome del file: mbox-short.txt
 stephen.marquard@uct.ac.za
 louis@media.berkeley.edu
 zqian@umich.edu
 
-[...some output removed...]
+[...parte dell'output rimossa...]
 
 ray@media.berkeley.edu
 cwen@iupui.edu
 cwen@iupui.edu
 cwen@iupui.edu
-There were 27 lines in the file with From as the first word
+Ci sono 27 righe nel file con From come prima parola
 ~~~~
 
 **Esercizio 6:**
 
-Riscrivi il programma che chiede all'utente un elenco di numeri e stampa alla fine il massimo e il minimo dei numeri, quando l'utente inserisce `done`. Scrivi il programma in modo che memorizzi in una lista i numeri che l'utente inserisce e usi le funzioni `max()` e `min()` per calcolare il numero massimo e il numero minimo dopo la fine del ciclo.
+Riscrivi il programma che chiede all'utente un elenco di numeri e stampa alla fine il massimo e il minimo dei numeri, quando l'utente inserisce `fatto`. Scrivi il programma in modo che memorizzi in una lista i numeri che l'utente inserisce e usi le funzioni `max()` e `min()` per calcolare il numero massimo e il numero minimo dopo la fine del ciclo.
 
 ~~~~
-Enter a number: 6
-Enter a number: 2
-Enter a number: 9
-Enter a number: 3
-Enter a number: 5
-Enter a number: done
-Maximum: 9.0
-Minimum: 2.0
+Inserisci un numero: 6
+Inserisci un numero: 2
+Inserisci un numero: 9
+Inserisci un numero: 3
+Inserisci un numero: 5
+Inserisci un numero: fatto
+Massimo: 9.0
+Minimo: 2.0
 ~~~~
 
 Facciamolo assieme

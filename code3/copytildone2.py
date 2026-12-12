@@ -2,7 +2,7 @@ while True:
     line = input('> ')
     if line[0] == '#':
         continue
-    if line == 'done':
+    if line == 'fatto':
         break
     print(line)
-print('Done!')
+print('Fatto!')

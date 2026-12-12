@@ -1,10 +1,10 @@
 import string
 
-fname = input('Enter the file name: ')
+fname = input('Inserisci il nome del file: ')
 try:
     fhand = open(fname)
 except:
-    print('File cannot be opened:', fname)
+    print('Impossibile aprire il file:', fname)
     exit()
 
 counts = dict()

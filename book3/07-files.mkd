@@ -415,7 +415,7 @@ Esercizi
 
 ~~~~
 python shout.py
-Enter a file name: mbox-short.txt
+Inserisci il nome del file: mbox-short.txt
 FROM STEPHEN.MARQUARD@UCT.AC.ZA SAT JAN  5 09:14:16 2008
 RETURN-PATH: <POSTMASTER@COLLAB.SAKAIPROJECT.ORG>
 RECEIVED: FROM MURDER (MAIL.UMICH.EDU [141.211.14.90])
@@ -434,11 +434,11 @@ X-DSPAM-Confidence: 0.8475
 Quando incontri una riga che inizia con `X-DSPAM-Confidence:`, scomponi la riga per estrarre il numero in virgola mobile che contiene. Conta queste righe e poi calcola il totale dei valori di "spam confidence" di queste righe. Quando raggiungi la fine del file, stampa il valore medio di "spam confidence".
 
 ~~~~
-Enter the file name: mbox.txt
-Average spam confidence: 0.894128046745
+Inserisci il nome del file: mbox.txt
+Spam confidence media: 0.894128046745
 
-Enter the file name: mbox-short.txt
-Average spam confidence: 0.750718518519
+Inserisci il nome del file: mbox-short.txt
+Spam confidence media: 0.750718518519
 ~~~~
 
 Testa il tuo programma sui file `mbox.txt` e `mbox-short.txt`.
