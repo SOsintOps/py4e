@@ -266,8 +266,8 @@ Ecco un esempio:
 
 ~~~~ {.python}
 def print_lyrics():
-    print("I'm a lumberjack, and I'm okay.")
-    print('I sleep all night and I work all day.')
+    print("Sono un taglialegna, e sto benone.")
+    print('Dormo tutta la notte e lavoro tutto il giorno.')
 ~~~~
 
 
@@ -291,8 +291,8 @@ Se digiti una definizione di funzione in modalità interattiva, l'interprete sta
 
 ~~~~ {.python}
 >>> def print_lyrics():
-...     print("I'm a lumberjack, and I'm okay.")
-...     print('I sleep all night and I work all day.')
+...     print("Sono un taglialegna, e sto benone.")
+...     print('Dormo tutta la notte e lavoro tutto il giorno.')
 ...
 ~~~~
 
@@ -316,8 +316,8 @@ La sintassi per chiamare la nuova funzione è la stessa delle funzioni built-in:
 
 ~~~~ {.python}
 >>> print_lyrics()
-I'm a lumberjack, and I'm okay.
-I sleep all night and I work all day.
+Sono un taglialegna, e sto benone.
+Dormo tutta la notte e lavoro tutto il giorno.
 ~~~~
 
 
@@ -335,10 +335,10 @@ E poi chiamare `repeat_lyrics`:
 
 ~~~~ {.python}
 >>> repeat_lyrics()
-I'm a lumberjack, and I'm okay.
-I sleep all night and I work all day.
-I'm a lumberjack, and I'm okay.
-I sleep all night and I work all day.
+Sono un taglialegna, e sto benone.
+Dormo tutta la notte e lavoro tutto il giorno.
+Sono un taglialegna, e sto benone.
+Dormo tutta la notte e lavoro tutto il giorno.
 ~~~~
 
 
@@ -539,7 +539,7 @@ Inoltre, non dimenticare di salvare il programma prima di eseguirlo. Alcuni ambi
 
 Il debug può richiedere molto tempo se continui a eseguire più e più volte lo stesso programma sbagliato!
 
-Assicurati che il codice che stai guardando sia il codice che stai eseguendo. Se non ne sei sicuro, inserisci qualcosa come `print("hello")` all'inizio del programma ed eseguilo di nuovo. Se non vedi `hello`, non stai eseguendo il programma giusto!
+Assicurati che il codice che stai guardando sia il codice che stai eseguendo. Se non ne sei sicuro, inserisci qualcosa come `print("ciao")` all'inizio del programma ed eseguilo di nuovo. Se non vedi `ciao`, non stai eseguendo il programma giusto!
 
 Glossario
 --------
@@ -656,16 +656,16 @@ e) Zap Zap Zap
 **Esercizio 6:** Riscrivi il calcolo della paga con gli straordinari pagati il 50% in più e crea una funzione chiamata `computepay` che accetta due parametri (`hours` e `rate`).
 
 ~~~~
-Enter Hours: 45
-Enter Rate: 10
-Pay: 475.0
+Inserisci le ore: 45
+Inserisci la tariffa: 10
+Paga: 475.0
 ~~~~
 
 
 **Esercizio 7:** Riscrivi il programma dei voti del capitolo precedente usando una funzione chiamata `computegrade` che accetta un punteggio come parametro e restituisce un voto sotto forma di stringa.
 
 ~~~~
- Score   Grade
+Punteggio  Voto
 >= 0.9     A
 >= 0.8     B
 >= 0.7     C
@@ -677,7 +677,7 @@ Pay: 475.0
 
 
 ~~~~
-Enter score: 0.95
+Inserisci il punteggio: 0.95
 A
 ~~~~
 
@@ -685,23 +685,23 @@ A
 
 
 ~~~~
-Enter score: perfect
-Bad score
+Inserisci il punteggio: perfetto
+Punteggio non valido
 ~~~~
 
 
 
 
 ~~~~
-Enter score: 10.0
-Bad score
+Inserisci il punteggio: 10.0
+Punteggio non valido
 ~~~~
 
 
 
 
 ~~~~
-Enter score: 0.75
+Inserisci il punteggio: 0.75
 C
 ~~~~
 
@@ -709,7 +709,7 @@ C
 
 
 ~~~~
-Enter score: 0.5
+Inserisci il punteggio: 0.5
 F
 ~~~~
 

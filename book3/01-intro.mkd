@@ -20,7 +20,7 @@ Ad esempio, guarda i primi tre paragrafi di questo capitolo e dimmi qual è la p
 
 ~~~~ {.python}
 python words.py
-Enter file: words.txt
+Inserisci il nome del file: words.txt
 to 16
 ~~~~
 
@@ -149,10 +149,10 @@ Il prompt `>>>` è il modo in cui l'interprete Python ti chiede: "Cosa vuoi che 
 Supponiamo, ad esempio, che tu non conosca nemmeno le parole o le frasi più semplici del linguaggio Python. Potresti usare la frase di rito che gli astronauti usano quando atterrano su un pianeta lontano e cercano di parlare con gli abitanti del pianeta:
 
 ~~~~ {.python}
->>> I come in peace, please take me to your leader
+>>> Vengo in pace, per favore portatemi dal vostro capo
   File "<stdin>", line 1
-    I come in peace, please take me to your leader
-      ^^^^
+    Vengo in pace, per favore portatemi dal vostro capo
+                       ^^^^^^
 SyntaxError: invalid syntax
 >>>
 ~~~~
@@ -169,15 +169,15 @@ Hello world!
 Così va molto meglio, quindi provi a comunicare ancora un po':
 
 ~~~~ {.python}
->>> print('You must be the legendary god that comes from the sky')
-You must be the legendary god that comes from the sky
->>> print('We have been waiting for you for a long time')
-We have been waiting for you for a long time
->>> print('Our legend says you will be very tasty with mustard')
-Our legend says you will be very tasty with mustard
->>> print 'We will have a feast tonight unless you say
+>>> print('Tu devi essere il dio leggendario che viene dal cielo')
+Tu devi essere il dio leggendario che viene dal cielo
+>>> print('Ti aspettiamo da tanto tempo')
+Ti aspettiamo da tanto tempo
+>>> print('La nostra leggenda dice che con la senape sarai squisito')
+La nostra leggenda dice che con la senape sarai squisito
+>>> print 'Stasera faremo un banchetto, a meno che tu non dica
   File "<stdin>", line 1
-    print 'We will have a feast tonight unless you say
+    print 'Stasera faremo un banchetto, a meno che tu non dica
           ^
 SyntaxError: unterminated string literal (detected at line 1)
 >>>
@@ -194,21 +194,20 @@ In un certo senso, quando usi un programma scritto da qualcun altro, la conversa
 Prima di concludere la nostra prima conversazione con l'interprete Python, probabilmente dovresti conoscere il modo giusto di dire "arrivederci" quando interagisci con gli abitanti del Pianeta Python:
 
 ~~~~ {.python}
->>> good-bye
+>>> arrivederci
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
-    good-bye
-    ^^^^
-NameError: name 'good' is not defined
->>> if you don't mind, I need to leave
+    arrivederci
+NameError: name 'arrivederci' is not defined
+>>> del resto, devo proprio andare
   File "<stdin>", line 1
-    if you don't mind, I need to leave
-              ^
-SyntaxError: unterminated string literal (detected at line 1)
+    del resto, devo proprio andare
+                    ^^^^^^^
+SyntaxError: invalid syntax
 >>> quit()
 ~~~~
 
-Noterai che nei primi due tentativi sbagliati l'errore è diverso. Il secondo errore è diverso perché `if` è una parola riservata: Python ha visto la parola riservata e ha pensato che stessimo cercando di dire qualcosa, ma che avessimo sbagliato la sintassi della frase.
+Noterai che nei primi due tentativi sbagliati l'errore è diverso. Il secondo errore è diverso perché `del` è una parola riservata: Python ha visto la parola riservata e ha pensato che stessimo cercando di dire qualcosa, ma che avessimo sbagliato la sintassi della frase.
 
 Il modo giusto di dire "arrivederci" a Python è inserire `quit()` al prompt interattivo `>>>`. Probabilmente ci avresti messo un bel po' a indovinarlo, quindi avere un libro a portata di mano probabilmente si rivelerà utile.
 
@@ -387,15 +386,15 @@ Traceback (most recent call last):
     ^^^^^
 NameError: name 'primt' is not defined. Did you mean: 'print'?
 
->>> I hate you Python!
+>>> Ti odio, Python!
   File "<stdin>", line 1
-    I hate you Python!
-      ^^^^
+    Ti odio, Python!
+       ^^^^
 SyntaxError: invalid syntax
->>> if you come out of there, I would teach you a lesson
+>>> se vieni fuori di lì, ti do una lezione
   File "<stdin>", line 1
-    if you come out of there, I would teach you a lesson
-           ^^^^
+    se vieni fuori di lì, ti do una lezione
+       ^^^^^
 SyntaxError: invalid syntax
 >>>
 ~~~~

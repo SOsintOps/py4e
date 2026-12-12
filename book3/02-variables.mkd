@@ -358,9 +358,9 @@ A volte vorremmo ricevere dall'utente il valore di una variabile, tramite la tas
 
 ~~~~ {.python}
 >>> inp = input()
-Some silly stuff
+Una sciocchezza qualsiasi
 >>> print(inp)
-Some silly stuff
+Una sciocchezza qualsiasi
 ~~~~
 
 
@@ -369,8 +369,8 @@ Prima di ricevere l'input dall'utente, è una buona idea stampare un prompt che 
 
 
 ~~~~ {.python}
->>> name = input('What is your name?\n')
-What is your name?
+>>> name = input('Come ti chiami?\n')
+Come ti chiami?
 Chuck
 >>> print(name)
 Chuck
@@ -382,9 +382,9 @@ La sequenza `\n` alla fine del prompt rappresenta un *newline* (carattere di fin
 Se ti aspetti che l'utente digiti un intero, puoi provare a convertire il valore di ritorno in `int` con la funzione `int()`:
 
 ~~~~ {.python}
->>> prompt = 'What...is the airspeed velocity of an unladen swallow?\n'
+>>> prompt = 'Qual è la velocità massima che può raggiungere una rondine?\n'
 >>> speed = input(prompt)
-What...is the airspeed velocity of an unladen swallow?
+Qual è la velocità massima che può raggiungere una rondine?
 17
 >>> int(speed)
 17
@@ -397,15 +397,15 @@ Ma se l'utente digita qualcosa di diverso da una stringa composta da cifre, otti
 
 ~~~~ {.python}
 >>> speed = input(prompt)
-What...is the airspeed velocity of an unladen swallow?
-What do you mean, an African or a European swallow?
+Qual è la velocità massima che può raggiungere una rondine?
+Be', dipende. Una rondine africana o europea?
 >>> int(speed)
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
     int(speed)
     ~~~^^^^^^^
 ValueError: invalid literal for int() with
-base 10: 'What do you mean, an African or a European swallow?'
+base 10: "Be', dipende. Una rondine africana o europea?"
 ~~~~
 
 
@@ -659,17 +659,17 @@ Esercizi
 **Esercizio 2:** Scrivi un programma che usi `input` per chiedere all'utente il suo nome e poi gli dia il benvenuto.
 
 ~~~~
-Enter your name: Chuck
-Hello Chuck
+Inserisci il tuo nome: Chuck
+Ciao Chuck
 ~~~~
 
 
 **Esercizio 3:** Scrivi un programma che chieda all'utente le ore di lavoro e la tariffa oraria per calcolare la paga lorda.
 
 ~~~~
-Enter Hours: 35
-Enter Rate: 2.75
-Pay: 96.25
+Inserisci le ore: 35
+Inserisci la tariffa: 2.75
+Paga: 96.25
 ~~~~
 
 

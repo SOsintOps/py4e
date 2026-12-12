@@ -58,18 +58,18 @@ L'istruzione `while`
 
 I computer vengono usati spesso per automatizzare compiti ripetitivi. Ripetere compiti identici o simili senza fare errori è una cosa che i computer fanno bene e le persone fanno male. Poiché l'iterazione è così comune, Python fornisce diverse funzionalità del linguaggio per renderla più facile.
 
-Una forma di iterazione in Python è l'istruzione `while`. Ecco un semplice programma che fa il conto alla rovescia da cinque e poi dice `Blastoff!`.
+Una forma di iterazione in Python è l'istruzione `while`. Ecco un semplice programma che fa il conto alla rovescia da cinque e poi dice `Decollo!`.
 
 ~~~~ {.python}
 n = 5
 while n > 0:
     print(n)
     n = n - 1
-print('Blastoff!')
+print('Decollo!')
 ~~~~
 
 
-Puoi quasi leggere l'istruzione `while` come se fosse scritta in inglese. Significa: "Finché `n` è maggiore di 0, visualizza il valore di `n` e poi riduci di 1 il valore di `n`. Quando arrivi a 0, esci dall'istruzione `while` e visualizza la parola `Blastoff!`".
+Puoi quasi leggere l'istruzione `while` come se fosse scritta in inglese. Significa: "Finché `n` è maggiore di 0, visualizza il valore di `n` e poi riduci di 1 il valore di `n`. Quando arrivi a 0, esci dall'istruzione `while` e visualizza la parola `Decollo!`".
 
 \index{flusso di esecuzione}
 
@@ -111,7 +111,7 @@ n = 10
 while True:
     print(n, end=' ')
     n = n - 1
-print('Done!')
+print('Fatto!')
 ~~~~
 
 
@@ -178,18 +178,18 @@ La sintassi di un ciclo `for` è simile a quella del ciclo `while`, perché ci s
 ~~~~ {.python}
 friends = ['Mattia', 'Gaia', 'Marta']
 for friend in friends:
-    print('Happy New Year:', friend)
-print('Done!')
+    print('Buon anno:', friend)
+print('Fatto!')
 ~~~~
 
 
 In termini di Python, la variabile `friends` è una lista^[Esamineremo le liste più in dettaglio in un capitolo successivo.] di tre stringhe e il ciclo `for` scorre la lista ed esegue il corpo una volta per ognuna delle tre stringhe della lista, producendo questo output:
 
 ~~~~ {.python}
-Happy New Year: Mattia
-Happy New Year: Gaia
-Happy New Year: Marta
-Done!
+Buon anno: Mattia
+Buon anno: Gaia
+Buon anno: Marta
+Fatto!
 ~~~~
 
 
@@ -199,7 +199,7 @@ Nel ciclo `for`, `for` e `in` sono parole chiave riservate di Python, mentre `fr
 
 ~~~~ {.python}
 for friend in friends:
-    print('Happy New Year:', friend)
+    print('Buon anno:', friend)
 ~~~~
 
 
@@ -229,7 +229,7 @@ Ad esempio, per contare il numero di elementi in una lista, scriveremmo il segue
 count = 0
 for itervar in [3, 41, 12, 9, 74, 15]:
     count = count + 1
-print('Count: ', count)
+print('Conteggio: ', count)
 ~~~~
 
 
@@ -245,7 +245,7 @@ Un altro ciclo simile, che calcola il totale di un insieme di numeri, è il segu
 total = 0
 for itervar in [3, 41, 12, 9, 74, 15]:
     total = total + itervar
-print('Total: ', total)
+print('Totale: ', total)
 ~~~~
 
 
@@ -268,26 +268,26 @@ Per trovare il valore più grande in una lista o in una sequenza, costruiamo il 
 
 ~~~~ {.python}
 largest = None
-print('Before:', largest)
+print('Prima:', largest)
 for itervar in [3, 41, 12, 9, 74, 15]:
     if largest is None or itervar > largest :
         largest = itervar
-    print('Loop:', itervar, largest)
-print('Largest:', largest)
+    print('Ciclo:', itervar, largest)
+print('Più grande:', largest)
 ~~~~
 
 
 Quando il programma viene eseguito, l'output è il seguente:
 
 ~~~~
-Before: None
-Loop: 3 3
-Loop: 41 41
-Loop: 12 41
-Loop: 9 41
-Loop: 74 74
-Loop: 15 74
-Largest: 74
+Prima: None
+Ciclo: 3 3
+Ciclo: 41 41
+Ciclo: 12 41
+Ciclo: 9 41
+Ciclo: 74 74
+Ciclo: 15 74
+Più grande: 74
 ~~~~
 
 
@@ -303,12 +303,12 @@ Per calcolare il numero più piccolo il codice è molto simile, con una piccola 
 
 ~~~~ {.python}
 smallest = None
-print('Before:', smallest)
+print('Prima:', smallest)
 for itervar in [3, 41, 12, 9, 74, 15]:
     if smallest is None or itervar < smallest:
         smallest = itervar
-    print('Loop:', itervar, smallest)
-print('Smallest:', smallest)
+    print('Ciclo:', itervar, smallest)
+print('Più piccolo:', smallest)
 ~~~~
 
 
@@ -380,15 +380,15 @@ Glossario
 Esercizi
 ---------
 
-**Esercizio 1:** Scrivi un programma che legga ripetutamente dei numeri interi finché l'utente non inserisce `done`. Quando viene inserito `done`, stampa il totale, il conteggio e la media degli interi. Se l'utente inserisce qualcosa di diverso da un intero, rileva l'errore usando `try` ed `except`, stampa un messaggio di errore e passa all'intero successivo.
+**Esercizio 1:** Scrivi un programma che legga ripetutamente dei numeri interi finché l'utente non inserisce `fatto`. Quando viene inserito `fatto`, stampa il totale, il conteggio e la media degli interi. Se l'utente inserisce qualcosa di diverso da un intero, rileva l'errore usando `try` ed `except`, stampa un messaggio di errore e passa all'intero successivo.
 
 ~~~~
-Enter a number: 4
-Enter a number: 5
-Enter a number: bad data
-Invalid input
-Enter a number: 7
-Enter a number: done
+Inserisci un numero: 4
+Inserisci un numero: 5
+Inserisci un numero: dato sbagliato
+Input non valido
+Inserisci un numero: 7
+Inserisci un numero: fatto
 16 3 5.333333333333333
 ~~~~
 

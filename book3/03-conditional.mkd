@@ -106,7 +106,7 @@ Per scrivere programmi utili dobbiamo quasi sempre poter controllare delle condi
 
 ~~~~ {.python}
 if x > 0 :
-    print('x is positive')
+    print('x è positivo')
 ~~~~
 
 
@@ -143,9 +143,9 @@ Se inserisci un'istruzione `if` nell'interprete Python, il prompt cambia da tre 
 ~~~~ {.python}
 >>> x = 3
 >>> if x < 10:
-...    print('Small')
+...    print('Piccolo')
 ...
-Small
+Piccolo
 >>>
 ~~~~
 
@@ -155,10 +155,10 @@ Quando usi l'interprete Python, devi lasciare una riga vuota alla fine di un blo
 ~~~~ {.python}
 >>> x = 3
 >>> if x < 10:
-...    print('Small')
-... print('Done')
+...    print('Piccolo')
+... print('Fatto')
   File "<stdin>", line 3
-    print('Done')
+    print('Fatto')
     ^^^^^
 SyntaxError: invalid syntax
 ~~~~
@@ -176,9 +176,9 @@ Una seconda forma dell'istruzione `if` è l'*esecuzione alternativa*, in cui ci 
 
 ~~~~ {.python}
 if x % 2 == 0:
-    print('x is even')
+    print('x è pari')
 else:
-    print('x is odd')
+    print('x è dispari')
 ~~~~
 
 
@@ -198,11 +198,11 @@ A volte ci sono più di due possibilità e ci servono più di due rami. Un modo 
 
 ~~~~ {.python}
 if x < y:
-    print('x is less than y')
+    print('x è minore di y')
 elif x > y:
-    print('x is greater than y')
+    print('x è maggiore di y')
 else:
-    print('x and y are equal')
+    print('x e y sono uguali')
 ~~~~
 
 
@@ -217,11 +217,11 @@ Non c'è limite al numero di istruzioni `elif`. Se c'è una clausola `else`, dev
 
 ~~~~ {.python}
 if choice == 'a':
-    print('Bad guess')
+    print('Risposta sbagliata')
 elif choice == 'b':
-    print('Good guess')
+    print('Risposta giusta')
 elif choice == 'c':
-    print('Close, but not correct')
+    print('Quasi, ma non è giusta')
 ~~~~
 
 
@@ -236,12 +236,12 @@ Una condizione può anche essere annidata dentro un'altra. Avremmo potuto scrive
 
 ~~~~ {.python}
 if x == y:
-    print('x and y are equal')
+    print('x e y sono uguali')
 else:
     if x < y:
-        print('x is less than y')
+        print('x è minore di y')
     else:
-        print('x is greater than y')
+        print('x è maggiore di y')
 ~~~~
 
 
@@ -256,7 +256,7 @@ Spesso gli operatori logici offrono un modo per semplificare le istruzioni condi
 ~~~~ {.python}
 if 0 < x:
     if x < 10:
-        print('x is a positive single-digit number.')
+        print('x è un numero positivo di una sola cifra.')
 ~~~~
 
 
@@ -264,7 +264,7 @@ L'istruzione `print` viene eseguita solo quando entrambe le condizioni sono vere
 
 ~~~~ {.python}
 if 0 < x and x < 10:
-    print('x is a positive single-digit number.')
+    print('x è un numero positivo di una sola cifra.')
 ~~~~
 
 
@@ -274,13 +274,13 @@ Catturare le eccezioni usando `try` ed `except`
 In precedenza abbiamo visto un segmento di codice in cui usavamo le funzioni `input` e `int` per leggere e analizzare un numero intero inserito dall'utente. Abbiamo visto anche quanto può essere insidioso farlo:
 
 ~~~~ {.python}
->>> prompt = "What is the air velocity of an unladen swallow?\n"
+>>> prompt = "Qual è la velocità massima che può raggiungere una rondine?\n"
 >>> speed = input(prompt)
-What is the air velocity of an unladen swallow?
-What do you mean, an African or a European swallow?
+Qual è la velocità massima che può raggiungere una rondine?
+Be', dipende. Una rondine africana o europea?
 >>> int(speed)
 ValueError: invalid literal for int() with
-base 10: 'What do you mean, an African or a European swallow?'
+base 10: "Be', dipende. Una rondine africana o europea?"
 >>>
 ~~~~
 
@@ -499,33 +499,33 @@ Esercizi
 **Esercizio 1:** Riscrivi il tuo calcolo della paga in modo da dare al dipendente 1,5 volte la tariffa oraria per le ore lavorate oltre le 40.
 
 ~~~~
-Enter Hours: 45
-Enter Rate: 10
-Pay: 475.0
+Inserisci le ore: 45
+Inserisci la tariffa: 10
+Paga: 475.0
 ~~~~
 
 
 **Esercizio 2:** Riscrivi il tuo programma della paga usando `try` ed `except`, in modo che gestisca con eleganza un input non numerico, stampando un messaggio e uscendo dal programma. Ecco due esecuzioni del programma:
 
 ~~~~
-Enter Hours: 20
-Enter Rate: nine
-Error, please enter numeric input
+Inserisci le ore: 20
+Inserisci la tariffa: nove
+Errore, inserisci un valore numerico
 ~~~~
 
 
 
 
 ~~~~
-Enter Hours: forty
-Error, please enter numeric input
+Inserisci le ore: quaranta
+Errore, inserisci un valore numerico
 ~~~~
 
 
 **Esercizio 3:** Scrivi un programma che chieda un punteggio compreso tra `0.0` e `1.0`. Se il punteggio è fuori dall'intervallo, stampa un messaggio di errore. Se il punteggio è compreso tra `0.0` e `1.0`, stampa un voto usando la tabella seguente:
 
 ~~~~
- Score   Grade
+Punteggio  Voto
 >= 0.9     A
 >= 0.8     B
 >= 0.7     C
@@ -537,7 +537,7 @@ Error, please enter numeric input
 
 
 ~~~~
-Enter score: 0.95
+Inserisci il punteggio: 0.95
 A
 ~~~~
 
@@ -545,23 +545,23 @@ A
 
 
 ~~~~
-Enter score: perfect
-Bad score
+Inserisci il punteggio: perfetto
+Punteggio non valido
 ~~~~
 
 
 
 
 ~~~~
-Enter score: 10.0
-Bad score
+Inserisci il punteggio: 10.0
+Punteggio non valido
 ~~~~
 
 
 
 
 ~~~~
-Enter score: 0.75
+Inserisci il punteggio: 0.75
 C
 ~~~~
 
@@ -569,7 +569,7 @@ C
 
 
 ~~~~
-Enter score: 0.5
+Inserisci il punteggio: 0.5
 F
 ~~~~
 
