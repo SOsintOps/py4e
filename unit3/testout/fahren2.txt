@@ -1,1 +1,1 @@
-Enter Fahrenheit Temperature:Please enter a number
+Inserisci la temperatura in Fahrenheit:Devi inserire un numero

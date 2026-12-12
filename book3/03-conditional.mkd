@@ -301,7 +301,7 @@ Se eseguiamo questo codice e gli diamo un input non valido, fallisce semplicemen
 
 ~~~~
 python fahren.py
-Enter Fahrenheit Temperature:72
+Inserisci la temperatura in Fahrenheit:72
 22.22222222222222
 ~~~~
 
@@ -310,7 +310,7 @@ Enter Fahrenheit Temperature:72
 
 ~~~~
 python fahren.py
-Enter Fahrenheit Temperature:fred
+Inserisci la temperatura in Fahrenheit:fred
 Traceback (most recent call last):
   File "fahren.py", line 2, in <module>
     fahr = float(inp)
@@ -330,7 +330,7 @@ Per prima cosa Python esegue la sequenza di istruzioni del blocco `try`. Se tutt
 
 ~~~~
 python fahren2.py
-Enter Fahrenheit Temperature:72
+Inserisci la temperatura in Fahrenheit:72
 22.22222222222222
 ~~~~
 
@@ -339,8 +339,8 @@ Enter Fahrenheit Temperature:72
 
 ~~~~
 python fahren2.py
-Enter Fahrenheit Temperature:fred
-Please enter a number
+Inserisci la temperatura in Fahrenheit:fred
+Devi inserire un numero
 ~~~~
 
 

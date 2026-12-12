@@ -1,1 +1,1 @@
-Enter Fahrenheit Temperature:5.555555555555555
+Inserisci la temperatura in Fahrenheit:5.555555555555555
