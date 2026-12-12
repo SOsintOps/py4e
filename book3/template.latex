@@ -159,6 +159,16 @@ $for(header-includes)$
 $header-includes$
 $endfor$
 
+% Avoid a section title with only a few lines below it at the bottom of a page:
+% if less than 6 lines (4 for a subsection) are free, start the section on the next page.
+\usepackage{needspace}
+\usepackage{etoolbox}
+\pretocmd{\section}{\needspace{6\baselineskip}}{}{}
+\pretocmd{\subsection}{\needspace{4\baselineskip}}{}{}
+% No single lines at the top or bottom of a page.
+\widowpenalty=10000
+\clubpenalty=10000
+
 \makeatletter
 \renewcommand*\l@section{\@dottedtocline{1}{1em}{3em}}
 \makeatother
