@@ -62,19 +62,19 @@ Spesso l'XML ha più nodi e dobbiamo scrivere un ciclo per elaborarli tutti. Nel
 Il metodo `findall` recupera una lista Python di sottoalberi che rappresentano le strutture `user` nell'albero XML. Poi possiamo scrivere un ciclo `for` che esamina ogni nodo `user` e ne stampa gli elementi di testo `name` e `id`, oltre all'attributo `x`.
 
 ~~~~
-User count: 4
-Name Chuck
+Numero di utenti: 4
+Nome Chuck
 Id 001
-Attribute 2
-Name Brent
+Attributo 2
+Nome Brent
 Id 009
-Attribute 7
-Name Vittore
+Attributo 7
+Nome Vittore
 Id 017
-Attribute 3
-Name Sandro
+Attributo 3
+Nome Sandro
 Id 025
-Attribute 4
+Attributo 4
 ~~~~
 
 È importante includere nella chiamata al metodo `findall` tutti gli elementi padre, tranne quello di primo livello (ad esempio `users/user`). Altrimenti Python non troverà i nodi desiderati.
@@ -107,17 +107,17 @@ input = '''
 stuff = ET.fromstring(input)
 
 lst = stuff.findall('users/user')
-print('User count:', len(lst))
+print('Numero di utenti:', len(lst))
 
 lst2 = stuff.findall('user')
-print('User count:', len(lst2))
+print('Numero di utenti:', len(lst2))
 ~~~~
 
 `lst` contiene tutti gli elementi `user` annidati nel loro padre `users`. `lst2` cerca gli elementi `user` che stanno direttamente nell'elemento di primo livello `stuff`, senza essere annidati in un altro elemento, e lì non ce n'è nessuno.
 
 ~~~~
-User count: 4
-User count: 0
+Numero di utenti: 4
+Numero di utenti: 0
 ~~~~
 
 JavaScript Object Notation - JSON
@@ -163,19 +163,19 @@ Se confronti il codice che estrae i dati dal JSON e dall'XML analizzati, vedrai 
 L'output di questo programma è identico a quello della versione XML vista sopra.
 
 ~~~~
-User count: 4
-Name Chuck
+Numero di utenti: 4
+Nome Chuck
 Id 001
-Attribute 2
-Name Brent
+Attributo 2
+Nome Brent
 Id 009
-Attribute 7
-Name Vittore
+Attributo 7
+Nome Vittore
 Id 017
-Attribute 3
-Name Sandro
+Attributo 3
+Nome Sandro
 Id 025
-Attribute 4
+Attributo 4
 ~~~~
 
 In generale, per i servizi web il settore tende ad abbandonare XML in favore di JSON. Poiché JSON è più semplice e corrisponde in modo più diretto alle strutture dati native che abbiamo già nei linguaggi di programmazione, con JSON il codice che analizza ed estrae i dati è di solito più semplice e più diretto. Ma XML è più autodescrittivo di JSON, e per questo ci sono alcune applicazioni in cui XML conserva un vantaggio. Ad esempio, la maggior parte dei programmi di videoscrittura memorizza internamente i documenti in XML invece che in JSON.
