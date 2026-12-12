@@ -215,7 +215,7 @@ Ecco come viene eseguito il programma:
 
 ~~~~
 python curl2.py
-230210 characters copied.
+230210 caratteri copiati.
 ~~~~
 
 Analizzare l'HTML e fare lo scraping del web
@@ -271,7 +271,7 @@ La libreria `ssl` permette a questo programma di accedere ai siti web che impong
 Quando eseguiamo il programma e inseriamo un URL, otteniamo l'output seguente:
 
 ~~~~
-Enter - https://docs.python.org
+Indirizzo: https://docs.python.org
 https://docs.python.org/3/index.html
 https://www.python.org/
 https://docs.python.org/3.8/
@@ -322,7 +322,7 @@ Il programma chiede un indirizzo web, poi apre la pagina web, ne legge i dati e 
 Durante l'esecuzione, il programma produce l'output seguente:
 
 ~~~~
-Enter - https://docs.python.org
+Indirizzo: https://docs.python.org
 genindex.html
 py-modindex.html
 https://www.python.org/
@@ -376,13 +376,13 @@ Puoi usare BeautifulSoup anche per estrarre le varie parti di ogni tag:
 
 ~~~~
 python urllink2.py
-Enter - http://www.dr-chuck.com/page1.htm
+Indirizzo: http://www.dr-chuck.com/page1.htm
 TAG: <a href="http://www.dr-chuck.com/page2.htm">
 Second Page</a>
 URL: http://www.dr-chuck.com/page2.htm
-Contents:
+Contenuto:
 Second Page
-Attrs: {'href': 'http://www.dr-chuck.com/page2.htm'}
+Attributi: {'href': 'http://www.dr-chuck.com/page2.htm'}
 ~~~~
 
 `html.parser` è il parser HTML incluso nella libreria standard di Python 3. Le informazioni sugli altri parser HTML sono disponibili su:

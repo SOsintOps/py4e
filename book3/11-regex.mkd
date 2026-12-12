@@ -433,16 +433,16 @@ Esercizi
 
 ~~~~
 $ python grep.py
-Enter a regular expression: ^Author
-mbox.txt had 1798 lines that matched ^Author
+Inserisci un'espressione regolare: ^Author
+mbox.txt ha 1798 righe che corrispondono a ^Author
 
 $ python grep.py
-Enter a regular expression: ^X-
-mbox.txt had 14368 lines that matched ^X-
+Inserisci un'espressione regolare: ^X-
+mbox.txt ha 14368 righe che corrispondono a ^X-
 
 $ python grep.py
-Enter a regular expression: java$
-mbox.txt had 4218 lines that matched java$
+Inserisci un'espressione regolare: java$
+mbox.txt ha 4218 righe che corrispondono a java$
 ~~~~
 
 **Esercizio 2:** Scrivi un programma che cerchi le righe della forma:

@@ -43,8 +43,8 @@ Le triple virgolette singole (`'''`), così come le triple virgolette doppie (`"
 La chiamata a `fromstring` converte la stringa che rappresenta l'XML in un "albero" di elementi XML. Una volta che l'XML è in forma di albero, abbiamo una serie di metodi che possiamo chiamare per estrarre parti dei dati dalla stringa XML. Il metodo `find` cerca nell'albero XML e recupera l'elemento che corrisponde al tag indicato.
 
 ~~~~
-Name: Chuck
-Attr: yes
+Nome: Chuck
+Attributo: yes
 ~~~~
 
 Usare un parser XML come `ElementTree` ha un vantaggio: l'XML di questo esempio è piuttosto semplice, ma in realtà le regole che rendono valido un documento XML sono molte; con `ElementTree` possiamo estrarre dati da XML senza preoccuparci delle regole della sua sintassi.
