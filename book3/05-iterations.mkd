@@ -119,21 +119,21 @@ Se commetti l'errore di eseguire questo codice, imparerai in fretta a fermare su
 
 Anche se questo è un ciclo infinito disfunzionale, possiamo comunque usare questo schema per costruire cicli utili, a patto di aggiungere con cura al corpo del ciclo il codice che esce esplicitamente dal ciclo con `break` quando abbiamo raggiunto la condizione di uscita.
 
-Ad esempio, supponi di voler accettare input dall'utente finché non digita `done`. Potresti scrivere:
+Ad esempio, supponi di voler accettare input dall'utente finché non digita `fatto`. Potresti scrivere:
 
 \VerbatimInput{../code3/copytildone1.py}
 
 La condizione del ciclo è `True`, che è sempre vera, quindi il ciclo viene ripetuto finché non incontra l'istruzione `break`.
 
-A ogni passaggio il programma mostra all'utente una parentesi angolare come prompt. Se l'utente digita `done`, l'istruzione `break` fa uscire dal ciclo. Altrimenti il programma ripete tutto ciò che l'utente digita e torna all'inizio del ciclo. Ecco un esempio di esecuzione:
+A ogni passaggio il programma mostra all'utente una parentesi angolare come prompt. Se l'utente digita `fatto`, l'istruzione `break` fa uscire dal ciclo. Altrimenti il programma ripete tutto ciò che l'utente digita e torna all'inizio del ciclo. Ecco un esempio di esecuzione:
 
 ~~~~
-> hello there
-hello there
-> finished
-finished
-> done
-Done!
+> ciao ciao
+ciao ciao
+> ottimo
+ottimo
+> fatto
+Fatto!
 ~~~~
 
 
@@ -146,20 +146,20 @@ Terminare le iterazioni con `continue`
 \index{istruzione!continue}
 A volte, durante un'iterazione di un ciclo, vuoi terminare l'iterazione corrente e passare subito alla successiva. In questo caso puoi usare l'istruzione `continue` per saltare all'iterazione successiva senza completare il corpo del ciclo per l'iterazione corrente.
 
-Ecco un esempio di ciclo che copia il suo input finché l'utente non digita `done`, ma tratta le righe che iniziano con il carattere cancelletto come righe da non stampare (un po' come i commenti di Python).
+Ecco un esempio di ciclo che copia il suo input finché l'utente non digita `fatto`, ma tratta le righe che iniziano con il carattere cancelletto come righe da non stampare (un po' come i commenti di Python).
 
 \VerbatimInput{../code3/copytildone2.py}
 
 Ecco un esempio di esecuzione di questo nuovo programma con l'aggiunta di `continue`.
 
 ~~~~
-> hello there
-hello there
-> # don't print this
-> print this!
-print this!
-> done
-Done!
+> ciao ciao
+ciao ciao
+> # non stampare questo
+> stampa questo!
+stampa questo!
+> fatto
+Fatto!
 ~~~~
 
 

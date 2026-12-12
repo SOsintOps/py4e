@@ -1,6 +1,6 @@
 while True:
     line = input('> ')
-    if line == 'done':
+    if line == 'fatto':
         break
     print(line)
-print('Done!')
+print('Fatto!')
