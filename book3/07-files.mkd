@@ -235,12 +235,12 @@ Leggiamo il nome del file dall'utente, lo mettiamo in una variabile chiamata `fn
 
 ~~~~
 python search6.py
-Enter the file name: mbox.txt
-There were 1797 subject lines in mbox.txt
+Inserisci il nome del file: mbox.txt
+Ci sono 1797 righe 'Subject' in mbox.txt
 
 python search6.py
-Enter the file name: mbox-short.txt
-There were 27 subject lines in mbox-short.txt
+Inserisci il nome del file: mbox-short.txt
+Ci sono 27 righe 'Subject' in mbox-short.txt
 ~~~~
 
 Prima di sbirciare la prossima sezione, dai un'occhiata al programma qui sopra e chiediti: "Cosa potrebbe mai andare storto qui?" oppure: "Cosa potrebbe fare il nostro amichevole utente per far uscire in malo modo il nostro bel programmino con un traceback, facendoci fare una figura non proprio brillante agli occhi dei nostri utenti?"
@@ -254,14 +254,14 @@ E se il nostro utente digita qualcosa che non è il nome di un file?
 
 ~~~~
 python search6.py
-Enter the file name: missing.txt
+Inserisci il nome del file: missing.txt
 Traceback (most recent call last):
   File "search6.py", line 2, in <module>
     fhand = open(fname)
 FileNotFoundError: [Errno 2] No such file or directory: 'missing.txt'
 
 python search6.py
-Enter the file name: na na boo boo
+Inserisci il nome del file: na na boo boo
 Traceback (most recent call last):
   File "search6.py", line 2, in <module>
     fhand = open(fname)
@@ -290,12 +290,12 @@ La funzione `exit` termina il programma. È una funzione che chiamiamo e che non
 
 ~~~~
 python search7.py
-Enter the file name: mbox.txt
-There were 1797 subject lines in mbox.txt
+Inserisci il nome del file: mbox.txt
+Ci sono 1797 righe 'Subject' in mbox.txt
 
 python search7.py
-Enter the file name: na na boo boo
-File cannot be opened: na na boo boo
+Inserisci il nome del file: na na boo boo
+Impossibile aprire il file: na na boo boo
 ~~~~
 
 \index{Pythonic}
@@ -449,15 +449,15 @@ A volte, quando i programmatori si annoiano o vogliono divertirsi un po', aggiun
 
 ~~~~
 python egg.py
-Enter the file name: mbox.txt
-There were 1797 subject lines in mbox.txt
+Inserisci il nome del file: mbox.txt
+Ci sono 1797 righe 'Subject' in mbox.txt
 
 python egg.py
-Enter the file name: missing.tyxt
-File cannot be opened: missing.tyxt
+Inserisci il nome del file: missing.tyxt
+Impossibile aprire il file: missing.tyxt
 
 python egg.py
-Enter the file name: na na boo boo
+Inserisci il nome del file: na na boo boo
 GNE GNE GNE - Ci sei cascato!
 ~~~~
 
