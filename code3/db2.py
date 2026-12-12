@@ -9,7 +9,7 @@ cur.execute('INSERT INTO Track (title, plays) VALUES (?, ?)',
     ('My Way', 15))
 conn.commit()
 
-print('Track:')
+print('Brano:')
 cur.execute('SELECT title, plays FROM Track')
 for row in cur:
      print(row)

@@ -5,10 +5,10 @@ class PartyAnimal:
 
    def party(self) :
      self.x = self.x + 1
-     print("So far",self.x)
+     print("Finora",self.x)
 
 an = PartyAnimal()
-print ("Type", type(an))
+print ("Tipo", type(an))
 print ("Dir ", dir(an))
-print ("Type", type(an.x))
-print ("Type", type(an.party))
+print ("Tipo", type(an.x))
+print ("Tipo", type(an.party))

@@ -28,7 +28,7 @@ CREATE TABLE Member (
 )
 ''')
 
-fname = input('Enter file name: ')
+fname = input('Inserisci il nome del file: ')
 if len(fname) < 1:
     fname = 'roster_data_sample.json'
 

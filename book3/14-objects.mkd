@@ -190,9 +190,9 @@ In questa variante accediamo al codice che sta all'interno della classe e passia
 Quando viene eseguito, il programma produce l'output seguente:
 
 ~~~~
-So far 1
-So far 2
-So far 3
+Finora 1
+Finora 2
+Finora 3
 ~~~~
 
 L'oggetto viene costruito e il metodo `party` viene chiamato tre volte; ogni chiamata incrementa e stampa il valore di `x` all'interno dell'oggetto `an`.
@@ -210,13 +210,13 @@ Come abbiamo visto, in Python tutte le variabili hanno un tipo. Possiamo usare l
 Quando viene eseguito, questo programma produce l'output seguente:
 
 ~~~~
-Type <class '__main__.PartyAnimal'>
+Tipo <class '__main__.PartyAnimal'>
 Dir  ['__class__', '__delattr__', ...
 '__sizeof__', '__static_attributes__', '__str__',
 '__subclasshook__',
 '__weakref__', 'party', 'x']
-Type <class 'int'>
-Type <class 'method'>
+Tipo <class 'int'>
+Tipo <class 'method'>
 ~~~~
 
 Puoi vedere che con la parola chiave `class` abbiamo creato un nuovo tipo. Dall'output di `dir` noti che nell'oggetto sono disponibili sia l'attributo intero `x` sia il metodo `party`.
@@ -237,11 +237,11 @@ Se vogliamo che l'oggetto si accorga dei momenti della costruzione e della distr
 Quando viene eseguito, questo programma produce l'output seguente:
 
 ~~~~
-I am constructed
-So far 1
-So far 2
-I am destructed 2
-an contains 42
+Sono stato costruito
+Finora 1
+Finora 2
+Sono stato distrutto 2
+an contiene 42
 ~~~~
 
 Mentre costruisce l'oggetto, Python chiama il metodo `__init__` per darci la possibilità di impostare alcuni valori predefiniti o iniziali dell'oggetto. Quando Python incontra la riga:
@@ -278,11 +278,11 @@ self.name = nam
 L'output del programma mostra che gli oggetti (`s` e `j`) contengono ciascuno le proprie copie indipendenti di `x` e di `name`:
 
 ~~~~
-Marta constructed
-Marta party count 1
-Marco constructed
-Marco party count 1
-Marta party count 2
+Marta costruito
+Marta conteggio feste 1
+Marco costruito
+Marco conteggio feste 1
+Marta conteggio feste 2
 ~~~~
 
 Ereditarietà

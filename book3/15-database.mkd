@@ -105,7 +105,7 @@ Poi usiamo il comando `SELECT` per recuperare dalla tabella le righe appena inse
 L'output del programma è il seguente:
 
 ~~~~
-Track:
+Brano:
 ('Thunderstruck', 20)
 ('My Way', 15)
 ~~~~
