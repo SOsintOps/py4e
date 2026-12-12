@@ -108,24 +108,24 @@ Puoi scaricare ed estrarre questa applicazione da:
 Il primo programma (`spider.py`) scansiona un sito web e copia una serie di pagine nel database (`spider.sqlite`), registrando i link tra le pagine. Puoi riavviare da zero il processo in qualsiasi momento eliminando il file `spider.sqlite` ed eseguendo di nuovo `spider.py`.
 
 ~~~~
-Enter web url or enter: http://www.dr-chuck.com/
+Indirizzo web o Invio: http://www.dr-chuck.com/
 ['http://www.dr-chuck.com']
-How many pages:2
+Quante pagine:2
 1 http://www.dr-chuck.com/ 12
 2 http://www.dr-chuck.com/csev-blog/ 57
-How many pages:
+Quante pagine:
 ~~~~
 
 In questa esecuzione di esempio gli abbiamo detto di scansionare un sito web e di recuperare due pagine. Se riavvii il programma e gli fai scansionare altre pagine, non ripasserà sulle pagine già presenti nel database. Quando riparte, va su una pagina a caso non ancora scansionata e comincia da lì. Così ogni nuova esecuzione di `spider.py` si somma alle precedenti.
 
 ~~~~
-Enter web url or enter: http://www.dr-chuck.com/
+Indirizzo web o Invio: http://www.dr-chuck.com/
 ['http://www.dr-chuck.com']
-How many pages:3
+Quante pagine:3
 3 http://www.dr-chuck.com/csev-blog 57
 4 http://www.dr-chuck.com/dr-chuck/resume/speaking.htm 1
 5 http://www.dr-chuck.com/dr-chuck/resume/index.htm 13
-How many pages:
+Quante pagine:
 ~~~~
 
 Nello stesso database puoi avere più punti di partenza: nel programma si chiamano `webs`. Lo spider sceglie a caso la prossima pagina da scansionare tra tutti i link non ancora visitati di tutti i `webs`.
@@ -137,7 +137,7 @@ Se vuoi fare il dump del contenuto del file `spider.sqlite`, puoi eseguire `spdu
 (3, None, 1.0, 4, 'http://www.dr-chuck.com/dr-chuck/resume/speaking.htm')
 (1, None, 1.0, 2, 'http://www.dr-chuck.com/csev-blog/')
 (1, None, 1.0, 5, 'http://www.dr-chuck.com/dr-chuck/resume/index.htm')
-4 rows.
+4 righe.
 ~~~~
 
 Qui vedi il numero di link in entrata, il vecchio PageRank, il nuovo PageRank, l'`id` della pagina e il suo URL. Il programma `spdump.py` mostra solo le pagine che hanno almeno un link in entrata.
@@ -145,7 +145,7 @@ Qui vedi il numero di link in entrata, il vecchio PageRank, il nuovo PageRank, l
 Quando nel database ci sono alcune pagine, puoi calcolarne il PageRank con il programma `sprank.py`. Ti basta dirgli quante iterazioni di PageRank eseguire.
 
 ~~~~
-How many iterations:2
+Quante iterazioni:2
 1 0.546848992536
 2 0.226714939664
 [(1, 0.559), (2, 0.659), (3, 0.985), (4, 2.135), (5, 0.659)]
@@ -158,7 +158,7 @@ Puoi fare di nuovo il dump del database per vedere che il PageRank è stato aggi
 (3, 1.0, 2.135, 4, 'http://www.dr-chuck.com/dr-chuck/resume/speaking.htm')
 (1, 1.0, 0.659, 2, 'http://www.dr-chuck.com/csev-blog/')
 (1, 1.0, 0.659, 5, 'http://www.dr-chuck.com/dr-chuck/resume/index.htm')
-4 rows.
+4 righe.
 ~~~~
 
 Puoi eseguire `sprank.py` tutte le volte che vuoi: a ogni esecuzione si limiterà ad affinare il PageRank. Puoi anche eseguire `sprank.py` qualche volta, poi scansionare qualche altra pagina con `spider.py` e infine eseguire `sprank.py` per far convergere di nuovo i valori del PageRank. Di solito un motore di ricerca esegue di continuo entrambi i programmi, quello di scansione e quello di classificazione.
@@ -166,7 +166,7 @@ Puoi eseguire `sprank.py` tutte le volte che vuoi: a ogni esecuzione si limiter�
 Se vuoi ricominciare da capo il calcolo del PageRank senza scansionare di nuovo le pagine web, puoi usare `spreset.py` e poi riavviare `sprank.py`.
 
 ~~~~
-How many iterations:50
+Quante iterazioni:50
 1 0.546848992536
 2 0.226714939664
 3 0.0659516187242
@@ -191,9 +191,9 @@ A ogni iterazione dell'algoritmo PageRank il programma stampa la variazione medi
 Se vuoi visualizzare le pagine che al momento hanno il PageRank più alto, esegui `spjson.py`: il programma legge il database e scrive in formato JSON i dati delle pagine con più link, da vedere in un browser web.
 
 ~~~~
-Creating JSON output on spider.js...
-How many nodes? 30
-Open force.html in a browser to view the visualization
+Creazione dell'output JSON in spider.js...
+Quanti nodi? 30
+Apri force.html in un browser per vedere la visualizzazione
 ~~~~
 
 Puoi vedere questi dati aprendo il file `force.html` nel browser web. La pagina mostra i nodi e i link disposti automaticamente. Puoi fare clic su qualsiasi nodo e trascinarlo, e puoi anche fare doppio clic su un nodo per sapere quale URL rappresenta.
@@ -226,7 +226,7 @@ Il file `gmane.py` funziona come uno spider responsabile dotato di cache: proced
 Ecco un'esecuzione di `gmane.py` che recupera gli ultimi cinque messaggi della mailing list degli sviluppatori di Sakai:
 
 ~~~~
-How many messages:10
+Quanti messaggi:10
 http://mbox.dr-chuck.net/sakai.devel/51410/51411 9460
     nealcaidin@sakaifoundation.org 2013-04-05 re: [building ...
 http://mbox.dr-chuck.net/sakai.devel/51411/51412 3379
@@ -255,7 +255,7 @@ Il secondo processo consiste nell'eseguire il programma `gmodel.py`. Il programm
 Ogni volta che viene eseguito, `gmodel.py` cancella e ricostruisce `index.sqlite`; così puoi regolare i parametri del programma e modificare le tabelle di mappatura in `mapping.sqlite` per mettere a punto la pulizia dei dati. Ecco un esempio di esecuzione di `gmodel.py`. Il programma stampa una riga ogni 250 messaggi di posta elaborati, così puoi vedere che il lavoro va avanti: l'esecuzione può durare un bel po', perché c'è quasi un gigabyte di dati di posta da elaborare.
 
 ~~~~
-Loaded allsenders 1588 and mapping 28 dns mapping 1
+Mittenti caricati 1588 e mapping 28 mapping dns 1
 1 2005-12-08T23:34:30-06:00 ggolden22@mac.com
 251 2005-12-22T10:03:20-08:00 tpamsler@ucdavis.edu
 501 2006-01-12T11:17:34-05:00 lance@indiana.edu
@@ -300,17 +300,17 @@ Mentre esamini i dati, puoi eseguire `gmodel.py` più e più volte e aggiungere 
 La prima analisi dei dati, la più semplice, consiste nello stabilire "chi ha inviato più messaggi?" e "quale organizzazione ha inviato più messaggi?". Per farla si usa `gbasic.py`:
 
 ~~~~
-How many to dump? 5
-Loaded messages= 51330 subjects= 25033 senders= 1584
+Quanti ne vuoi? 5
+Messaggi caricati= 51330 oggetti= 25033 mittenti= 1584
 
-Top 5 Email list participants
+I primi 5 partecipanti alla lista email
 steve.swinsburg@gmail.com 2657
 azeckoski@unicon.net 1742
 ieb@tfd.co.uk 1591
 csev@umich.edu 1304
 david.horwitz@uct.ac.za 1184
 
-Top 5 Email list organizations
+Le prime 5 organizzazioni della lista email
 gmail.com 7339
 umich.edu 6243
 uct.ac.za 2451
@@ -323,8 +323,8 @@ Nota quanto è più veloce `gbasic.py` rispetto a `gmane.py` o anche a `gmodel.p
 Con il file `gword.py` puoi produrre una semplice visualizzazione della frequenza delle parole nell'oggetto dei messaggi:
 
 ~~~~
-Range of counts: 33229 129
-Output written to gword.js
+Intervallo dei conteggi: 33229 129
+Output scritto in gword.js
 ~~~~
 
 Il programma produce il file `gword.js`, che puoi visualizzare con `gword.htm` per ottenere una *nuvola di parole* (word cloud) simile a quella all'inizio di questa sezione.
@@ -332,12 +332,12 @@ Il programma produce il file `gword.js`, che puoi visualizzare con `gword.htm` p
 Una seconda visualizzazione è prodotta da `gline.py`. Il programma calcola la partecipazione via email delle organizzazioni nel corso del tempo.
 
 ~~~~
-Loaded messages= 51330 senders= 1584
-Top 10 Organizations
+Messaggi caricati= 51330 mittenti= 1584
+Le 10 organizzazioni principali
 ['gmail.com', 'umich.edu', 'uct.ac.za', 'indiana.edu',
 'unicon.net', 'tfd.co.uk', 'berkeley.edu', 'longsight.com',
 'stanford.edu', 'ox.ac.uk']
-Output written to gline.js
+Output scritto in gline.js
 ~~~~
 
 L'output viene scritto in `gline.js`, che si visualizza con `gline.htm`.

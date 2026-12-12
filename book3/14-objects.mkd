@@ -311,12 +311,12 @@ La sintassi `super()` dice a Python di chiamare il metodo `__init__` della class
 Durante l'esecuzione del programma creiamo `s` e `j` come istanze indipendenti di `PartyAnimal` e di `CricketFan`. L'oggetto `j` ha delle capacità in più rispetto all'oggetto `s`.
 
 ~~~~
-Marta constructed
-Marta party count 1
-Marco constructed
-Marco party count 1
-Marco party count 2
-Marco points 6
+Marta costruito
+Marta conteggio feste 1
+Marco costruito
+Marco conteggio feste 1
+Marco conteggio feste 2
+Marco punti 6
 ['__class__', '__delattr__', ... '__weakref__',
 'name', 'party', 'points', 'six', 'x']
 ~~~~

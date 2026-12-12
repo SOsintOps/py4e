@@ -9,7 +9,7 @@ class CricketFan(PartyAnimal):
    def six(self):
       self.points = self.points + 6
       self.party()
-      print(self.name,"points",self.points)
+      print(self.name,"punti",self.points)
 
 s = PartyAnimal("Marta")
 s.party()
