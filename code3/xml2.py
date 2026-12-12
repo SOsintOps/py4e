@@ -9,7 +9,15 @@ input = '''
     </user>
     <user x="7">
       <id>009</id>
-      <name>Mattia</name>
+      <name>Brent</name>
+    </user>
+    <user x="3">
+      <id>017</id>
+      <name>Vittore</name>
+    </user>
+    <user x="4">
+      <id>025</id>
+      <name>Sandro</name>
     </user>
   </users>
 </stuff>'''

@@ -8,7 +8,15 @@ data = '''
   } ,
   { "id" : "009",
     "x" : "7",
-    "name" : "Mattia"
+    "name" : "Brent"
+  } ,
+  { "id" : "017",
+    "x" : "3",
+    "name" : "Vittore"
+  } ,
+  { "id" : "025",
+    "x" : "4",
+    "name" : "Sandro"
   }
 ]'''
 
