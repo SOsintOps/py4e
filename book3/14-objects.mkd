@@ -212,7 +212,8 @@ Quando viene eseguito, questo programma produce l'output seguente:
 ~~~~
 Type <class '__main__.PartyAnimal'>
 Dir  ['__class__', '__delattr__', ...
-'__sizeof__', '__str__', '__subclasshook__',
+'__sizeof__', '__static_attributes__', '__str__',
+'__subclasshook__',
 '__weakref__', 'party', 'x']
 Type <class 'int'>
 Type <class 'method'>
