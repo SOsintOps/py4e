@@ -21,7 +21,8 @@ rm -f tmp.* *.tmp *.aux
 pandoc A0-preface.mkd -o tmp.prefacex.tex
 sed < tmp.prefacex.tex 's/section{/section*{/' > tmp.preface.tex
 cat [0-9]*.mkd | $MY_PYTHON verbatim.py | tr -d '\001' > tmp.verbatim 
-pandoc -s -N -f markdown+definition_lists -t latex --toc --default-image-extension=png -V fontsize:10pt -V documentclass:book --template=template.latex -o tmp.tex < tmp.verbatim 
+# lang: LaTeX writes "Capitolo", "Appendice", "Figura" instead of the English words
+pandoc -s -N -f markdown+definition_lists -t latex --toc --default-image-extension=png -V lang=italian -V mainlang=italian -V fontsize:10pt -V documentclass:book --template=template.latex -o tmp.tex < tmp.verbatim 
 pandoc [A-Z][A-Z]*.mkd -o tmp.app.tex
 
 sed < tmp.app.tex -e 's/subsubsection{/xyzzy{/' -e 's/subsection{/plugh{/' -e 's/section{/chapter{/' -e 's/xyzzy{/subsection{/' -e 's/plugh{/section{/'  > tmp.appendix.tex
