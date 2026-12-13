@@ -89,6 +89,7 @@ $if(verbatim-in-note)$
 $endif$
 $if(tables)$
 \usepackage{longtable,booktabs}
+\newcounter{none} % for tables without a caption: pandoc 3 sets \LTcaptype to "none"
 $endif$
 % Always load graphicx since pandocbounded may be used even if graphics variable not set
 \usepackage{graphicx}
