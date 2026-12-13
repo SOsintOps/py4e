@@ -31,7 +31,8 @@ if [ -f .chinese ] ; then
 else
     cat [0-9]*.mkd | $MY_PYTHON verbatim.py | tr -d '\001' > tmp.verbatim 
     # lang: LaTeX writes "Capitolo", "Appendice", "Figura" instead of the English words
-    pandoc -s -N -f markdown+definition_lists -t latex --toc --default-image-extension=jpg -V lang=italian -V mainlang=italian -V fontsize:10pt -V documentclass:book --template=template.latex -o tmp.tex < tmp.verbatim 
+    # --wrap=none: texpatch.py needs each \includegraphics on one line, also with a long alt text
+    pandoc -s -N --wrap=none -f markdown+definition_lists -t latex --toc --default-image-extension=jpg -V lang=italian -V mainlang=italian -V fontsize:10pt -V documentclass:book --template=template.latex -o tmp.tex < tmp.verbatim 
     pandoc [A-Z][A-Z]*.mkd -o tmp.app.tex
 fi
 
