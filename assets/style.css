@@ -1,5 +1,29 @@
+@font-face {
+  font-family: 'EasyReadingPRO';
+  src: url('fonts/easyreading-pro/EasyReadingPRO.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'EasyReadingPRO';
+  src: url('fonts/easyreading-pro/EasyReadingPROBold.woff') format('woff');
+  font-weight: bold;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'EasyReadingPRO';
+  src: url('fonts/easyreading-pro/EasyReadingPROItalic.woff') format('woff');
+  font-weight: normal;
+  font-style: italic;
+}
+@font-face {
+  font-family: 'EasyReadingPRO';
+  src: url('fonts/easyreading-pro/EasyReadingPROBoldItalic.woff') format('woff');
+  font-weight: bold;
+  font-style: italic;
+}
 body {
-  font-family: arial, sans-serif;
+  font-family: 'EasyReadingPRO', arial, sans-serif;
 }
 .mobile-menu a{
   font-size: 20px;
