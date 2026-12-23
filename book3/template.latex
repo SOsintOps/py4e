@@ -31,7 +31,9 @@ $endif$
   \defaultfontfeatures{Mapping=tex-text,Scale=MatchLowercase}
   \newcommand{\euro}{€}
 $if(mainfont)$
-    \setmainfont{$mainfont$}
+    % Scale=1: the text keeps the size asked for (10pt). MatchLowercase would
+    % shrink a font with tall lowercase letters, e.g. EasyReading Pro to 8.8pt.
+    \setmainfont[Scale=1]{$mainfont$}
 $endif$
 $if(sansfont)$
     \setsansfont{$sansfont$}
@@ -83,6 +85,33 @@ $endif$
 \usepackage{fancyvrb}
 \RecustomVerbatimCommand{\VerbatimInput}{VerbatimInput}%
 {fontsize=\small,gobble=2}
+\ifxetex
+  % A main font wider than Latin Modern: keep every line inside the page.
+  % Long code lines wrap at a space, with a small arrow where they continue
+  % (the "zh" line break rules above would also break them after a slash).
+  % The locale is a global setting: put it back after each block.
+  \usepackage{fvextra}
+  \fvset{breaklines=true,formatcom=\XeTeXlinebreaklocale ""\relax}
+  \RecustomVerbatimEnvironment{verbatim}{Verbatim}{}
+  \AfterEndEnvironment{Highlighting}{\XeTeXlinebreaklocale "zh"\relax}
+  \AfterEndEnvironment{verbatim}{\XeTeXlinebreaklocale "zh"\relax}
+  \AfterEndEnvironment{Verbatim}{\XeTeXlinebreaklocale "zh"\relax}
+  % Long inline code moves to the next line; long URLs break anywhere.
+  \AtBeginDocument{\setlength{\emergencystretch}{12em}}
+  \PassOptionsToPackage{hyphens}{url}
+  % Running heads one size smaller, two for the longest titles.
+  \makeatletter
+  \newcommand{\fithead}[1]{\sbox\@tempboxa{\small\slshape #1}%
+    \ifdim\wd\@tempboxa>.9\textwidth\sbox\@tempboxa{\footnotesize\slshape #1}\fi
+    \usebox\@tempboxa}
+  \g@addto@macro\ps@headings{%
+    \def\@evenhead{\thepage\hfil\fithead{\leftmark}}%
+    \def\@oddhead{\fithead{\rightmark}\hfil\thepage}}
+  % Room for three-digit page numbers in the table of contents.
+  \renewcommand*{\@pnumwidth}{2em}
+  \makeatother
+  \pagestyle{headings}
+\fi
 
 $if(verbatim-in-note)$
 \VerbatimFootnotes
