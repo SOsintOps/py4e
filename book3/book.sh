@@ -4,6 +4,12 @@
 #    touch .chinese
 # in this folder so as to run the LaTex to make Chinese output
 
+# To typeset the book in EasyReading Pro, touch the file
+#    touch .easyreading
+# in this folder. The font itself is not part of this repo (licensed to
+# this project only) - install it locally first, the build just refers
+# to it by family name.
+
 # Pick your Python
 MY_PYTHON=python
 if which python3; then
@@ -28,6 +34,11 @@ if [ -f .chinese ] ; then
     # pandoc -o c.pdf --latex-engine=xelatex -V mainfont='Adobe Ming Std' 01-intro.mkd
     cat [0-9]*.mkd | $MY_PYTHON verbatim.py | iconv -f utf8 -t ascii//TRANSLIT | tr -d '\001' | tee tmp.verbatim | pandoc -s -N -f markdown+definition_lists -t latex --toc --default-image-extension=eps -V fontsize:10pt -V documentclass:book -V mainfont='Noto Serif CJK SC' --template=template.latex -o tmp.tex
     pandoc -V mainfont='Noto Serif CJK SC' [A-Z][A-Z]*.mkd -o tmp.app.tex
+elif [ -f .easyreading ] ; then
+    # lang, mainlang and --wrap=none: see the default build below
+    cat [0-9]*.mkd | $MY_PYTHON verbatim.py | tr -d '\001' > tmp.verbatim
+    pandoc -s -N --wrap=none -f markdown+definition_lists -t latex --toc --default-image-extension=jpg -V lang=italian -V mainlang=italian -V fontsize:10pt -V documentclass:book -V mainfont='EasyReadingPRO' --pdf-engine=xelatex --template=template.latex -o tmp.tex < tmp.verbatim
+    pandoc [A-Z][A-Z]*.mkd -o tmp.app.tex
 else
     cat [0-9]*.mkd | $MY_PYTHON verbatim.py | tr -d '\001' > tmp.verbatim 
     # lang: LaTeX writes "Capitolo", "Appendice", "Figura" instead of the English words
@@ -43,7 +54,7 @@ diff tmp.sed tmp.tex
 $MY_PYTHON texpatch.py < tmp.sed | tr -d '\001' > tmp.patch
 
 mv tmp.patch tmp.tex
-if [ -f .chinese ] ; then
+if [ -f .chinese ] || [ -f .easyreading ] ; then
     xelatex tmp
     makeindex tmp
     xelatex tmp
