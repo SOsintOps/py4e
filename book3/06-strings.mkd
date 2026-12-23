@@ -427,7 +427,7 @@ Analisi delle stringhe
 
 Spesso vogliamo guardare dentro una stringa e trovare una sottostringa. Ad esempio, se abbiamo davanti una serie di righe formattate come segue:
 
-`From stephen.marquard@`*` uct.ac.za`*` Sat Jan  5 09:14:16 2008`
+`From stephen.marquard@`*`uct.ac.za`*` Sat Jan  5 09:14:16 2008`
 
 e vogliamo estrarre da ogni riga solo la seconda metà dell'indirizzo (cioè `uct.ac.za`), possiamo farlo usando il metodo `find` e lo slicing delle stringhe.
 
