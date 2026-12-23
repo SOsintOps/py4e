@@ -57,6 +57,22 @@ Traduttori: Umberto Buonora, Gianfranco Frisani, Alessandro Rella, Alessandro Ro
 
 Correzione bozze: Silvia Baseggio, Alessandro Rella, Alessandro Rossetti
 
+Carattere tipografico
+-------------------------------------------
+
+In questo libro abbiamo scelto di utilizzare il font EasyReading Pro, un carattere ad alta leggibilità progettato per facilitare la lettura, in particolare per chi ha dislessia. EasyReading Multimedia ha autorizzato l'uso gratuito per il volume, le slide e il sito web, sia in italiano sia in inglese. Questa collaborazione ci permette di mantenere la promessa del titolo: offrire un'opera realmente accessibile a tutti.
+
+Ringraziamo sentitamente Federico Alfonsetti e EasyReading Multimedia per il loro supporto al progetto.
+
+www.easyreading.it
+
+Fotografia di copertina
+-------------------------------------------
+
+La fotografia di copertina di questa edizione è stata gentilmente concessa da Canoa Club Naonis a.s.d. (www.canoaclubnaonis.com): Lago di Barcis, di Domenico Biasotto.
+
+Un ringraziamento sentito a Domenico Biasotto e a tutto il Canoa Club Naonis per la disponibilità.
+
 Elenco dei collaboratori di Python for Informatics
 -------------------------------------------
 
