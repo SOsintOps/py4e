@@ -1,9 +1,9 @@
 
 ---
-title: Python for Everybody
+title: Python per tutti
 author: Charles R Severance
 rights:  Creative Commons Non-Commercial Share Alike 3.0
-language: en-US
+language: it-IT
 cover-image: ../cover3-final.jpg
 ...
 
