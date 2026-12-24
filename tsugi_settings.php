@@ -12,6 +12,11 @@ $CFG->servicedesc = 'Python for Everybody';
 
 // Default theme
 
+$CFG->theme = array(
+    "font-url" => rtrim($CFG->apphome, '/') . "/assets/style.css",
+    "font-family" => "'EasyReadingPRO', Helvetica, Arial, sans-serif",
+);
+
 $CFG->context_title = "Python for Everybody";
 $CFG->tool_folders = array("admin", "../tools", "../mod", "tool");
 
