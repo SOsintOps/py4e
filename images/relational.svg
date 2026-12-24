@@ -2,12 +2,12 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg xmlns:xl="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" version="1.1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 236" width="560" height="236">
   <defs>
-    <font-face font-family="Helvetica Neue" font-size="14" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+    <font-face font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
       <font-face-src>
         <font-face-name name="HelveticaNeue"/>
       </font-face-src>
     </font-face>
-    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+    <font-face font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
       <font-face-src>
         <font-face-name name="HelveticaNeue"/>
       </font-face-src>
@@ -33,22 +33,22 @@
       </g>
       <g id="Graphic_17">
         <text transform="translate(175.5 103.304)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x=".27" y="13">2.3</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="black" x="-2.5" y="13">2.3</tspan>
         </text>
       </g>
       <g id="Graphic_18">
         <text transform="translate(62 41.776)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".112" y="15">Tabella</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x=".112" y="15">Tabella</tspan>
         </text>
       </g>
       <g id="Graphic_19">
         <text transform="translate(13.5625 101.776)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".172" y="15">riga</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x=".172" y="15">riga</tspan>
         </text>
       </g>
       <g id="Graphic_20">
         <text transform="translate(161 11.776001)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".052" y="15">colonna</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x=".052" y="15">colonna</tspan>
         </text>
       </g>
       <g id="Graphic_21">
@@ -63,22 +63,22 @@
       </g>
       <g id="Graphic_24">
         <text transform="translate(427.9375 103.304)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x=".27" y="13">2.3</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="black" x="-2.5" y="13">2.3</tspan>
         </text>
       </g>
       <g id="Graphic_25">
         <text transform="translate(309.9375 41.776)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="1.23125" y="15">Relazione</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="1.23125" y="15">Relazione</tspan>
         </text>
       </g>
       <g id="Graphic_26">
         <text transform="translate(261.5 101.776)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".216" y="15">tupla</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x=".216" y="15">tupla</tspan>
         </text>
       </g>
       <g id="Graphic_27">
         <text transform="translate(411.4375 11.776001)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x=".42" y="15">attributo</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x=".42" y="15">attributo</tspan>
         </text>
       </g>
     </g>

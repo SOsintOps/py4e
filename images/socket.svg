@@ -2,12 +2,12 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg xmlns:xl="http://www.w3.org/1999/xlink" version="1.1" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 478 289" width="478" height="289">
   <defs>
-    <font-face font-family="Helvetica Neue" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+    <font-face font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
       <font-face-src>
         <font-face-name name="HelveticaNeue"/>
       </font-face-src>
     </font-face>
-    <font-face font-family="Helvetica Neue" font-size="14" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
+    <font-face font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" panose-1="2 0 5 3 0 0 0 2 0 4" units-per-em="1000" underline-position="-100" underline-thickness="50" slope="0" x-height="517" cap-height="714" ascent="951.9958" descent="-212.99744" font-weight="400">
       <font-face-src>
         <font-face-name name="HelveticaNeue"/>
       </font-face-src>
@@ -25,20 +25,20 @@
         <rect x="18" y="18" width="135" height="180" rx="8" ry="8" fill="white"/>
         <rect x="18" y="18" width="135" height="180" rx="8" ry="8" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
         <text transform="translate(23 23)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="44.868" y="15">Il tuo</tspan>
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="21.148" y="33.448">programma</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="44.868" y="15">Il tuo</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="21.148" y="33.448">programma</tspan>
         </text>
       </g>
       <g id="Graphic_14">
         <rect x="135" y="72" width="27" height="108" rx="8" ry="8" fill="white"/>
         <rect x="135" y="72" width="27" height="108" rx="8" ry="8" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
         <text transform="translate(140 76.824005)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="3.964" y="13">S</tspan>
-          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="3.18" y="29.392">O</tspan>
-          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="3.446" y="45.783997">C</tspan>
-          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="3.831" y="62.175995">K</tspan>
-          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="4.223" y="78.56799">E</tspan>
-          <tspan font-family="Helvetica Neue" font-size="14" font-weight="400" fill="black" x="4.482" y="94.95999">T</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="black" x="3.964" y="13">S</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="black" x="3.18" y="29.392">O</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="black" x="3.446" y="45.783997">C</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="black" x="3.831" y="62.175995">K</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="black" x="4.223" y="78.56799">E</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="black" x="4.482" y="94.95999">T</tspan>
         </text>
       </g>
       <g id="Group_30">
@@ -46,28 +46,28 @@
           <rect x="63" y="72" width="72" height="27" rx="8" ry="8" fill="white"/>
           <rect x="63" y="72" width="72" height="27" rx="8" ry="8" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
           <text transform="translate(68 76.276)" fill="black">
-            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="7.144" y="15">socket</tspan>
+            <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="7.144" y="15">socket</tspan>
           </text>
         </g>
         <g id="Graphic_33">
           <rect x="63" y="99" width="72" height="27" rx="8" ry="8" fill="white"/>
           <rect x="63" y="99" width="72" height="27" rx="8" ry="8" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
           <text transform="translate(68 103.276)" fill="black">
-            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="2.104" y="15">connect</tspan>
+            <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="2.104" y="15">connect</tspan>
           </text>
         </g>
         <g id="Graphic_32">
           <rect x="63" y="126" width="72" height="27" rx="8" ry="8" fill="white"/>
           <rect x="63" y="126" width="72" height="27" rx="8" ry="8" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
           <text transform="translate(68 130.276)" fill="black">
-            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="13.512" y="15">send</tspan>
+            <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="13.512" y="15">send</tspan>
           </text>
         </g>
         <g id="Graphic_31">
           <rect x="63" y="153" width="72" height="27" rx="8" ry="8" fill="white"/>
           <rect x="63" y="153" width="72" height="27" rx="8" ry="8" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
           <text transform="translate(68 157.276)" fill="black">
-            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="15.888" y="15">recv</tspan>
+            <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="15.888" y="15">recv</tspan>
           </text>
         </g>
       </g>
@@ -78,19 +78,19 @@
         </g>
         <g id="Graphic_41">
           <text transform="translate(212 58.380005)" fill="black">
-            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="34.1" y="15">www.py4e.com</tspan>
-            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="47.58" y="51.448">Pagine web</tspan>
-            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="87.276" y="69.896">.</tspan>
-            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="87.276" y="88.34399">.</tspan>
-            <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="87.276" y="106.79199">.</tspan>
+            <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="34.1" y="15">www.py4e.com</tspan>
+            <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="47.58" y="51.448">Pagine web</tspan>
+            <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="87.276" y="69.896">.</tspan>
+            <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="87.276" y="88.34399">.</tspan>
+            <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="87.276" y="106.79199">.</tspan>
           </text>
         </g>
       </g>
       <g id="Graphic_39">
-        <rect x="162" y="108" width="81" height="27" rx="8" ry="8" fill="white"/>
-        <rect x="162" y="108" width="81" height="27" rx="8" ry="8" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
+        <rect x="162" y="108" width="90" height="27" rx="8" ry="8" fill="white"/>
+        <rect x="162" y="108" width="90" height="27" rx="8" ry="8" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
         <text transform="translate(167 112.276)" fill="black">
-          <tspan font-family="Helvetica Neue" font-size="16" font-weight="400" fill="black" x="10.248" y="15">Porta 80</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="7" y="15">Porta 80</tspan>
         </text>
       </g>
     </g>
