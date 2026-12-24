@@ -39,3 +39,6 @@ book3/translation/book-tl/x.pdf
 tests/vendor
 vendor
 whisper-batch.log
+assets/fonts/easyreading-pro/*.woff
+assets/fonts/easyreading-pro/*.ttf
+assets/fonts/easyreading-pro/*.otf

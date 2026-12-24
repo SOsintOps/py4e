@@ -8,10 +8,6 @@ if ( ! isset($CFG) ) {
     require_once __DIR__ . '/tsugi/config.php';
 }
 
-$foot = '
-<p style="font-size: 0.875rem; color: #333; margin-top: 5em;">
-Copyright Creative Commons Attribution 4.0 - Charles R. Severance
-</p>';
+require_once __DIR__ . '/easyreading-footer-notice.php';
 
-$OUTPUT->setAppFooter($foot);
 $OUTPUT->footer();

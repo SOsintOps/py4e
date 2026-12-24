@@ -12,6 +12,7 @@ $head = substr($HTML, $pos_head_start, $pos_head_end-$pos_head_start);
 $body = substr($HTML, $pos_body, $pos_end-$pos_body);
 require_once "top.php";
 require_once "nav.php";
+require_once __DIR__ . '/easyreading-footer-notice.php';
 
 function x_sel($file) {
     global $HTML_FILE;
