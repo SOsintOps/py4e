@@ -886,7 +886,6 @@ Usiamo invece Python per riuscirci. Elenca tutte le parole distinte, in ordine a
 Per cominciare, scarica una copia del file [www.py4e.com/code3/romeo.txt](http://www.py4e.com/code3/romeo.txt). Crea una lista di parole distinte, che conterrà il risultato finale. Scrivi un programma che apra il file `romeo.txt` e lo legga riga per riga. Dividi ogni riga in una lista di parole usando il metodo `split`. Per ogni parola, controlla se è già nella lista delle parole distinte. Se non c'è, aggiungila alla lista. Quando il programma ha finito, ordina e stampa la lista delle parole distinte in ordine alfabetico.
 
 ~~~~
-Inserisci nome file: romeo.txt
 ['Arise', 'But', 'It', 'Juliet', 'Who', 'already',
 'and', 'breaks', 'east', 'envious', 'fair', 'grief',
 'is', 'kill', 'light', 'moon', 'pale', 'sick', 'soft',
@@ -898,7 +897,7 @@ Inserisci nome file: romeo.txt
 
 MBOX (mail box) è un formato di file molto diffuso per memorizzare e condividere una raccolta di email. Era usato dai primi server di posta e dalle prime applicazioni desktop. Senza entrare troppo nei dettagli, MBOX è un file di testo che memorizza le email una dopo l'altra. Le email sono separate da una riga speciale che inizia con `"From "` (nota lo spazio). Attenzione: le righe che iniziano con `From:` (nota i due punti) descrivono l'email stessa e non fanno da separatore. Immagina di aver scritto un'applicazione di posta minimalista, che elenca gli indirizzi email dei mittenti nella posta in arrivo dell'utente e conta il numero di email.
 
-Scrivi un programma che legga i dati della casella di posta e, quando trova una riga che inizia con `From`, la divida in parole usando il metodo `split`. Ci interessa chi ha inviato il messaggio, cioè la seconda parola della riga `From`.
+Scrivi un programma che apra il file `mbox-short.txt`, legga i dati della casella di posta e, quando trova una riga che inizia con `From`, la divida in parole usando il metodo `split`. Ci interessa chi ha inviato il messaggio, cioè la seconda parola della riga `From`.
 
 ~~~~
 From stephen.marquard@uct.ac.za Sat Jan 5 09:14:16 2008
@@ -908,7 +907,6 @@ Analizza la riga `From` e stampa la seconda parola di ogni riga `From`, poi cont
 
 ~~~~
 python fromcount.py
-Inserisci nome file: mbox-short.txt
 stephen.marquard@uct.ac.za
 louis@media.berkeley.edu
 zqian@umich.edu
@@ -921,6 +919,8 @@ cwen@iupui.edu
 cwen@iupui.edu
 Ci sono 27 righe nel file con From come prima parola
 ~~~~
+
+Puoi scaricare il file da [www.py4e.com/code3/mbox-short.txt](http://www.py4e.com/code3/mbox-short.txt).
 
 **Esercizio 6:**
 

@@ -411,11 +411,10 @@ Glossario
 Esercizi
 ---------
 
-**Esercizio 1:** Scrivi un programma che legga un file e ne stampi il contenuto (riga per riga) tutto in maiuscolo. L'esecuzione del programma avrà questo aspetto:
+**Esercizio 1:** Scrivi un programma che apra il file `mbox-short.txt` e ne stampi il contenuto (riga per riga) tutto in maiuscolo. L'esecuzione del programma avrà questo aspetto:
 
 ~~~~
 python shout.py
-Inserisci nome file: mbox-short.txt
 FROM STEPHEN.MARQUARD@UCT.AC.ZA SAT JAN  5 09:14:16 2008
 RETURN-PATH: <POSTMASTER@COLLAB.SAKAIPROJECT.ORG>
 RECEIVED: FROM MURDER (MAIL.UMICH.EDU [141.211.14.90])
@@ -425,7 +424,7 @@ RECEIVED: FROM MURDER (MAIL.UMICH.EDU [141.211.14.90])
 
 Puoi scaricare il file da [www.py4e.com/code3/mbox-short.txt](http://www.py4e.com/code3/mbox-short.txt).
 
-**Esercizio 2:** Scrivi un programma che chieda il nome di un file, poi legga il file e cerchi le righe della forma:
+**Esercizio 2:** Scrivi un programma che apra il file `mbox-short.txt`, lo legga e cerchi le righe della forma:
 
 ~~~~
 X-DSPAM-Confidence: 0.8475
@@ -434,14 +433,10 @@ X-DSPAM-Confidence: 0.8475
 Quando incontri una riga che inizia con `X-DSPAM-Confidence:`, scomponi la riga per estrarre il numero in virgola mobile che contiene. Conta queste righe e poi calcola il totale dei valori di "spam confidence" di queste righe. Quando raggiungi la fine del file, stampa il valore medio di "spam confidence".
 
 ~~~~
-Inserisci nome file: mbox.txt
-Spam confidence media: 0.894128046745
-
-Inserisci nome file: mbox-short.txt
 Spam confidence media: 0.750718518519
 ~~~~
 
-Testa il tuo programma sui file `mbox.txt` e `mbox-short.txt`.
+Puoi scaricare il file da [www.py4e.com/code3/mbox-short.txt](http://www.py4e.com/code3/mbox-short.txt).
 
 **Esercizio 3:**
 

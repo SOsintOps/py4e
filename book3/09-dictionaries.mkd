@@ -231,7 +231,6 @@ Quando eseguiamo il programma, vediamo una stampa grezza di tutti i conteggi, no
 
 ~~~~
 python count1.py
-Inserisci nome file: romeo.txt
 {'But': 1, 'soft': 1, 'what': 1, 'light': 1, 'through': 1, 'yonder': 1,
 'window': 1, 'breaks': 1, 'It': 1, 'is': 3, 'the': 3, 'east': 1, 'and': 3,
 'Juliet': 1, 'sun': 2, 'Arise': 1, 'fair': 1, 'kill': 1, 'envious': 1,
@@ -356,7 +355,6 @@ Imparare l'"Arte di Python" o il "Pensare in modo Pythonic" significa anche rend
 Quella che segue è una versione abbreviata dell'output:
 
 ~~~~
-Inserisci nome file: romeo-full.txt
 {'romeo': 40, 'and': 42, 'juliet': 32, 'act': 1, '2': 2, 'scene': 2,
 'ii': 1, 'capulets': 1, 'orchard': 2, 'enter': 1, 'he': 5, 'jests': 1,
 'at': 9, 'scars': 1, 'that': 30, 'never': 2, 'felt': 1, 'a': 24,
@@ -448,7 +446,7 @@ Glossario
 Esercizi
 ---------
 
-**Esercizio 2:** Scrivi un programma che classifichi ogni messaggio di posta in base al giorno della settimana in cui è stato fatto il commit. Per farlo cerca le righe che iniziano con `From`, poi cerca la terza parola e tieni un conteggio progressivo per ciascun giorno della settimana. Alla fine del programma stampa il contenuto del dizionario (l'ordine non conta).
+**Esercizio 2:** Scrivi un programma che apra il file `mbox-short.txt` e classifichi ogni messaggio di posta in base al giorno della settimana in cui è stato fatto il commit. Per farlo cerca le righe che iniziano con `From`, poi cerca la terza parola e tieni un conteggio progressivo per ciascun giorno della settimana. Alla fine del programma stampa il contenuto del dizionario (l'ordine non conta).
 
 Riga di esempio:
 
@@ -460,14 +458,12 @@ Esempio di esecuzione:
 
 ~~~~
 python dow.py
-Inserisci nome file: mbox-short.txt
 {'Fri': 20, 'Thu': 6, 'Sat': 1}
 ~~~~
 
-**Esercizio 3:** Scrivi un programma che legga un log di posta, costruisca un istogramma usando un dizionario per contare quanti messaggi sono arrivati da ciascun indirizzo email e stampi il dizionario.
+**Esercizio 3:** Scrivi un programma che apra il file `mbox-short.txt`, legga il log di posta, costruisca un istogramma usando un dizionario per contare quanti messaggi sono arrivati da ciascun indirizzo email e stampi il dizionario.
 
 ~~~~
-Inserisci nome file: mbox-short.txt
 {'gopal.ramasammycook@gmail.com': 1, 'louis@media.berkeley.edu': 3,
 'cwen@iupui.edu': 5, 'antranig@caret.cam.ac.uk': 1,
 'rjlowe@iupui.edu': 2, 'gsilver@umich.edu': 3,
@@ -479,18 +475,13 @@ Inserisci nome file: mbox-short.txt
 **Esercizio 4:** Aggiungi al programma qui sopra del codice per scoprire chi ha inviato più messaggi nel file. Una volta letti tutti i dati e creato il dizionario, scorri il dizionario usando un ciclo per il massimo (vedi Capitolo 5: Cicli per il massimo e il minimo) per trovare chi ha più messaggi e stampa quanti messaggi ha quella persona.
 
 ~~~~
-Inserisci nome file: mbox-short.txt
 cwen@iupui.edu 5
-
-Inserisci nome file: mbox.txt
-zqian@umich.edu 195
 ~~~~
 
-**Esercizio 5:** Questo programma registra il nome di dominio (invece dell'indirizzo) da cui è stato inviato il messaggio, e non chi ha inviato la posta (cioè l'intero indirizzo email). Alla fine del programma stampa il contenuto del dizionario.
+**Esercizio 5:** Questo programma registra il nome di dominio (invece dell'indirizzo) da cui è stato inviato il messaggio, e non chi ha inviato la posta (cioè l'intero indirizzo email). Apri il file `mbox-short.txt`. Alla fine del programma stampa il contenuto del dizionario.
 
 ~~~~
 python schoolcount.py
-Inserisci nome file: mbox-short.txt
 {'media.berkeley.edu': 4, 'uct.ac.za': 6, 'umich.edu': 7,
 'gmail.com': 1, 'caret.cam.ac.uk': 1, 'iupui.edu': 8}
 ~~~~

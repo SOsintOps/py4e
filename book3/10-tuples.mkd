@@ -520,7 +520,7 @@ Glossario
 Esercizi
 ---------
 
-**Esercizio 1:** Rivedi un programma precedente come segue: leggi e analizza le righe `"From "` ed estraine gli indirizzi. Conta il numero di messaggi di ogni persona usando un dizionario.
+**Esercizio 1:** Rivedi un programma precedente come segue: apri il file `mbox-short.txt`, leggi e analizza le righe `"From "` ed estraine gli indirizzi. Conta il numero di messaggi di ogni persona usando un dizionario.
 
 Dopo aver letto tutti i dati, stampa la persona con più commit creando dal dizionario una lista di tuple `(count, email)`. Poi ordina la lista in senso inverso e stampa la persona che ha più commit.
 
@@ -528,18 +528,13 @@ Dopo aver letto tutti i dati, stampa la persona con più commit creando dal dizi
 Riga di esempio:
 From stephen.marquard@uct.ac.za Sat Jan  5 09:14:16 2008
 
-Inserisci nome file: mbox-short.txt
 cwen@iupui.edu 5
-
-Inserisci nome file: mbox.txt
-zqian@umich.edu 195
 ~~~~
 
-**Esercizio 2:** Questo programma conta la distribuzione dei messaggi per ora del giorno. Puoi estrarre l'ora dalla riga `"From "` trovando la stringa dell'orario e poi dividendo quella stringa in parti con il carattere dei due punti. Dopo aver accumulato i conteggi per ogni ora, stampali, uno per riga, ordinati per ora, come mostrato qui sotto.
+**Esercizio 2:** Questo programma apre il file `mbox-short.txt` e conta la distribuzione dei messaggi per ora del giorno. Puoi estrarre l'ora dalla riga `"From "` trovando la stringa dell'orario e poi dividendo quella stringa in parti con il carattere dei due punti. Dopo aver accumulato i conteggi per ogni ora, stampali, uno per riga, ordinati per ora, come mostrato qui sotto.
 
 ~~~~
 python timeofday.py
-Inserisci nome file: mbox-short.txt
 04 3
 06 1
 07 1

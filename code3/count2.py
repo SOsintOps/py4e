@@ -1,11 +1,6 @@
 import string
 
-fname = input('Inserisci nome file: ')
-try:
-    fhand = open(fname)
-except:
-    print('Impossibile aprire il file:', fname)
-    exit()
+fhand = open('romeo-full.txt')
 
 counts = dict()
 for line in fhand:
