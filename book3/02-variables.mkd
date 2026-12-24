@@ -69,7 +69,7 @@ Quando digiti un intero grande, potresti essere tentato di mettere le virgole tr
 ~~~~
 
 
-Beh, non è affatto quello che ci aspettavamo! Python interpreta `1,000,000` come una sequenza di interi separati da virgole, che stampa mettendo uno spazio tra l'uno e l'altro.\index{errore semantico}\index{errore!semantico}\index{messaggio di errore}
+Be', non è affatto quello che ci aspettavamo! Python interpreta `1,000,000` come una sequenza di interi separati da virgole, che stampa mettendo uno spazio tra l'uno e l'altro.\index{errore semantico}\index{errore!semantico}\index{messaggio di errore}
 
 Questo è il primo esempio di errore semantico che abbiamo visto: il codice viene eseguito senza produrre un messaggio di errore, ma non fa la cosa "giusta".  
 
@@ -604,7 +604,7 @@ Glossario
 \index{istruzione}
 
 **Mnemonico**
-: Relativo a ciò che aiuta la memoria. Spesso diamo alle variabili nomi mnemonici per aiutarci a ricordare cosa è memorizzato nella variabile.
+: Relativo a ciò che aiuta la memoria. Spesso diamo alle variabili nomi mnemonici per aiutarci a ricordare cos'è memorizzato nella variabile.
 \index{mnemonico}
 
 **Operando**
