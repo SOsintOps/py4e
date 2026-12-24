@@ -1,4 +1,4 @@
-name = input('Inserisci il nome del file: ')
+name = input('Inserisci nome file: ')
 handle = open(name, 'r')
 counts = dict()
 

@@ -1,4 +1,4 @@
-fname = input('Inserisci il nome del file: ')
+fname = input('Inserisci nome file: ')
 if fname == 'na na boo boo':
     print('GNE GNE GNE - Ci sei cascato!')
     exit()

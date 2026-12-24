@@ -235,11 +235,11 @@ Leggiamo il nome del file dall'utente, lo mettiamo in una variabile chiamata `fn
 
 ~~~~
 python search6.py
-Inserisci il nome del file: mbox.txt
+Inserisci nome file: mbox.txt
 Ci sono 1797 righe 'Subject' in mbox.txt
 
 python search6.py
-Inserisci il nome del file: mbox-short.txt
+Inserisci nome file: mbox-short.txt
 Ci sono 27 righe 'Subject' in mbox-short.txt
 ~~~~
 
@@ -254,14 +254,14 @@ E se il nostro utente digita qualcosa che non è il nome di un file?
 
 ~~~~
 python search6.py
-Inserisci il nome del file: missing.txt
+Inserisci nome file: missing.txt
 Traceback (most recent call last):
   File "search6.py", line 2, in <module>
     fhand = open(fname)
 FileNotFoundError: [Errno 2] No such file or directory: 'missing.txt'
 
 python search6.py
-Inserisci il nome del file: na na boo boo
+Inserisci nome file: na na boo boo
 Traceback (most recent call last):
   File "search6.py", line 2, in <module>
     fhand = open(fname)
@@ -290,11 +290,11 @@ La funzione `exit` termina il programma. È una funzione che chiamiamo e che non
 
 ~~~~
 python search7.py
-Inserisci il nome del file: mbox.txt
+Inserisci nome file: mbox.txt
 Ci sono 1797 righe 'Subject' in mbox.txt
 
 python search7.py
-Inserisci il nome del file: na na boo boo
+Inserisci nome file: na na boo boo
 Impossibile aprire il file: na na boo boo
 ~~~~
 
@@ -415,7 +415,7 @@ Esercizi
 
 ~~~~
 python shout.py
-Inserisci il nome del file: mbox-short.txt
+Inserisci nome file: mbox-short.txt
 FROM STEPHEN.MARQUARD@UCT.AC.ZA SAT JAN  5 09:14:16 2008
 RETURN-PATH: <POSTMASTER@COLLAB.SAKAIPROJECT.ORG>
 RECEIVED: FROM MURDER (MAIL.UMICH.EDU [141.211.14.90])
@@ -434,10 +434,10 @@ X-DSPAM-Confidence: 0.8475
 Quando incontri una riga che inizia con `X-DSPAM-Confidence:`, scomponi la riga per estrarre il numero in virgola mobile che contiene. Conta queste righe e poi calcola il totale dei valori di "spam confidence" di queste righe. Quando raggiungi la fine del file, stampa il valore medio di "spam confidence".
 
 ~~~~
-Inserisci il nome del file: mbox.txt
+Inserisci nome file: mbox.txt
 Spam confidence media: 0.894128046745
 
-Inserisci il nome del file: mbox-short.txt
+Inserisci nome file: mbox-short.txt
 Spam confidence media: 0.750718518519
 ~~~~
 
@@ -449,15 +449,15 @@ A volte, quando i programmatori si annoiano o vogliono divertirsi un po', aggiun
 
 ~~~~
 python egg.py
-Inserisci il nome del file: mbox.txt
+Inserisci nome file: mbox.txt
 Ci sono 1797 righe 'Subject' in mbox.txt
 
 python egg.py
-Inserisci il nome del file: missing.tyxt
+Inserisci nome file: missing.tyxt
 Impossibile aprire il file: missing.tyxt
 
 python egg.py
-Inserisci il nome del file: na na boo boo
+Inserisci nome file: na na boo boo
 GNE GNE GNE - Ci sei cascato!
 ~~~~
 

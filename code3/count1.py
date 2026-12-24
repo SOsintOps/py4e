@@ -1,4 +1,4 @@
-fname = input('Inserisci il nome del file: ')
+fname = input('Inserisci nome file: ')
 try:
     fhand = open(fname)
 except:

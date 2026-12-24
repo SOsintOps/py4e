@@ -1,1 +1,1 @@
-Inserisci il nome del file: Ci sono 27 righe 'Subject' in mbox-short.txt
+Inserisci nome file: Ci sono 27 righe 'Subject' in mbox-short.txt

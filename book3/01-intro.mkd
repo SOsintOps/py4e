@@ -20,7 +20,7 @@ Ad esempio, guarda i primi tre paragrafi di questo capitolo e dimmi qual è la p
 
 ~~~~ {.python}
 python words.py
-Inserisci il nome del file: words.txt
+Inserisci nome file: words.txt
 to 16
 ~~~~
 

@@ -886,7 +886,7 @@ Usiamo invece Python per riuscirci. Elenca tutte le parole distinte, in ordine a
 Per cominciare, scarica una copia del file [www.py4e.com/code3/romeo.txt](http://www.py4e.com/code3/romeo.txt). Crea una lista di parole distinte, che conterrà il risultato finale. Scrivi un programma che apra il file `romeo.txt` e lo legga riga per riga. Dividi ogni riga in una lista di parole usando il metodo `split`. Per ogni parola, controlla se è già nella lista delle parole distinte. Se non c'è, aggiungila alla lista. Quando il programma ha finito, ordina e stampa la lista delle parole distinte in ordine alfabetico.
 
 ~~~~
-Inserisci il nome del file: romeo.txt
+Inserisci nome file: romeo.txt
 ['Arise', 'But', 'It', 'Juliet', 'Who', 'already',
 'and', 'breaks', 'east', 'envious', 'fair', 'grief',
 'is', 'kill', 'light', 'moon', 'pale', 'sick', 'soft',
@@ -908,7 +908,7 @@ Analizza la riga `From` e stampa la seconda parola di ogni riga `From`, poi cont
 
 ~~~~
 python fromcount.py
-Inserisci il nome del file: mbox-short.txt
+Inserisci nome file: mbox-short.txt
 stephen.marquard@uct.ac.za
 louis@media.berkeley.edu
 zqian@umich.edu

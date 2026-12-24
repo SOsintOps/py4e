@@ -1,4 +1,4 @@
-fname = input('Inserisci il nome del file: ')
+fname = input('Inserisci nome file: ')
 fhand = open(fname)
 count = 0
 for line in fhand:

@@ -454,11 +454,11 @@ New Revision: 39772
 **Estrai il numero da ciascuna riga usando un'espressione regolare e la funzione `findall()`. Calcola la media dei numeri, poi stampa quanti numeri hai trovato e la media come intero.**
 
 ~~~~
-Inserisci il nome del file: mbox.txt
+Inserisci nome file: mbox.txt
 1790
 38549
 
-Inserisci il nome del file: mbox-short.txt
+Inserisci nome file: mbox-short.txt
 27
 39756
 ~~~~
