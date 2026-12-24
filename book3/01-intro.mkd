@@ -313,7 +313,7 @@ Nella sua definizione più elementare, un *programma* è una sequenza di istruzi
 
 Forse il modo più facile per capire cos'è un programma è pensare a un problema per cui si potrebbe costruire un programma, poi guardare un programma che risolverebbe quel problema.
 
-Diciamo che stai facendo una ricerca di Social Computing sui post di Facebook e ti interessa la parola usata più spesso in una serie di post.
+Diciamo che stai facendo una ricerca di social computing sui post di Facebook e ti interessa la parola usata più spesso in una serie di post.
 Potresti stampare il flusso dei post di Facebook e passare al setaccio il testo alla ricerca della parola più comune, ma ci vorrebbe molto tempo e sarebbe molto facile sbagliare. Faresti bene a scrivere un programma Python che svolga il compito in modo rapido e accurato, così da poter passare il fine settimana a fare qualcosa di divertente.
 
 Ad esempio, guarda il testo seguente, che parla di un clown e di un'automobile. Guarda il testo e trova qual è la parola più comune e quante volte compare.
