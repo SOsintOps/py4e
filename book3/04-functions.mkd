@@ -484,7 +484,7 @@ Questo script calcola la radice quadrata di 5 ma, poiché non memorizza il risul
 \index{modalità interattiva}
 \index{modalità script}
 
-Le funzioni vuote possono visualizzare qualcosa sullo schermo o avere qualche altro effetto, ma non hanno alcun valore di ritorno. Se tenti di assegnare il risultato a una variabile ottieni un valore speciale chiamato `None`.
+Le funzioni vuote possono visualizzare qualcosa sullo schermo o avere qualche altro effetto, ma non hanno alcun valore di ritorno. Se tenti di assegnare il risultato a una variabile, ottieni un valore speciale chiamato `None`.
 \index{valore speciale None}
 \index{valore speciale!None}
 
