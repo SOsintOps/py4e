@@ -13,7 +13,7 @@ Persistenza
 
 Finora abbiamo imparato a scrivere programmi e a comunicare le nostre intenzioni alla CPU usando l'esecuzione condizionale, le funzioni e le iterazioni. Abbiamo imparato a creare e usare strutture dati nella *memoria principale*. La CPU e la memoria sono i luoghi in cui il nostro software lavora e viene eseguito. È lì che avviene tutto il "pensiero".
 
-Ma se ricordi i nostri discorsi sull'architettura hardware, una volta tolta l'alimentazione tutto ciò che è memorizzato nella CPU o nella memoria principale viene cancellato. Quindi finora i nostri programmi sono stati solo fugaci esercizi divertenti per imparare Python.
+Ma se ricordi i nostri discorsi sull'architettura hardware, una volta tolta l'alimentazione, tutto ciò che è memorizzato nella CPU o nella memoria principale viene cancellato. Quindi finora i nostri programmi sono stati solo fugaci esercizi divertenti per imparare Python.
 
 ![Memoria secondaria](height=2.5in@../images/arch)
 
@@ -70,11 +70,11 @@ Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39772
 ...
 ~~~~
 
-L'intero file delle interazioni di posta è disponibile su
+L'intero file delle interazioni di posta è disponibile su:
 
 [www.py4e.com/code3/mbox.txt](http://www.py4e.com/code3/mbox.txt)
 
-e una versione ridotta del file è disponibile su
+e una versione ridotta del file è disponibile su:
 
 [www.py4e.com/code3/mbox-short.txt](http://www.py4e.com/code3/mbox-short.txt)
 
