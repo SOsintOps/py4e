@@ -117,7 +117,7 @@ while index < len(fruit):
     index = index + 1
 ~~~~
 
-Questo ciclo scorre la stringa e visualizza ogni lettera su una riga a sé. La condizione del ciclo è `index < len(fruit)`, quindi quando `index` è uguale alla lunghezza della stringa la condizione è falsa e il corpo del ciclo non viene eseguito. L'ultimo carattere a cui si accede è quello con indice `len(fruit)-1`, che è l'ultimo carattere della stringa.
+Questo ciclo scorre la stringa e visualizza ogni lettera su una riga a sé. La condizione del ciclo è `index < len(fruit)`, quindi quando `index` è uguale alla lunghezza della stringa, la condizione è falsa e il corpo del ciclo non viene eseguito. L'ultimo carattere a cui si accede è quello con indice `len(fruit)-1`, che è l'ultimo carattere della stringa.
 
 **Esercizio 1:** Scrivi un ciclo `while` che parta dall'ultimo carattere della stringa e proceda all'indietro fino al primo carattere, stampando ogni lettera su una riga separata, ma al contrario.
 
@@ -323,7 +323,7 @@ capitalize(self, /) unbound builtins.str method
 >>>
 ~~~~
 
-La funzione `dir` elenca i metodi e puoi usare `help` per ottenere una semplice documentazione su un metodo, ma una fonte di documentazione migliore per i metodi delle stringhe sarebbe
+La funzione `dir` elenca i metodi e puoi usare `help` per ottenere una semplice documentazione su un metodo, ma una fonte di documentazione migliore per i metodi delle stringhe sarebbe:
 
 <https://docs.python.org/library/stdtypes.html#string-methods>
 
@@ -449,7 +449,7 @@ uct.ac.za
 
 Usiamo una versione del metodo `find` che ci permette di specificare la posizione nella stringa da cui vogliamo che `find` inizi a cercare. Quando applichiamo lo slicing, estraiamo i caratteri "da quello successivo alla chiocciola fino allo spazio, *ma senza includerlo*".
 
-La documentazione del metodo `find` è disponibile all'indirizzo
+La documentazione del metodo `find` è disponibile all'indirizzo:
 
 <https://docs.python.org/library/stdtypes.html#string-methods>
 
@@ -489,7 +489,7 @@ In una singola stringa letterale si possono includere più espressioni, per crea
 'In 3 years I have spotted 0.1 camels.'
 ~~~~
 
-Le stringhe letterali formattate sono potenti e possono fare anche più di quanto si è visto qui. Puoi saperne di più su
+Le stringhe letterali formattate sono potenti e possono fare anche più di quanto si è visto qui. Puoi saperne di più su:
 
 <https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals>
 
@@ -609,7 +609,7 @@ Usa `find` e lo slicing delle stringhe per estrarre la porzione di stringa dopo 
 
 **Esercizio 6:** Metodi delle stringhe
 
-Leggi la documentazione dei metodi delle stringhe su
+Leggi la documentazione dei metodi delle stringhe su:
 
 <https://docs.python.org/library/stdtypes.html#string-methods>
 
@@ -672,7 +672,7 @@ Prova da solo
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Scrivi un programma che chieda una parola e dica se è palindroma, cioè se si legge uguale anche al contrario, come "Anna" o "radar". Non distinguere tra maiuscole e minuscole: per Python `A` e `a` sono caratteri diversi, quindi prima converti la parola in minuscolo con il metodo `lower`. Poi, con un ciclo `while`, confronta il primo carattere con l'ultimo, il secondo con il penultimo e così via.
+Scrivi un programma che chieda una parola e dica se è palindroma, cioè se si legge uguale anche al contrario, come "Anna" o "radar". Non distinguere tra maiuscole e minuscole: per Python `A` e `a` sono caratteri diversi, quindi prima converti la parola in minuscolo con il metodo `lower`. Poi, con un ciclo `while`, confronta il primo carattere con l'ultimo, il secondo con il penultimo, e così via.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 
@@ -702,7 +702,7 @@ Scrivi una parola: Python
 python non è palindroma
 ~~~~
 
-L'indice `len(word) - 1 - i` conta dalla fine della parola: quando `i` vale 0 indica l'ultimo carattere, quando vale 1 il penultimo. Il programma stampa la parola in minuscolo perché, dopo `word = word.lower()`, la variabile `word` contiene la versione in minuscolo.
+L'indice `len(word) - 1 - i` conta dalla fine della parola: quando `i` vale 0, indica l'ultimo carattere; quando vale 1, il penultimo. Il programma stampa la parola in minuscolo perché, dopo `word = word.lower()`, la variabile `word` contiene la versione in minuscolo.
 
 Scrivere Python nel modo giusto
 -------------------------------
