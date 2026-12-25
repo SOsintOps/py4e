@@ -302,7 +302,7 @@ Il progetto di database con `Track` e `Artist` è semplice, con due sole tabelle
 ![Un modello dei dati uno-a-molti in forma estesa\label{figvrbo2m}](height=1.5in@../images/one-to-many-verbose)
 
 \index{diagramma a zampa di gallina}
-Esistono molte rappresentazioni grafiche dei modelli dei dati; noi useremo uno degli approcci "classici", quello dei *diagrammi a zampa di gallina* (crow's foot diagrams), come si vede nella Figura \ref{figvrbo2m}. Ogni tabella è rappresentata da un riquadro con il nome della tabella e le sue colonne. Poi, dove c'è una relazione tra due tabelle, si traccia una linea che collega le tabelle, con un simbolo a ciascuna estremità della linea che indica la natura della relazione.
+Esistono molte rappresentazioni grafiche dei modelli dei dati; noi useremo uno degli approcci "classici", quello dei *diagrammi a zampa di gallina* (crow's foot diagram), come si vede nella Figura \ref{figvrbo2m}. Ogni tabella è rappresentata da un riquadro con il nome della tabella e le sue colonne. Poi, dove c'è una relazione tra due tabelle, si traccia una linea che collega le tabelle, con un simbolo a ciascuna estremità della linea che indica la natura della relazione.
 
 <https://en.wikipedia.org/wiki/Entity-relationship_model>
 

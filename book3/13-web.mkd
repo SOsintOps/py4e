@@ -6,11 +6,11 @@ Quando è diventato facile recuperare e analizzare documenti via HTTP con dei pr
 
 Per rendere efficace questo scambio di dati, però, dovevamo metterci d'accordo su come rappresentare i dati strutturati che un programma trasmette e un altro usa. I linguaggi di programmazione rappresentano i dati nei modi più diversi: ci servivano dei formati intermedi standardizzati.
 
-Per scambiare dati sul web si usano due formati comuni: l'eXtensible Markup Language (XML) e la JavaScript Object Notation (JSON). Di solito li chiamiamo *formati di trasmissione* (wire formats), perché è in questi formati che prepariamo i dati strutturati interni di un programma per inviarli "via cavo" (over the wire). Nell'inglese delle reti, "the wire" (traducibile con "il cavo") è un modo breve per indicare una connessione di rete, in origine un cavo vero e proprio, lungo la quale si inviano i dati.
+Per scambiare dati sul web si usano due formati comuni: l'eXtensible Markup Language (XML) e la JavaScript Object Notation (JSON). Di solito li chiamiamo *formati di trasmissione* (wire format), perché è in questi formati che prepariamo i dati strutturati interni di un programma per inviarli "via cavo" (over the wire). Nell'inglese delle reti, "the wire" (traducibile con "il cavo") è un modo breve per indicare una connessione di rete, in origine un cavo vero e proprio, lungo la quale si inviano i dati.
 
 Quando prendiamo dei dati strutturati nella loro rappresentazione interna, propria di un linguaggio, come una lista o un dizionario Python, e li prepariamo per l'invio via cavo mettendoli in formato JSON o XML, chiamiamo questa operazione *serializzazione*. Quando riceviamo dati da fonti esterne come il web e li convertiamo da XML o JSON in strutture dati Python, parliamo di *deserializzazione*.
 
-Le regole di basso livello che stabiliscono come i dati vengono inviati in rete (ad esempio con HTTP o TCP) si chiamano spesso *protocolli di trasmissione* (wire protocols). Formati come XML e JSON si usano sopra questi protocolli, per dare una struttura ai dati che vengono scambiati.
+Le regole di basso livello che stabiliscono come i dati vengono inviati in rete (ad esempio con HTTP o TCP) si chiamano spesso *protocolli di trasmissione* (wire protocol). Formati come XML e JSON si usano sopra questi protocolli, per dare una struttura ai dati che vengono scambiati.
 
 XML è in uso da moltissimo tempo ed è il più adatto per scambiare dati in forma di documento. Quando i programmi vogliono solo scambiarsi dizionari, liste o altre informazioni interne, usano la JavaScript Object Notation (JSON) (vedi [www.json.org](http://www.json.org)). Vedremo entrambi i formati.
 
@@ -230,7 +230,7 @@ Quando un'applicazione mette a disposizione sul web un insieme di servizi della 
 
 Finora ci siamo concentrati sulla struttura dei dati scambiati tramite i servizi web (XML e JSON), ma esistono anche stili architetturali diversi per progettare i servizi stessi. Due degli stili principali sono SOAP e REST.
 
-SOAP (Simple Object Access Protocol) è un protocollo più vecchio, che fa largo uso di XML, con una formattazione rigida e *buste* (envelopes) per i messaggi. REST (Representational State Transfer), oggi più diffuso, usa URL semplici e metodi HTTP come `GET` e `POST`. Di solito restituisce JSON.
+SOAP (Simple Object Access Protocol) è un protocollo più vecchio, che fa largo uso di XML, con una formattazione rigida e *buste* (envelope) per i messaggi. REST (Representational State Transfer), oggi più diffuso, usa URL semplici e metodi HTTP come `GET` e `POST`. Di solito restituisce JSON.
 
 Oggi REST è l'approccio dominante per le API moderne, ma alcuni sistemi aziendali o di vecchia generazione usano ancora SOAP.
 

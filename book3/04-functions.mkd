@@ -455,7 +455,7 @@ Funzioni produttive e funzioni vuote
 \index{funzione vuota}
 \index{funzione!produttiva}
 \index{funzione!vuota}
-Alcune delle funzioni che stiamo usando, come le funzioni matematiche, producono risultati; in mancanza di un nome migliore, le chiamo *funzioni produttive* (fruitful functions). Altre funzioni, come `print_twice`, eseguono un'azione ma non restituiscono alcun valore. Si chiamano *funzioni vuote* (void functions).
+Alcune delle funzioni che stiamo usando, come le funzioni matematiche, producono risultati; in mancanza di un nome migliore, le chiamo *funzioni produttive* (fruitful function). Altre funzioni, come `print_twice`, eseguono un'azione ma non restituiscono alcun valore. Si chiamano *funzioni vuote* (void function).
 
 Quando chiami una funzione produttiva, quasi sempre vuoi fare qualcosa con il risultato; ad esempio, potresti assegnarlo a una variabile o usarlo come parte di un'espressione:
 

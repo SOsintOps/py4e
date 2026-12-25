@@ -402,7 +402,7 @@ ZeroDivisionError: division by zero
 ~~~~
 
 
-Nella prima espressione logica, `x >= 2` è `False`, quindi la valutazione si ferma all'`and`. Nella seconda espressione logica, `x >= 2` è `True` ma `y != 0` è `False`, quindi non arriviamo mai a `(x/y)`.
+Nella prima espressione logica, `x >= 2` è `False`, quindi la valutazione si ferma all'`and`. Nella seconda espressione logica, `x >= 2` è `True`, ma `y != 0` è `False`, quindi non arriviamo mai a `(x/y)`.
 
 Nella terza espressione logica, `y != 0` viene *dopo* il calcolo `(x/y)`, quindi l'espressione fallisce con un errore.
 

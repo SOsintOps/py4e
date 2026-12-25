@@ -8,7 +8,7 @@ Finora abbiamo letto i file, cercando schemi ed estraendo varie parti delle righ
 \index{regex}
 \index{modulo re}
 
-Questo lavoro di ricerca ed estrazione è così comune che Python ha un modulo molto potente chiamato *espressioni regolari* (regular expressions), che gestisce molti di questi compiti in modo piuttosto elegante. Nel libro non abbiamo introdotto prima le espressioni regolari perché, per quanto molto potenti, sono un po' complicate e ci vuole del tempo per abituarsi alla loro sintassi.
+Questo lavoro di ricerca ed estrazione è così comune che Python ha un modulo molto potente chiamato *espressioni regolari* (regular expression), che gestisce molti di questi compiti in modo piuttosto elegante. Nel libro non abbiamo introdotto prima le espressioni regolari perché, per quanto molto potenti, sono un po' complicate e ci vuole del tempo per abituarsi alla loro sintassi.
 
 Le espressioni regolari sono quasi un piccolo linguaggio di programmazione a sé stante, per cercare e analizzare stringhe. In effetti, sulle espressioni regolari sono stati scritti libri interi. In questo capitolo ne tratteremo solo le basi. Per maggiori dettagli sulle espressioni regolari, vedi:
 
