@@ -233,7 +233,7 @@ print('Conteggio: ', count)
 ~~~~
 
 
-Impostiamo la variabile `count` a zero prima che il ciclo inizi, poi scriviamo un ciclo `for` per scorrere la lista di numeri. La nostra variabile di *iterazione* si chiama `itervar` e, anche se non usiamo `itervar` nel ciclo, è lei che controlla il ciclo e fa eseguire il corpo del ciclo una volta per ciascuno dei valori della lista.
+Impostiamo la variabile `count` a zero prima che il ciclo inizi, poi scriviamo un ciclo `for` per scorrere la lista di numeri. La nostra *variabile di iterazione* si chiama `itervar` e, anche se non usiamo `itervar` nel ciclo, è lei che controlla il ciclo e fa eseguire il corpo del ciclo una volta per ciascuno dei valori della lista.
 
 Nel corpo del ciclo aggiungiamo 1 al valore corrente di `count` per ciascuno dei valori della lista. Mentre il ciclo è in esecuzione, il valore di `count` è il numero di valori che abbiamo visto "finora".
 
@@ -249,7 +249,7 @@ print('Totale: ', total)
 ~~~~
 
 
-In questo ciclo *usiamo* la *variabile di iterazione*. Invece di aggiungere semplicemente uno a `count`, come nel ciclo precedente, a ogni iterazione del ciclo aggiungiamo al totale parziale il numero vero e proprio (3, 41, 12, ecc.). Se ci pensi, la variabile `total` contiene il "totale parziale dei valori visti finora". Quindi prima che il ciclo inizi `total` è zero, perché non abbiamo ancora visto nessun valore; durante il ciclo `total` è il totale parziale; alla fine del ciclo `total` è il totale complessivo di tutti i valori della lista.
+In questo ciclo *usiamo* la *variabile di iterazione*. Invece di aggiungere semplicemente uno a `count`, come nel ciclo precedente, a ogni iterazione del ciclo aggiungiamo al totale parziale il numero vero e proprio (3, 41, 12, ecc.). Se ci pensi, la variabile `total` contiene il "totale parziale dei valori visti finora". Quindi prima che il ciclo inizi, `total` è zero perché non abbiamo ancora visto nessun valore; durante il ciclo `total` è il totale parziale; alla fine del ciclo `total` è il totale complessivo di tutti i valori della lista.
 
 Mentre il ciclo viene eseguito, `total` accumula la somma degli elementi; una variabile usata in questo modo a volte è chiamata *accumulatore*.
 
@@ -293,7 +293,7 @@ Più grande: 74
 
 Conviene pensare alla variabile `largest` come al "valore più grande che abbiamo visto finora". Prima del ciclo impostiamo `largest` alla costante `None`. `None` è un valore costante speciale che possiamo memorizzare in una variabile per contrassegnarla come "vuota".
 
-Prima che il ciclo inizi, il valore più grande che abbiamo visto finora è `None`, perché non abbiamo ancora visto nessun valore. Mentre il ciclo è in esecuzione, se `largest` è `None` prendiamo il primo valore che vediamo come il più grande finora. Puoi vedere che nella prima iterazione, quando il valore di `itervar` è 3, dato che `largest` è `None` impostiamo subito `largest` a 3.
+Prima che il ciclo inizi, il valore più grande che abbiamo visto finora è `None`, perché non abbiamo ancora visto nessun valore. Mentre il ciclo è in esecuzione, se `largest` è `None`, prendiamo il primo valore che vediamo come il più grande finora. Puoi vedere che nella prima iterazione, quando il valore di `itervar` è 3, dato che `largest` è `None`, impostiamo subito `largest` a 3.
 
 Dopo la prima iterazione `largest` non è più `None`, quindi la seconda parte dell'espressione logica composta, che controlla `itervar > largest`, scatta solo quando vediamo un valore maggiore del "più grande finora". Quando vediamo un nuovo valore "ancora più grande", lo prendiamo come nuovo valore di `largest`. Nell'output del programma puoi vedere che `largest` passa da 3 a 41 a 74.
 
