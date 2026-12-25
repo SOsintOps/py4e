@@ -344,7 +344,7 @@ Devi inserire un numero
 ~~~~
 
 
-Gestire un'eccezione con un'istruzione `try` si dice *catturare* (catch) un'eccezione. In questo esempio, la clausola `except` stampa un messaggio di errore. In generale, catturare un'eccezione ti dà la possibilità di risolvere il problema, di riprovare o almeno di terminare il programma in modo elegante.  
+Gestire un'eccezione con un'istruzione `try` si dice *catturare* (catch) un'eccezione. In questo esempio la clausola `except` stampa un messaggio di errore. In generale, catturare un'eccezione ti dà la possibilità di risolvere il problema, di riprovare o almeno di terminare il programma in modo elegante.  
 
 Valutazione in cortocircuito delle espressioni logiche
 -----------------------------------------------
