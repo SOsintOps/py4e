@@ -223,7 +223,7 @@ Non è magia: Python traduce *approssimativamente* la sintassi dell'assegnazione
 >>>
 ~~~~
 
-Per una questione di stile, quando usiamo una tupla sul lato sinistro dell'istruzione di assegnazione omettiamo le parentesi tonde, ma la sintassi seguente è altrettanto valida:
+Per una questione di stile, quando usiamo una tupla sul lato sinistro dell'istruzione di assegnazione, omettiamo le parentesi tonde, ma la sintassi seguente è altrettanto valida:
 
 ~~~~ {.python}
 >>> m = ( 'have', 'fun' )
@@ -396,7 +396,7 @@ Usare le tuple come chiavi nei dizionari
 \index{tupla!come chiave in un dizionario}
 \index{hashable}
 
-Poiché le tuple sono *hashable* e le liste no, se vogliamo creare una chiave *composta* per un dizionario dobbiamo usare come chiave una tupla.
+Poiché le tuple sono *hashable* e le liste no, se vogliamo creare una chiave *composta* per un dizionario, dobbiamo usare come chiave una tupla.
 
 Avremmo a che fare con una chiave composta se volessimo creare una rubrica telefonica che fa corrispondere coppie cognome-nome a numeri di telefono. Supponendo di aver definito le variabili `last`, `first` e `number`, potremmo scrivere un'istruzione di assegnazione al dizionario come segue:
 

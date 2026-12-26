@@ -386,7 +386,7 @@ Parametri e argomenti
 \index{parametro di funzione}
 \index{argomento}
 \index{argomento di funzione}
-Alcune delle funzioni built-in che abbiamo visto richiedono degli argomenti. Ad esempio, quando chiami `math.sin` passi un numero come argomento. Alcune funzioni accettano più di un argomento: `math.pow` ne accetta due, la base e l'esponente.
+Alcune delle funzioni built-in che abbiamo visto richiedono degli argomenti. Ad esempio, quando chiami `math.sin`, passi un numero come argomento. Alcune funzioni accettano più di un argomento: `math.pow` ne accetta due, la base e l'esponente.
 
 All'interno della funzione, gli argomenti sono assegnati a variabili chiamate *parametri*.
 Ecco un esempio di una funzione definita dall'utente che accetta un argomento:
