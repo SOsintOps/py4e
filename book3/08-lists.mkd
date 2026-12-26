@@ -524,7 +524,7 @@ Ma quando crei due liste, ottieni due oggetti:
 False
 ~~~~
 
-In questo caso diremmo che le due liste sono *equivalenti*, perché hanno gli stessi elementi, ma non *identiche*, perché non sono lo stesso oggetto. Se due oggetti sono identici, sono anche equivalenti, ma se sono equivalenti non sono necessariamente identici.
+In questo caso diremmo che le due liste sono *equivalenti*, perché hanno gli stessi elementi, ma non *identiche*, perché non sono lo stesso oggetto. Se due oggetti sono identici, sono anche equivalenti, ma se sono equivalenti, non sono necessariamente identici.
 
 \index{equivalenza}
 \index{identità}
@@ -893,7 +893,7 @@ Per cominciare, scarica una copia del file [www.py4e.com/code3/romeo.txt](http:/
 'with', 'yonder']
 ~~~~
 
-**Esercizio 5: Client di posta minimalista.**
+**Esercizio 5: Client di posta minimalista**
 
 MBOX (mail box) è un formato di file molto diffuso per memorizzare e condividere una raccolta di email. Era usato dai primi server di posta e dalle prime applicazioni desktop. Senza entrare troppo nei dettagli, MBOX è un file di testo che memorizza le email una dopo l'altra. Le email sono separate da una riga speciale che inizia con `"From "` (nota lo spazio). Attenzione: le righe che iniziano con `From:` (nota i due punti) descrivono l'email stessa e non fanno da separatore. Immagina di aver scritto un'applicazione di posta minimalista, che elenca gli indirizzi email dei mittenti nella posta in arrivo dell'utente e conta il numero di email.
 
