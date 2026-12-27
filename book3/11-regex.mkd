@@ -116,7 +116,7 @@ L'espressione regolare troverebbe due corrispondenze (`csev@umich.edu` e `cwen@i
 
 Leggiamo ogni riga e poi estraiamo tutte le sottostringhe che corrispondono all'espressione regolare. Poiché `findall()` restituisce una lista, controlliamo semplicemente se il numero di elementi nella lista restituita è maggiore di zero, per stampare solo le righe in cui abbiamo trovato almeno una sottostringa che somiglia a un indirizzo email.
 
-Se eseguiamo il programma su `mbox-short.txt` otteniamo l'output seguente:
+Se eseguiamo il programma su `mbox-short.txt`, otteniamo l'output seguente:
 
 ~~~~
 ...
@@ -468,7 +468,7 @@ Facciamolo assieme
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Alla fine di questo esercizio avrai scritto un programma che estrae con un'espressione regolare i CAP (i codici di avviamento postale, di 5 cifre) da un elenco di indirizzi. Il programma gestisce anche gli indirizzi senza CAP.
+Alla fine di questo esercizio avrai scritto un programma che estrae con un'espressione regolare i CAP (i codici di avviamento postale, di cinque cifre) da un elenco di indirizzi. Il programma gestisce anche gli indirizzi senza CAP.
 
 ### Passaggi {.unnumbered .unlisted}
 
