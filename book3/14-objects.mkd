@@ -177,7 +177,7 @@ Quando si chiama il metodo `party`, il primo parametro (che per convenzione chia
 self.x = self.x + 1
 ~~~~
 
-Questa sintassi con l'operatore *punto* significa "la `x` dentro `self`". Ogni volta che viene chiamato `party()`, il valore interno di `x` viene incrementato di 1 e poi stampato.
+Questa sintassi con l'operatore *punto* significa "la `x` dentro `self`". Ogni volta che viene chiamato `party()`, il valore interno di `x` viene incrementato di uno e poi stampato.
 
 La riga seguente è un altro modo di chiamare il metodo `party` dell'oggetto `an`:
 
@@ -485,8 +485,8 @@ Scrivere Python nel modo giusto
 +--------------------------------------+--------------------------------------+
 | Fai                                  | Non fare                             |
 +======================================+======================================+
-| - Classe con l'iniziale maiuscola,   | - Dimenticare `self` come primo      |
-|   metodo con l'iniziale minuscola.   |   parametro di un metodo.            |
+| - Dai alle classi l'iniziale         | - Dimenticare `self` come primo      |
+|   maiuscola, ai metodi la minuscola. |   parametro di un metodo.            |
 | - Imposta nel costruttore `__init__` | - Leggere gli attributi da fuori se  |
 |   i valori iniziali degli attributi. |   un metodo lo farebbe in modo più   |
 |                                      |   chiaro.                            |
