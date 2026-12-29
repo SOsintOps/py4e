@@ -240,7 +240,7 @@ Sicurezza e uso delle API
 \index{OAuth}
 \index{API!chiave}
 
-Capita spesso che ti serva una chiave API per usare l'API di un fornitore. L'idea generale è che il fornitore voglia sapere chi usa i suoi servizi e quanto li usa ogni utente. Magari offre i suoi servizi con piani gratuiti e piani a pagamento, o applica una politica che limita il numero di richieste che una sola persona può fare in un certo periodo di tempo. Ad esempio, se superi il *limite di utilizzo* (rate limit) dell'API di geocodifica (geocoding) di Google, ricevi un messaggio di errore; se lo superi più volte, l'accesso all'API può essere bloccato temporaneamente.
+Capita spesso che ti serva una chiave API per usare l'API di un fornitore. L'idea generale è che il fornitore voglia sapere chi usa i suoi servizi e quanto li usa ogni utente. Magari offre i suoi servizi con piani gratuiti e piani a pagamento, o applica una politica che limita il numero di richieste che una sola persona può fare in un certo periodo di tempo. Ad esempio, se superi il *limite di utilizzo* (rate limit) dell'API di *geocodifica* (geocoding) di Google, ricevi un messaggio di errore; se lo superi più volte, l'accesso all'API può essere bloccato temporaneamente.
 
 A volte, dopo aver ottenuto la chiave API, ti basta includerla tra i dati `POST`, o magari come parametro dell'URL, quando chiami l'API.
 
