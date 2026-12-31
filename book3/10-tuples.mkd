@@ -593,7 +593,7 @@ print('Voto più alto:', largest)
 print('Coppia completa:', min_and_max(grades))
 ~~~~
 
-Quando lo esegui, stampa:
+Quando lo esegui, stamperà:
 
 ~~~~
 $ python voti.py
@@ -635,7 +635,7 @@ for score, name in ranking:
 print('Primo classificato:', ranking[0][1])
 ~~~~
 
-Se salvi il programma in `classifica.py` e lo esegui, stampa:
+Se salvi il programma in `classifica.py` e lo esegui, stamperà:
 
 ~~~~
 $ python classifica.py

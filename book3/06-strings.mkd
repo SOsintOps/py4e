@@ -655,7 +655,7 @@ position = date.find("/")
 print("La prima barra è alla posizione", position)
 ~~~~
 
-Quando lo esegui, stampa:
+Quando lo esegui, stamperà:
 
 ~~~~
 $ python spezza_data.py
@@ -691,7 +691,7 @@ else:
     print(word, "non è palindroma")
 ~~~~
 
-Se salvi il programma in `palindroma.py` e lo esegui due volte, prima con `Anna` e poi con `Python`, stampa:
+Se salvi il programma in `palindroma.py` e lo esegui due volte, prima con `Anna` e poi con `Python`, stamperà:
 
 ~~~~
 $ python palindroma.py

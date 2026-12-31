@@ -401,7 +401,7 @@ for count, word in ranking[:3]:
     print(' ', word, '->', count)
 ~~~~
 
-Quando lo esegui, stampa:
+Quando lo esegui, stamperà:
 
 ~~~~
 $ python parole.py
@@ -446,7 +446,7 @@ for n in numbers:
 print('Valori distinti calcolati:', len(cache))
 ~~~~
 
-Se salvi il programma in `quadrati.py` e lo esegui, stampa:
+Se salvi il programma in `quadrati.py` e lo esegui, stamperà:
 
 ~~~~
 $ python quadrati.py

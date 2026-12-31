@@ -527,7 +527,7 @@ times = counts.get(searched, 0)
 print('La lettera', searched, 'compare', times, 'volte')
 ~~~~
 
-Quando lo esegui e digiti `x`, stampa:
+Quando lo esegui e digiti `x`, stamperà:
 
 ~~~~
 $ python conta_lettere.py
@@ -582,7 +582,7 @@ for item in to_buy:
 print('Totale articoli trovati:', total, 'euro')
 ~~~~
 
-Se salvi il programma in `prezzi.py` e lo esegui, stampa:
+Se salvi il programma in `prezzi.py` e lo esegui, stamperà:
 
 ~~~~
 $ python prezzi.py

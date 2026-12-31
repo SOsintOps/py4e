@@ -755,7 +755,7 @@ print("Temperatura casuale: " + str(random_celsius) + " gradi C")
 print("In Fahrenheit: " + str(random_fahrenheit) + " gradi F")
 ~~~~
 
-Quando lo esegui, stampa ad esempio:
+Quando lo esegui, stamperà ad esempio:
 
 ~~~~
 $ python temperatura.py
@@ -791,7 +791,7 @@ print(circle_area(2))
 print(circle_area(5))
 ~~~~
 
-Se salvi il programma in `funzioni.py` e lo esegui, stampa:
+Se salvi il programma in `funzioni.py` e lo esegui, stamperà:
 
 ~~~~
 $ python funzioni.py

@@ -435,7 +435,7 @@ while True:
 print("Numeri positivi inseriti:", count)
 ~~~~
 
-Quando lo esegui e inserisci `5`, `-2`, `7` e poi `fine`, stampa:
+Quando lo esegui e inserisci `5`, `-2`, `7` e poi `fine`, stamperà:
 
 ~~~~
 $ python conta_positivi.py
@@ -474,7 +474,7 @@ print("Somma delle età:", total)
 print("Età più alta:", highest)
 ~~~~
 
-Se salvi il programma in `eta_amici.py` e lo esegui, stampa:
+Se salvi il programma in `eta_amici.py` e lo esegui, stamperà:
 
 ~~~~
 $ python eta_amici.py

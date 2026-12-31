@@ -504,7 +504,7 @@ for address in addresses:
         print(address, '-> nessun CAP trovato')
 ~~~~
 
-Quando lo esegui, stampa:
+Quando lo esegui, stamperà:
 
 ~~~~
 $ python estrai_cap.py
@@ -542,7 +542,7 @@ print('Hashtag trovati:', len(hashtags))
 print('Hashtag distinti:', unique)
 ~~~~
 
-Se salvi il programma in `hashtag.py` e lo esegui, stampa:
+Se salvi il programma in `hashtag.py` e lo esegui, stamperà:
 
 ~~~~
 $ python hashtag.py

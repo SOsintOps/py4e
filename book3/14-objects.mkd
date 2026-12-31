@@ -426,7 +426,7 @@ book1.describe()
 book2.describe()
 ~~~~
 
-Quando lo esegui, stampa:
+Quando lo esegui, stamperà:
 
 ~~~~
 $ python libri.py
@@ -468,7 +468,7 @@ dog.sound()
 print(type(dog))
 ~~~~
 
-Se salvi il programma in `animali.py` e lo esegui, stampa:
+Se salvi il programma in `animali.py` e lo esegui, stamperà:
 
 ~~~~
 $ python animali.py

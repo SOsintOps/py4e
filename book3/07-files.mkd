@@ -505,7 +505,7 @@ print("Righe totali:", total_lines)
 print("Righe che contengono '" + word + "':", word_lines)
 ~~~~
 
-Quando lo esegui, stampa:
+Quando lo esegui, stamperà:
 
 ~~~~
 $ python cerca_parola.py
@@ -551,7 +551,7 @@ fout.close()
 print("Risultato scritto in risultato.txt")
 ~~~~
 
-Se salvi il programma in `conta_righe.py` e lo esegui con `mbox-short.txt` e `Jira`, stampa:
+Se salvi il programma in `conta_righe.py` e lo esegui con `mbox-short.txt` e `Jira`, stamperà:
 
 ~~~~
 $ python conta_righe.py

@@ -733,7 +733,7 @@ print("Ciao " + name + "!")
 print("Compirai 100 anni nel " + str(century_year) + ".")
 ~~~~
 
-Quando lo esegui e rispondi `Gaia` e `30`, stampa:
+Quando lo esegui e rispondi `Gaia` e `30`, stamperà:
 
 ~~~~
 $ python secolo.py
@@ -762,7 +762,7 @@ print("Quoziente: " + str(a / b))
 print("Resto: " + str(a % b))
 ~~~~
 
-Se salvi il programma in `calcolatrice.py` e lo esegui con `10` e `3`, stampa:
+Se salvi il programma in `calcolatrice.py` e lo esegui con `10` e `3`, stamperà:
 
 ~~~~
 $ python calcolatrice.py

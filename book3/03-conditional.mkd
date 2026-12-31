@@ -630,7 +630,7 @@ except:
     print("Devi inserire un numero intero.")
 ~~~~
 
-Quando lo esegui due volte, prima con `28` e poi con `abc`, stampa:
+Quando lo esegui due volte, prima con `28` e poi con `abc`, stamperà:
 
 ~~~~
 $ python giudizio.py
@@ -665,7 +665,7 @@ else:
 print(str(number) + " è " + sign + " e " + parity)
 ~~~~
 
-Se salvi il programma in `pari_dispari.py` e lo esegui con `-4`, stampa:
+Se salvi il programma in `pari_dispari.py` e lo esegui con `-4`, stamperà:
 
 ~~~~
 $ python pari_dispari.py

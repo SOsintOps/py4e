@@ -498,7 +498,7 @@ print('Parole:', words)
 print('Caratteri:', chars)
 ~~~~
 
-Quando lo esegui, stampa:
+Quando lo esegui, stamperà:
 
 ~~~~
 $ python conta_romeo.py
@@ -536,7 +536,7 @@ print('Assoluti (http/https):', len(absolute_links))
 print('Relativi o interni:', len(all_links) - len(absolute_links))
 ~~~~
 
-Se salvi il programma in `conta_link.py` e lo esegui con l'URL `http://py4e-data.dr-chuck.net/`, stampa:
+Se salvi il programma in `conta_link.py` e lo esegui con l'URL `http://py4e-data.dr-chuck.net/`, stamperà:
 
 ~~~~
 $ python conta_link.py
