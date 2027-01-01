@@ -353,7 +353,7 @@ La chiamata di un metodo è detta anche *invocazione*: in questo caso invochiamo
 
 \index{invocazione}
 
-Ad esempio, c'è un metodo delle stringhe chiamato `find` che cerca la posizione di una stringa all'interno di un'altra:
+Un altro metodo che possiamo usare con le stringhe è `find`, utilizzato per cercare la posizione di una stringa all'interno di un'altra:
 
 ~~~~ {.python}
 >>> word = 'banana'
@@ -362,7 +362,7 @@ Ad esempio, c'è un metodo delle stringhe chiamato `find` che cerca la posizione
 1
 ~~~~
 
-In questo esempio invochiamo `find` su `word` e passiamo come parametro la lettera che stiamo cercando.
+Qui invochiamo `find` su `word` e passiamo come argomento la lettera che stiamo cercando.
 
 Il metodo `find` può trovare sia sottostringhe sia caratteri:
 
