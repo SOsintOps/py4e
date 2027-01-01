@@ -431,7 +431,7 @@ Potremmo aver bisogno di cercare una parte di testo all'interno di una stringa. 
 
 Se da ogni riga vogliamo estrarre solo il dominio dell'indirizzo email, cioè la parte di testo dopo la chiocciola (`unive.it`), possiamo usare il metodo `find` e lo slicing.
 
-Per prima cosa troveremo la posizione della chiocciola nella stringa. Poi troveremo la posizione del primo spazio *dopo* la chiocciola. Infine useremo lo slicing delle stringhe per estrarre la porzione di stringa che stiamo cercando.
+Per prima cosa cerchiamo la posizione della chiocciola nella stringa, poi quella del primo spazio *dopo* la chiocciola. Infine usiamo lo slicing per estrarre la parte di testo che ci interessa, cioè quella compresa tra le due posizioni:
 
 ~~~~ {.python}
 >>> data = 'From sandro.rossetti@unive.it Tue Oct 28 11:15:00 2025'
