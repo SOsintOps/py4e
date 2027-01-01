@@ -267,6 +267,7 @@ Confronto tra stringhe
 Gli operatori di confronto funzionano sulle stringhe. Per vedere se due stringhe sono uguali:
 
 ~~~~ {.python}
+word = 'banana'
 if word == 'banana':
     print('Va bene, banane.')
 ~~~~
@@ -274,6 +275,7 @@ if word == 'banana':
 Altre operazioni di confronto sono utili per mettere le parole in ordine alfabetico:
 
 ~~~~ {.python}
+word = 'Melagrana'
 if word < 'banana':
     print('La tua parola, ' + word + ', viene prima di banana.')
 elif word > 'banana':
