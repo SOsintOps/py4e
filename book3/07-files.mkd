@@ -483,7 +483,7 @@ Alla fine di questo esercizio avrai scritto un programma che apre un file di tes
 
 8.  Esegui il programma con `python cerca_parola.py` (su Linux e macOS il comando è di solito `python3 cerca_parola.py`).
 
-### Il programma finito {.unnumbered .unlisted}
+### Lo script finale {.unnumbered .unlisted}
 
 ~~~~ {.python}
 fname = "mbox-short.txt"

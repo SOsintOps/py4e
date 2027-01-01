@@ -386,9 +386,9 @@ Chuck
 Se ti aspetti che l'utente digiti un intero, puoi provare a convertire il valore di ritorno in `int` con la funzione `int()`:
 
 ~~~~ {.python}
->>> prompt = 'Qual è la velocità massima che può raggiungere una rondine?\n'
+>>> prompt = 'Qual è la velocità massima di una rondine?\n'
 >>> speed = input(prompt)
-Qual è la velocità massima che può raggiungere una rondine?
+Qual è la velocità massima di una rondine?
 17
 >>> int(speed)
 17
@@ -401,7 +401,7 @@ Ma se l'utente digita qualcosa di diverso da una stringa composta da cifre, inco
 
 ~~~~ {.python}
 >>> speed = input(prompt)
-Qual è la velocità massima che può raggiungere una rondine?
+Qual è la velocità massima di una rondine?
 Mmm, dipende. Una rondine africana o europea?
 >>> int(speed)
 Traceback (most recent call last):
@@ -723,7 +723,7 @@ Alla fine di questo esercizio avrai scritto un programma che chiede all'utente i
 
 7.  Esegui il programma con `python secolo.py` (su Linux e macOS il comando è di solito `python3 secolo.py`) e rispondi alle due domande.
 
-### Il programma finito {.unnumbered .unlisted}
+### Lo script finale {.unnumbered .unlisted}
 
 ~~~~ {.python}
 name = input("Come ti chiami? ")

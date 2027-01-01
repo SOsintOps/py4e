@@ -509,7 +509,7 @@ Alla fine di questo esercizio avrai scritto un programma che conta, con un dizio
 
 7.  Esegui il programma con `python conta_lettere.py` (su Linux e macOS il comando è di solito `python3 conta_lettere.py`) e, quando ti chiede una lettera, digita `x`.
 
-### Il programma finito {.unnumbered .unlisted}
+### Lo script finale {.unnumbered .unlisted}
 
 ~~~~ {.python}
 word = 'programmazione'

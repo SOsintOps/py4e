@@ -313,7 +313,7 @@ Alla fine di questo esercizio avrai scritto un programma che analizza una rubric
 
 7.  Esegui il programma con `python rubrica.py` (su Linux e macOS il comando è di solito `python3 rubrica.py`).
 
-### Il programma finito {.unnumbered .unlisted}
+### Lo script finale {.unnumbered .unlisted}
 
 ~~~~ {.python}
 import xml.etree.ElementTree as ET

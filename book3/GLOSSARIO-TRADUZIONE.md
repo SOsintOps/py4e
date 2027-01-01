@@ -197,7 +197,7 @@ La colonna «Voce attuale» riporta la voce com'era prima della revisione. La co
 | logical operator | Operatore logico | operatore logico |  |
 | nested conditional | Condizionale nidificato | condizione annidata | tutorial ufficiale: «annidato» 6 volte, «nidificato» 4 |
 | traceback | Traceback | traceback |  |
-| short circuit | Cortocircuito | cortocircuito |  |
+| short circuit | Corto circuito | corto circuito |  |
 
 ### Capitolo 4 (`04-functions.mkd`), rivisto
 

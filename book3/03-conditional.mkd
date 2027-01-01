@@ -9,7 +9,7 @@ Espressioni booleane
 \index{espressione!booleana}
 \index{operatore logico}
 \index{operatore!logico}
-Un'*espressione booleana* è un'espressione che può essere solo vera o falsa. Gli esempi seguenti usano l'operatore `==`, che confronta due operandi e produce `True` se sono uguali e `False` in caso contrario:
+Un'*espressione booleana* è un'espressione che può essere solo o vera o falsa. Gli esempi seguenti usano l'operatore `==`, che confronta due operandi e produce `True` se sono uguali e `False` in caso contrario:
 
 ~~~~ {.python}
 >>> 5 == 5
@@ -36,7 +36,7 @@ False
 ~~~~
 
 
-L'operatore `==` è uno degli *operatori di confronto*; gli altri sono:
+Oltre all'operatore `==`, gli *operatori di confronto* comprendono:
 
 ~~~~ {.python}
 x != y               # x è diverso da y
@@ -49,7 +49,7 @@ x is not y           # x non è lo stesso oggetto di y
 ~~~~
 
 
-Probabilmente conosci già queste operazioni, ma i simboli di Python sono diversi da quelli che la matematica usa per le stesse operazioni. Un errore comune è usare un solo segno di uguale (`=`) al posto di un doppio segno di uguale (`==`). Ricorda che `=` è un operatore di assegnazione, mentre `==` è un operatore di confronto. `=<` e `=>` non esistono.
+Probabilmente conosci già queste operazioni, ma i simboli di Python sono diversi da quelli visti in matematica per le stesse operazioni. Un errore comune è usare un solo uguale (`=`) al posto di un doppio segno di uguale (`==`). Tieni sempre a mente che `=` è un operatore di assegnazione, mentre `==` è un operatore di confronto. `=<` e `=>` non esistono.
 \index{operatore di confronto}
 \index{operatore!confronto}
 
@@ -58,7 +58,7 @@ Operatori logici
 
 \index{operatore logico}
 \index{operatore!logico}
-Esistono tre *operatori logici*: `and`, `or` e `not`. La semantica (significato) di questi operatori è simile al senso che queste parole hanno in inglese. Ad esempio,
+Gli *operatori logici* sono `and`, `or` e `not`. Il significato di questi operatori è simile al senso che queste parole hanno in inglese. Ad esempio,
 
 `x > 0 and x < 10`
 
@@ -84,7 +84,7 @@ False
 True
 ~~~~
 
-A rigore, gli operandi degli operatori logici dovrebbero essere espressioni booleane, ma Python non è molto rigoroso. Qualsiasi numero diverso da zero viene interpretato come "vero":
+A rigor di logica, gli operandi degli operatori logici dovrebbero essere espressioni booleane, ma Python non è molto rigoroso su questo aspetto. Ad esempio, qualsiasi numero diverso da zero viene interpretato come "vero":
 
 ~~~~ {.python}
 >>> 17 and True
@@ -92,7 +92,7 @@ True
 ~~~~
 
 
-Questa flessibilità può tornare utile in certe situazioni, ma ha alcune sottigliezze che potrebbero creare confusione. Ti conviene evitarla finché non sei sicuro di sapere quello che stai facendo.
+Anche se questa flessibilità può tornare utile in certe situazioni, ci sono alcune sottigliezze che potrebbero creare confusione. È necessario evitare di sfruttarla finché non sei sicuro di sapere quello che stai facendo.
 
 Esecuzione condizionale
 ---------------------
@@ -102,7 +102,7 @@ Esecuzione condizionale
 \index{istruzione if}
 \index{istruzione!if}
 \index{esecuzione condizionale}
-Per scrivere programmi utili dobbiamo quasi sempre poter controllare delle condizioni e cambiare di conseguenza il comportamento del programma. Le *istruzioni condizionali* ci danno questa possibilità. La forma più semplice è l'istruzione `if`:
+Quando progettiamo e scriviamo script, dobbiamo sempre tenere in considerazione delle condizioni e cambiare di conseguenza il comportamento del programma. Le *istruzioni condizionali* ci danno questa possibilità. La forma più semplice è l'istruzione `if`:
 
 ~~~~ {.python}
 if x > 0 :
@@ -114,7 +114,7 @@ L'espressione booleana dopo l'istruzione `if` si chiama *condizione*. Chiudiamo 
 
 ![Logica dell'`if`](height=1.5in@../images/if)
 
-Se la condizione logica è vera, l'istruzione indentata viene eseguita. Se la condizione logica è falsa, l'istruzione indentata viene saltata.
+Se la condizione è vera, l'istruzione indentata viene eseguita. Se la condizione logica è falsa, l'istruzione indentata viene saltata.
 \index{condizione}
 \index{istruzione composta}
 \index{istruzione!composta}
@@ -127,7 +127,7 @@ if x > y:
     print(y)
 ~~~~
 
-Non c'è limite al numero di istruzioni che possono apparire nel corpo, ma deve essercene almeno una. A volte è utile avere un corpo senza istruzioni (di solito come segnaposto per codice che non hai ancora scritto). In questo caso puoi usare l'istruzione `pass`, che non fa nulla, per superare il controllo dell'interprete Python.
+Ricorda che non c'è limite al numero di istruzioni che possono apparire nel corpo, ma deve essercene sempre almeno una. A volte è utile inserire un corpo senza istruzioni (di solito come segnaposto per codice che non hai ancora scritto). In questo caso puoi usare l'istruzione `pass`, che non fa nulla, per superare il controllo dell'interprete Python.
 \index{istruzione pass}
 \index{istruzione!pass}
 
@@ -138,7 +138,7 @@ if x < 0 :
 ~~~~
 
 
-Se inserisci un'istruzione `if` nell'interprete Python, il prompt cambia da tre segni di maggiore (`>>>`) a tre punti (`...`) per indicare che sei nel mezzo di un blocco di istruzioni, come mostrato qui sotto:
+Se inserisci un'istruzione `if` nell'interprete Python, il prompt cambia da tre segni di maggiore (`>>>`) a tre punti (`...`) per indicare che stai inserendo un blocco di istruzioni, come mostrato qui sotto:
 
 ~~~~ {.python}
 >>> x = 3
@@ -164,7 +164,7 @@ SyntaxError: invalid syntax
 ~~~~
 
 
-Quando scrivi ed esegui uno script non serve una riga vuota alla fine di un blocco di istruzioni, ma può rendere il tuo codice più leggibile.  
+Quando scrivi uno script non serve una riga vuota alla fine di un blocco di istruzioni, ma può rendere il tuo codice più leggibile.  
 
 Esecuzione alternativa
 ---------------------
@@ -172,7 +172,7 @@ Esecuzione alternativa
 \index{esecuzione alternativa}
 \index{parola chiave else}
 \index{parola chiave!else}
-Una seconda forma dell'istruzione `if` è l'*esecuzione alternativa*, in cui ci sono due possibilità e la condizione determina quale delle due viene eseguita. La sintassi è questa:
+Un altro modo di utilizzare l'istruzione `if` è l'*esecuzione alternativa*, in cui sono disponibili due possibilità e la condizione determina quale delle due sarà eseguita. Analizziamo questo esempio:
 
 ~~~~ {.python}
 if x % 2 == 0:
@@ -182,11 +182,11 @@ else:
 ~~~~
 
 
-Se il resto della divisione di `x` per 2 è 0, sappiamo che `x` è pari e il programma visualizza un messaggio che lo dice. Se la condizione è falsa, viene eseguita la seconda serie di istruzioni.
+Se il resto della divisione di `x` per 2 è 0, `x` è pari e il programma quindi visualizza un messaggio che dice `x è pari`. Se la condizione è falsa, viene eseguita la seconda serie di istruzioni (`x è dispari`).
 
 ![Logica dell'if-then-else](height=1.5in@../images/if-else)
 
-Dato che la condizione deve essere per forza vera o falsa, viene eseguita esattamente una delle alternative. Le alternative si chiamano *rami* (branch), perché sono rami del flusso di esecuzione.
+Dato che la condizione deve essere per forza vera o falsa, viene eseguita una delle alternative. Le alternative sono chiamate *rami* (branch), perché sono rami del flusso di esecuzione dello script.
 \index{ramo}
 
 Condizioni concatenate
@@ -194,7 +194,7 @@ Condizioni concatenate
 
 \index{condizione concatenata}
 \index{condizione!concatenata}
-A volte ci sono più di due possibilità e ci servono più di due rami. Un modo per esprimere un calcolo di questo tipo è una *condizione concatenata* (chained conditional):
+A volte dobbiamo prevedere più di due possibilità e quindi sono necessari più di due rami. Un modo di esprimere un processo di questo tipo è l'utilizzo di una *condizione concatenata* (chained conditional):
 
 ~~~~ {.python}
 if x < y:
@@ -206,11 +206,11 @@ else:
 ~~~~
 
 
-`elif` è l'abbreviazione di "else if". Anche in questo caso viene eseguito esattamente un ramo.
+`elif` è l'abbreviazione di "else if". Anche in questo caso viene eseguito un ramo.
 
 ![Logica dell'if-then-elseif](height=2.0in@../images/elif)
 
-Non c'è limite al numero di istruzioni `elif`. Se c'è una clausola `else`, deve essere alla fine, ma non è obbligatorio che ci sia.
+Non c'è limite al numero di istruzioni `elif`. Se prevedi una clausola `else`, devi inserirla alla fine, ma non è obbligatorio che sia prevista.
 \index{parola chiave elif}
 \index{parola chiave!elif}
 
@@ -225,14 +225,14 @@ elif choice == 'c':
 ~~~~
 
 
-Le condizioni vengono controllate in ordine. Se la prima è falsa, viene controllata la successiva, e così via. Se una è vera, viene eseguito il ramo corrispondente e l'istruzione termina. Anche se è vera più di una condizione, viene eseguito solo il primo ramo vero.  
+L'ordine di controllo delle condizioni è dall'alto verso il basso. Se la prima è falsa, viene controllata la successiva, e così via. Se una è vera, viene eseguito il ramo corrispondente e l'istruzione `if` termina. Anche se fosse vera più di una condizione, verrebbe eseguito solo il primo ramo verificato.  
 
 Condizioni annidate
 -------------------
 
 \index{condizione annidata}
 \index{condizione!annidata}
-Una condizione può anche essere annidata dentro un'altra. Avremmo potuto scrivere l'esempio a tre rami in questo modo:
+Una condizione può anche essere annidata dentro un'altra, come nel seguente esempio a tre rami:
 
 ~~~~ {.python}
 if x == y:
@@ -245,13 +245,13 @@ else:
 ~~~~
 
 
-La condizione esterna contiene due rami. Il primo ramo contiene un'istruzione semplice. Il secondo ramo contiene un'altra istruzione `if`, che ha a sua volta due rami. Questi due rami sono entrambi istruzioni semplici, ma avrebbero potuto essere anche istruzioni condizionali.
+La condizione esterna contiene due rami. Il primo ramo contiene un'istruzione semplice. Il secondo ramo contiene un'altra istruzione `if`, suddivisa a sua volta in due rami. Questi due rami sono entrambi istruzioni semplici, ma avrebbero potuto essere anche istruzioni condizionali.
 
 ![Istruzioni `if` annidate](height=2.0in@../images/nested)
 
-Anche se l'indentazione delle istruzioni rende evidente la struttura, le *condizioni annidate* diventano molto presto difficili da leggere. In generale, è una buona idea evitarle quando puoi.
+Anche se l'indentazione delle istruzioni rende evidente la struttura, le *condizioni annidate* diventano molto presto difficili da leggere. In generale, è una buona idea evitarle quando possibile.
 
-Spesso gli operatori logici offrono un modo per semplificare le istruzioni condizionali annidate. Ad esempio, possiamo riscrivere il codice seguente con una sola condizione:
+Spesso gli operatori logici offrono un modo per semplificare le istruzioni condizionali annidate. Ad esempio, il seguente script lo possiamo riscrivere con una sola condizione:
 
 ~~~~ {.python}
 if 0 < x:
@@ -260,7 +260,7 @@ if 0 < x:
 ~~~~
 
 
-L'istruzione `print` viene eseguita solo quando entrambe le condizioni sono vere. Possiamo ottenere lo stesso effetto con l'operatore `and`:
+L'istruzione `print` viene eseguita solo quando entrambe le condizioni sono vere. Possiamo ottenere lo stesso risultato tramite l'operatore `and`:
 
 ~~~~ {.python}
 if 0 < x and x < 10:
@@ -271,23 +271,27 @@ if 0 < x and x < 10:
 Catturare le eccezioni usando `try` ed `except`
 ----------------------------------------
 
-In precedenza abbiamo visto un segmento di codice in cui usavamo le funzioni `input` e `int` per leggere e analizzare un numero intero inserito dall'utente. Abbiamo visto anche quanto può essere insidioso farlo:
+In precedenza abbiamo visto un segmento di codice in cui utilizzavamo le funzioni `input` e `int` per leggere e analizzare un numero intero. Abbiamo visto anche quanto può essere insidioso farlo:
 
 ~~~~ {.python}
->>> prompt = "Qual è la velocità massima che può raggiungere una rondine?\n"
+>>> prompt = "Qual è la velocità massima di una rondine?\n"
 >>> speed = input(prompt)
-Qual è la velocità massima che può raggiungere una rondine?
+Qual è la velocità massima di una rondine?
 Mmm, dipende. Una rondine africana o europea?
 >>> int(speed)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+    int(speed)
+    ~~~^^^^^^^
 ValueError: invalid literal for int() with
 base 10: 'Mmm, dipende. Una rondine africana o europea?'
 >>>
 ~~~~
 
 
-Quando eseguiamo queste istruzioni nell'interprete Python, l'interprete ci dà un nuovo prompt, pensiamo "ops" e passiamo all'istruzione successiva.
+Quando eseguiamo queste istruzioni direttamente nell'interprete Python, l'interprete ci dà un nuovo prompt, pensiamo "ops" e passiamo all'istruzione successiva.
 
-Se però inserisci questo codice in uno script Python e si verifica questo errore, lo script si ferma di colpo con un traceback. Non esegue l'istruzione successiva.
+Se però esegui questo codice tramite uno script Python, verrà visualizzato lo stesso errore e lo script si fermerà di colpo con un traceback. Non eseguirà l'istruzione successiva.
 \index{traceback}
 
 Ecco un programma di esempio che converte una temperatura da Fahrenheit a Celsius:
@@ -297,7 +301,7 @@ Ecco un programma di esempio che converte una temperatura da Fahrenheit a Celsiu
 
 \VerbatimInput{../code3/fahren.py}
 
-Se eseguiamo questo codice e gli diamo un input non valido, fallisce semplicemente con un messaggio di errore poco amichevole:
+Se lo eseguiamo e gli diamo un input non valido, lo script fallisce semplicemente mostrando un messaggio di errore poco amichevole:
 
 ~~~~
 python fahren.py
@@ -318,15 +322,15 @@ ValueError: could not convert string to float: 'fred'
 ~~~~
 
 
-Per gestire questi tipi di errori, previsti e imprevisti, Python ha una struttura di esecuzione condizionale built-in chiamata `try`/`except`. Lo scopo di `try` ed `except` è questo: sai che una certa sequenza di istruzioni potrebbe avere un problema e vuoi aggiungere alcune istruzioni da eseguire se si verifica un errore. Queste istruzioni aggiuntive (il blocco `except`) vengono ignorate se non ci sono errori.
+Per gestire questi errori, previsti e imprevisti, Python ha una struttura di esecuzione condizionale built-in chiamata `try`/`except`. Lo scopo di `try` ed `except` è questo: sai che una certa sequenza di istruzioni potrebbe avere un problema e vuoi aggiungere alcune istruzioni da eseguire se si verifica un errore. Queste istruzioni aggiuntive (il blocco `except`) vengono ignorate se non ci sono errori.
 
-Puoi pensare alla funzionalità `try` ed `except` di Python come a una "polizza assicurativa" su una sequenza di istruzioni.
+Puoi pensare alla funzionalità `try` ed `except` di Python come alla "polizza assicurativa" di una sequenza di istruzioni.
 
-Possiamo riscrivere il convertitore di temperatura come segue:
+Possiamo riscrivere il convertitore di temperatura in questo modo:
 
 \VerbatimInput{../code3/fahren2.py}
 
-Per prima cosa Python esegue la sequenza di istruzioni del blocco `try`. Se tutto va bene, salta il blocco `except` e prosegue. Se nel blocco `try` si verifica un'eccezione, Python esce dal blocco `try` ed esegue la sequenza di istruzioni del blocco `except`.
+Per prima cosa Python esegue la sequenza di istruzioni del blocco `try`. Se tutto va come previsto, salta il blocco `except` e prosegue. Se nel blocco `try` si verifica un'eccezione, Python esce dal blocco `try` ed esegue la sequenza di istruzioni del blocco `except`.
 
 ~~~~
 python fahren2.py
@@ -344,19 +348,19 @@ Devi inserire un numero
 ~~~~
 
 
-Gestire un'eccezione con un'istruzione `try` si dice *catturare* (catch) un'eccezione. In questo esempio la clausola `except` stampa un messaggio di errore. In generale, catturare un'eccezione ti dà la possibilità di risolvere il problema, di riprovare o almeno di terminare il programma in modo elegante.  
+Il gestire un'eccezione con l'istruzione `try` viene definito in gergo *catturare* (catch) un'eccezione. In questo esempio la clausola `except` stampa un messaggio di errore. In generale, il catturare un'eccezione ti dà la possibilità di risolvere il problema, di riprovare o almeno di terminare lo script in modo elegante.  
 
-Valutazione in cortocircuito delle espressioni logiche
+Valutazione a corto circuito delle espressioni logiche
 -----------------------------------------------
 
-\index{cortocircuito}
+\index{corto circuito}
 Quando Python elabora un'espressione logica come `x >= 2 and (x/y) > 2`, la valuta da sinistra a destra. Per come è definito `and`, se `x` è minore di 2 l'espressione `x >= 2` è `False`, e quindi l'intera espressione è `False`, sia che `(x/y) > 2` valga `True` sia che valga `False`.
 
-Quando Python si accorge che valutare il resto di un'espressione logica non porta alcun vantaggio, ferma la valutazione e non esegue i calcoli che restano. Quando la valutazione di un'espressione logica si ferma perché il valore complessivo è già noto, si parla di valutazione in *cortocircuito* (short circuit).
+Quando Python si accorge che valutare il resto di un'espressione logica non porta alcun vantaggio, ferma la valutazione e non esegue i calcoli che restano. Quando la valutazione di un'espressione logica si ferma perché il valore complessivo è già noto, si parla di valutazione a *corto circuito* (short circuit).
 
 \index{schema del guardiano}
 \index{schema!guardiano}
-Può sembrare una sottigliezza, ma il comportamento di cortocircuito porta a una tecnica ingegnosa chiamata *schema del guardiano* (guardian pattern). Considera questa sequenza di codice nell'interprete Python:
+Può sembrare una sottigliezza, ma il comportamento a corto circuito porta a una tecnica ingegnosa chiamata *schema del guardiano* (guardian pattern). Considera questa sequenza di codice nell'interprete Python:
 
 ~~~~ {.python}
 >>> x = 6
@@ -379,7 +383,7 @@ ZeroDivisionError: division by zero
 ~~~~
 
 
-Il terzo calcolo è fallito perché Python stava valutando `(x/y)` e `y` era zero, il che causa un errore di runtime. Il primo e il secondo esempio invece *non* sono falliti: nel primo calcolo `y` era diverso da zero, e nel secondo la prima parte dell'espressione, `x >= 2`, valeva `False`, quindi `(x/y)` non è mai stato eseguito, per la regola del *cortocircuito*, e non c'è stato alcun errore.
+Il terzo calcolo è fallito perché Python stava valutando `(x/y)` e `y` era zero, il che causa un errore di runtime. Il primo e il secondo esempio invece *non* sono falliti: nel primo calcolo `y` era diverso da zero, e nel secondo la prima parte dell'espressione, `x >= 2`, valeva `False`, quindi `(x/y)` non è mai stato eseguito, per la regola del *corto circuito*, e non c'è stato alcun errore.
 
 Possiamo costruire l'espressione logica in modo da collocare strategicamente una valutazione di *guardia* subito prima di quella che potrebbe causare un errore, come segue:
 
@@ -413,12 +417,12 @@ Debug
 
 \index{debug}
 \index{traceback}
-Il traceback che Python visualizza quando si verifica un errore contiene molte informazioni, ma può disorientare. Le parti più utili sono di solito:
+Il traceback che Python visualizza quando si verifica un errore contiene molte informazioni, ma può disorientare un utente alle prime armi. Le parti più utili sono di solito:
 
 - il tipo di errore;
 - dove si è verificato.
 
-Gli errori di sintassi sono di solito facili da trovare, ma ci sono alcuni tranelli. Gli errori dovuti agli spazi bianchi possono essere insidiosi, perché spazi e tabulazioni sono invisibili e siamo abituati a ignorarli.
+Gli errori di sintassi sono di solito facili da trovare, ma ci sono alcuni tranelli. Gli errori dovuti agli spazi bianchi possono essere insidiosi, perché spazi e tabulazioni sono invisibili e siamo abituati a ignorarli. Dai un'occhiata a questo esempio:
 \index{spazio bianco}
 
 
@@ -431,9 +435,9 @@ IndentationError: unexpected indent
 ~~~~
 
 
-In questo esempio il problema è che la seconda riga è indentata di uno spazio. In generale, i messaggi di errore indicano dove è stato scoperto il problema, ma l'errore vero potrebbe trovarsi prima nel codice, a volte in una riga precedente.
+Nell'esempio il problema è che la seconda riga è indentata di uno spazio. In generale, i messaggi di errore indicano dove è stato scoperto il problema, ma l'errore vero potrebbe trovarsi prima nel codice, a volte in una riga precedente.
 
-In generale, i messaggi di errore ti dicono dove è stato scoperto il problema, ma spesso non è lì che è stato causato.  
+In generale, i messaggi di errore ti dicono dove è stato scoperto il problema, ma spesso la causa reale va cercata altrove.  
 
 Glossario
 --------
@@ -456,9 +460,9 @@ Glossario
 : La sequenza di istruzioni all'interno di un'istruzione composta.
 \index{corpo}
 
-**Cortocircuito**
+**Corto circuito**
 : Il comportamento per cui Python, a metà della valutazione di un'espressione logica, ferma la valutazione perché conosce già il valore finale dell'espressione, senza dover valutare il resto.
-\index{cortocircuito}
+\index{corto circuito}
 
 **Espressione booleana**
 : Un'espressione il cui valore è `True` o `False`.
@@ -475,7 +479,7 @@ Glossario
 \index{istruzione!condizionale}
 
 **Operatore di confronto**
-: Uno degli operatori che confrontano i propri operandi: `==`, `!=`, `>`, `<`, `>=` e `<=`.
+: Uno degli operatori che confrontano gli operandi: `==`, `!=`, `>`, `<`, `>=` e `<=`.
 
 **Operatore logico**
 : Uno degli operatori che combinano espressioni booleane: `and`, `or` e `not`.
@@ -485,7 +489,7 @@ Glossario
 \index{ramo}
 
 **Schema del guardiano**
-: La costruzione di un'espressione logica con confronti aggiuntivi, per sfruttare il comportamento di cortocircuito.
+: La costruzione di un'espressione logica con confronti aggiuntivi, per sfruttare il comportamento a corto circuito.
 \index{schema del guardiano}
 \index{schema!guardiano}
 
@@ -496,7 +500,7 @@ Glossario
 Esercizi
 ---------
 
-**Esercizio 1:** Riscrivi il tuo calcolo della paga in modo da dare al dipendente 1,5 volte la tariffa oraria per le ore lavorate oltre le 40.
+**Esercizio 1:** Riscrivi lo script per il calcolo della paga visto nel capitolo precedente in modo da dare al dipendente 1,5 volte la tariffa oraria per le ore lavorate oltre le 40.
 
 ~~~~
 Inserisci le ore: 45
@@ -505,7 +509,7 @@ Paga: 475.0
 ~~~~
 
 
-**Esercizio 2:** Riscrivi il tuo programma della paga usando `try` ed `except`, in modo che gestisca con eleganza un input non numerico, stampando un messaggio e uscendo dal programma. Ecco due esecuzioni del programma:
+**Esercizio 2:** Riscrivi lo script della paga usando `try` ed `except`, in modo che gestisca con eleganza un input non numerico, stampando un messaggio e uscendo dal programma. Ecco due esecuzioni del programma:
 
 ~~~~
 Inserisci le ore: 20
@@ -574,18 +578,18 @@ F
 ~~~~
 
 
-Esegui più volte il programma, come mostrato sopra, per testare i diversi valori di input.
+Esegui più volte il programma, come negli esempi precedenti, per testare i diversi valori di input.
 
 Facciamolo assieme
 ------------------
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Alla fine di questo esercizio avrai scritto un programma che assegna un giudizio a un voto da 0 a 30 con una condizione concatenata (`if`, `elif` ed `else`). Il programma non si ferma con un traceback se l'utente scrive qualcosa che non è un numero.
+Alla fine di questo esercizio avrai scritto un programma che assegna un giudizio a un voto da 0 a 30 con una condizione concatenata (`if`, `elif` ed `else`). Il programma non si deve fermare con un traceback se l'utente scrive qualcosa che non è un numero.
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `giudizio.py`.
+1.  Crea il file `giudizio.py`.
 
 2.  Chiedi un voto con `input()` e convertilo in un intero con `int()`.
 
@@ -599,7 +603,7 @@ Alla fine di questo esercizio avrai scritto un programma che assegna un giudizio
 
 7.  Esegui di nuovo il programma e digita `abc`: ora stampa il tuo messaggio.
 
-Al passaggio 5, quando digiti `abc`, Python mostra:
+Al passaggio 5, quando digiti `abc`, Python mostrerà:
 
 ~~~~
 $ python giudizio.py
@@ -610,9 +614,9 @@ Traceback (most recent call last):
 ValueError: invalid literal for int() with base 10: 'abc'
 ~~~~
 
-Il traceback dice che il problema è alla riga 1 (`line 1`): `int()` non riesce a convertire `abc` in un intero. È lo stesso `ValueError` che hai visto in questo capitolo, e il programma si ferma prima di stampare il giudizio.
+Il traceback dice che il problema è alla riga 1 (`line 1`): `int()` non riesce a convertire `abc` in un intero. È lo stesso `ValueError` che hai visto in questo capitolo e il programma si ferma prima di stampare il giudizio.
 
-### Il programma finito {.unnumbered .unlisted}
+### Lo script finale {.unnumbered .unlisted}
 
 ~~~~ {.python}
 try:
@@ -630,7 +634,7 @@ except:
     print("Devi inserire un numero intero.")
 ~~~~
 
-Quando lo esegui due volte, prima con `28` e poi con `abc`, otterrai:
+Se lo esegui due volte, prima con `28` e poi con `abc`, otterrai:
 
 ~~~~
 $ python giudizio.py
@@ -646,7 +650,7 @@ Prova da solo
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Scrivi un programma che chieda un numero intero e dica, in una sola frase, se è positivo, negativo o zero e se è pari o dispari.
+Scrivi un programma che chieda un numero intero e indichi, in una sola frase, se è positivo, negativo o zero e se è pari o dispari.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 
@@ -665,7 +669,7 @@ else:
 print(str(number) + " è " + sign + " e " + parity)
 ~~~~
 
-Se salvi il programma in `pari_dispari.py` e lo esegui con `-4`, otterrai:
+Se salvi il programma in `pari_dispari.py` e lo esegui dando in ingresso il valore `-4`, otterrai il seguente risultato:
 
 ~~~~
 $ python pari_dispari.py
@@ -680,9 +684,10 @@ Scrivere Python nel modo giusto
 | Fai                                  | Non fare                             |
 +======================================+======================================+
 | - Con `elif` metti prima i casi più  | - `if` annidati quando basta un      |
-|   specifici: Python esegue solo il   |   `and`.                             |
-|   primo ramo vero.                   | - Confrontare un'espressione         |
-| - Usa `elif` quando le condizioni si |   booleana con `True`.               |
+|   specifici. Ricorda: Python esegue  |   `and`.                             |
+|   solo il primo ramo che risulta     | - Confrontare un'espressione         |
+|   vero.                              |   booleana con `True`.               |
+| - Usa `elif` quando le condizioni si |                                      |
 |   escludono a vicenda.               |                                      |
 +--------------------------------------+--------------------------------------+
 

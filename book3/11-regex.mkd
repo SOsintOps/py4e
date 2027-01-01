@@ -484,7 +484,7 @@ Alla fine di questo esercizio avrai scritto un programma che estrae con un'espre
 
 6.  Esegui il programma con `python estrai_cap.py` (su Linux e macOS il comando è di solito `python3 estrai_cap.py`).
 
-### Il programma finito {.unnumbered .unlisted}
+### Lo script finale {.unnumbered .unlisted}
 
 ~~~~ {.python}
 import re

@@ -373,7 +373,7 @@ Alla fine di questo esercizio avrai scritto una versione in miniatura dell'idea 
 
 7.  Esegui il programma con `python parole.py` (su Linux e macOS il comando è di solito `python3 parole.py`).
 
-### Il programma finito {.unnumbered .unlisted}
+### Lo script finale {.unnumbered .unlisted}
 
 ~~~~ {.python}
 text = """Python è un linguaggio semplice. Python è anche potente.

@@ -7,7 +7,7 @@ Chiamate di funzione
 
 
 \index{chiamata di funzione}
-Nel contesto della programmazione, una *funzione* è una sequenza di istruzioni con un nome, che esegue un calcolo. Quando definisci una funzione, ne specifichi il nome e la sequenza di istruzioni. In seguito puoi "chiamare" la funzione per nome. Abbiamo già visto un esempio di *chiamata di funzione*:
+Nell'ambito della programmazione, una *funzione* è una sequenza di istruzioni con un nome, che esegue un calcolo. Quando definisci una funzione, ne specifichi il nome e la sequenza di istruzioni. In seguito potrai "chiamare" la funzione per nome. Abbiamo già visto un esempio di *chiamata di funzione*:
 
 ~~~~ {.python}
 >>> type(32)
@@ -19,16 +19,16 @@ Il nome della funzione è `type`. L'espressione tra parentesi si chiama *argomen
 
 \index{parentesi!argomento}
 
-Si dice comunemente che una funzione "accetta" un argomento e "restituisce" un risultato. Il risultato si chiama *valore di ritorno* (return value).
+Si dice comunemente che una funzione "accetta" un argomento e "restituisce" un risultato. Il risultato è chiamato *valore di ritorno* (return value).
 \index{argomento}
 \index{valore di ritorno}
 
 Funzioni built-in
 ------------------
 
-Python fornisce diverse funzioni built-in importanti, che possiamo usare senza doverne scrivere la definizione. I creatori di Python hanno scritto un insieme di funzioni per risolvere problemi comuni e le hanno incluse in Python perché le potessimo usare.
+Python fornisce diverse funzioni built-in che possiamo usare senza doverle riscrivere da zero. I creatori di Python hanno scritto un insieme di funzioni per risolvere i problemi più comuni e le hanno incluse in Python perché le potessimo usare.
 
-Le funzioni `max` e `min` ci danno rispettivamente il valore più grande e il più piccolo di un elenco:
+Ad esempio, le funzioni `max` e `min` forniscono rispettivamente il valore più grande e il più piccolo di un elenco:
 
 ~~~~ {.python}
 >>> max('Hello world')
@@ -41,7 +41,7 @@ Le funzioni `max` e `min` ci danno rispettivamente il valore più grande e il pi
 
 La funzione `max` ci indica il "carattere più grande" della stringa (che risulta essere la lettera `'w'`), mentre la funzione `min` ci mostra il carattere più piccolo (che risulta essere uno spazio).
 
-Un'altra funzione built-in molto comune è `len`, che ci dice quanti elementi ci sono nel suo argomento. Se l'argomento di `len` è una stringa, la funzione restituisce il numero di caratteri della stringa.
+Un'altra funzione built-in molto comune è `len`, che ci dice quanti elementi ci sono nell'argomento. Se l'argomento di `len` è una stringa, la funzione restituisce il numero di caratteri della stringa.
 
 ~~~~ {.python}
 >>> len('Hello world')
@@ -53,7 +53,7 @@ Un'altra funzione built-in molto comune è `len`, che ci dice quanti elementi ci
 
 Queste funzioni non si limitano alle stringhe: possono operare su qualsiasi insieme di valori, come vedremo nei prossimi capitoli.
 
-Dovresti trattare i nomi delle funzioni built-in come parole riservate (cioè, evita di usare `max` come nome di variabile).
+Dovresti trattare i nomi delle funzioni built-in come parole riservate, in altre parole evita, ad esempio, di usare `max` come nome di una variabile.
 
 Funzioni di conversione dei tipi di dato
 -------------------------
@@ -73,7 +73,7 @@ ValueError: invalid literal for int() with base 10: 'Hello'
 ~~~~
 
 
-`int` può convertire in interi i valori in virgola mobile, ma non arrotonda; tronca la parte frazionaria:
+`int` può convertire in interi (integer) i valori in virgola mobile senza arrotondare: in pratica, tronca la parte frazionaria:
 
 ~~~~ {.python}
 >>> int(3.99999)
@@ -96,7 +96,7 @@ ValueError: invalid literal for int() with base 10: 'Hello'
 ~~~~
 
 
-Infine, `str` converte il suo argomento in una stringa:
+Infine, `str` converte l'argomento in una stringa:
 \index{funzione str}
 \index{funzione!str}
 
@@ -116,14 +116,14 @@ Funzioni matematiche
 \index{funzione!matematica}
 \index{modulo}
 \index{oggetto modulo}
-Python ha un modulo `math` che fornisce la maggior parte delle funzioni matematiche più note. Prima di poter usare il modulo, dobbiamo importarlo:
+Python ha un modulo `math` che fornisce la maggior parte delle funzioni matematiche più note. Un *modulo* è una raccolta di funzioni e variabili pronte da usare. Prima di poter usare il modulo, dobbiamo importarlo:
 
 ~~~~ {.python}
 >>> import math
 ~~~~
 
 
-Questa istruzione crea un *oggetto modulo* chiamato `math`. Se stampi l'oggetto modulo, ottieni alcune informazioni che lo riguardano:
+Questa istruzione crea un *oggetto modulo* chiamato `math`. Se stampi tramite `print` l'oggetto modulo, ottieni alcune informazioni che lo riguardano:
 
 ~~~~ {.python}
 >>> print(math)
@@ -144,7 +144,7 @@ L'oggetto modulo contiene le funzioni e le variabili definite nel modulo. Per ac
 ~~~~
 
 
-Il primo esempio calcola il logaritmo in base 10 del rapporto segnale/rumore. Il modulo `math` fornisce anche una funzione chiamata `log`, che calcola i logaritmi in base $e$.
+Nel primo esempio viene calcolato il logaritmo in base 10 del rapporto segnale/rumore tramite il modulo `math`, che fornisce anche una funzione chiamata `log`, che calcola i logaritmi in base $e$.
 \index{funzione log}
 \index{funzione!log}
 \index{funzione seno}
@@ -152,7 +152,7 @@ Il primo esempio calcola il logaritmo in base 10 del rapporto segnale/rumore. Il
 \index{funzione trigonometrica}
 \index{funzione!trigonometrica}
 
-Il secondo esempio calcola il seno di `radians`. Il nome della variabile suggerisce che `sin` e le altre funzioni trigonometriche (`cos`, `tan`, ecc.) accettano argomenti in radianti. Per convertire i gradi in radianti, dividi per 360 e moltiplica per $2\pi$:
+Nel secondo esempio viene calcolato il seno di `radians`. Il nome della variabile suggerisce che `sin` e le altre funzioni trigonometriche (`cos`, `tan`, ecc.) accettano argomenti in radianti. Per convertire i gradi in radianti, devi dividere il valore per 360 e moltiplicarlo per $2\pi$:
 
 
 ~~~~ {.python}
@@ -166,7 +166,7 @@ Il secondo esempio calcola il seno di `radians`. Il nome della variabile suggeri
 L'espressione `math.pi` prende la variabile `pi` dal modulo `math`. Il valore di questa variabile è un'approssimazione di $\pi$, precisa fino a circa 15 cifre.
 \index{pi greco}
 
-Se conosci la trigonometria, puoi controllare il risultato precedente confrontandolo con la radice quadrata di due fratto due^[Su alcuni sistemi, ad esempio macOS, l'ultima cifra di `math.sin(radians)` può essere diversa (`0.7071067811865475` invece di `0.7071067811865476`): dipende da come il sistema operativo calcola il seno, non da un errore nel tuo codice.]:
+Se hai familiarità con la trigonometria, puoi controllare il risultato precedente confrontandolo con la radice quadrata di due fratto due^[Su alcuni sistemi, ad esempio macOS, l'ultima cifra di `math.sin(radians)` può essere diversa (`0.7071067811865475` invece di `0.7071067811865476`): dipende da come il sistema operativo calcola il seno, non da un errore nel tuo codice.]:
 \index{funzione sqrt}
 \index{funzione!sqrt}
 
@@ -184,9 +184,9 @@ Numeri casuali
 \index{numero!casuale}
 \index{deterministico}
 \index{pseudo-casuale}
-Con gli stessi input, la maggior parte dei programmi per computer genera ogni volta gli stessi output: per questo si dicono *deterministici*. Di solito il determinismo è un bene, perché ci aspettiamo che lo stesso calcolo produca lo stesso risultato. Per alcune applicazioni, però, vogliamo che il computer sia imprevedibile. I giochi sono un esempio ovvio, ma ce ne sono altri.
+Dati gli stessi input, la maggior parte dei programmi per computer genera ogni volta gli stessi output: per questo si dicono *deterministici*. Di solito il determinismo è un bene, perché ci aspettiamo che lo stesso calcolo produca lo stesso risultato. In alcune applicazioni, però, abbiamo bisogno che il computer sia imprevedibile. I giochi ne sono un esempio, ma ce ne sono altri.
 
-Rendere un programma davvero non deterministico non è poi così facile, ma ci sono modi per farlo almeno sembrare tale. Uno di questi è usare *algoritmi* che generano numeri *pseudo-casuali* (pseudorandom). I numeri pseudo-casuali non sono davvero casuali, perché li genera un calcolo deterministico, ma guardando solo i numeri è quasi impossibile distinguerli da quelli casuali.
+Rendere un programma davvero non deterministico non è così facile, ma ci sono modi per farlo almeno sembrare tale. Uno di questi è usare *algoritmi* che generano numeri *pseudo-casuali* (pseudorandom). I numeri pseudo-casuali non sono davvero casuali, perché li ha generati il computer tramite un calcolo deterministico. Guardando solo i numeri, però, è quasi impossibile distinguerli da quelli casuali.
 
 \index{modulo random}
 \index{modulo!random}
@@ -195,7 +195,7 @@ Il modulo `random` fornisce funzioni che generano numeri pseudo-casuali (che chi
 \index{funzione random}
 \index{funzione!random}
 
-La funzione `random` restituisce un numero casuale in virgola mobile compreso tra `0.0` e `1.0` (`0.0` incluso, `1.0` escluso). Ogni volta che chiami `random`, ottieni il numero successivo di una lunga serie. Per vederne un esempio, esegui questo ciclo:
+La funzione `random` restituisce un numero casuale in virgola mobile compreso tra `0.0` e `1.0` (`0.0` incluso, `1.0` escluso). Ogni volta che chiami la `random`, ottieni il numero successivo di una lunga serie. Per vederne un esempio, esegui questo ciclo:
 
 ~~~~ {.python}
 import random
@@ -222,7 +222,7 @@ Questo programma produce il seguente elenco di 10 numeri casuali compresi tra `0
 ~~~~
 
 
-**Esercizio 1:** Esegui il programma sul tuo sistema e guarda quali numeri ottieni. Eseguilo più volte e guarda quali numeri ottieni.
+**Esercizio 1:** Esegui il programma sul tuo sistema e controlla quali numeri ottieni, poi eseguilo più volte e guarda quali numeri ottieni.
 
 La funzione `random` è solo una delle molte funzioni che gestiscono i numeri casuali. La funzione `randint` accetta i parametri `low` e `high` e restituisce un intero compreso tra `low` e `high` (estremi inclusi).
 \index{funzione randint}
@@ -252,12 +252,12 @@ Per scegliere a caso un elemento da una sequenza puoi usare `choice`:
 
 
 
-Il modulo `random` fornisce anche funzioni per generare valori casuali da distribuzioni continue, tra cui la gaussiana, l'esponenziale, la gamma e qualche altra.
+Il modulo `random` fornisce anche funzioni per generare valori casuali da distribuzioni continue, come la gaussiana, l'esponenziale, la gamma e altre.
 
 Aggiungere nuove funzioni
 --------------------
 
-Finora abbiamo usato solo le funzioni fornite con Python, ma è anche possibile aggiungerne di nuove. Una *definizione di funzione* specifica il nome di una nuova funzione e la sequenza di istruzioni eseguite quando la funzione viene chiamata. Una volta definita una funzione, possiamo riutilizzarla più e più volte in tutto il nostro programma.
+Finora abbiamo parlato solo delle funzioni fornite con Python, ma è anche possibile aggiungerne di proprie. Una *definizione di funzione* specifica il nome di una nuova funzione e la sequenza di istruzioni da eseguire quando la funzione viene chiamata. Una volta definita una funzione, possiamo riutilizzarla più e più volte in tutto il nostro programma.
 \index{funzione}
 \index{definizione di funzione}
 \index{definizione!funzione}
@@ -271,23 +271,23 @@ def print_lyrics():
 ~~~~
 
 
-`def` è una parola chiave e indica che questa è una definizione di funzione. Il nome della funzione è `print_lyrics`. Per i nomi delle funzioni valgono le stesse regole dei nomi delle variabili: sono consentiti lettere, numeri e alcuni segni di punteggiatura, ma il primo carattere non può essere un numero. Non puoi usare una parola chiave come nome di una funzione e dovresti evitare di dare lo stesso nome a una variabile e a una funzione.
+`def` è una parola chiave e indica che questa è una definizione di funzione. Il nome della funzione è `print_lyrics`. Per i nomi delle funzioni valgono le stesse regole dei nomi delle variabili: sono consentiti lettere, numeri e l'underscore (`_`), ma il primo carattere non può mai essere un numero. Non puoi inoltre usare una parola chiave come nome di una funzione e dovresti evitare di dare lo stesso nome a una variabile e a una funzione.
 
 \index{parola chiave def}
 \index{parola chiave!def}
 \index{argomento}
 
-Le parentesi vuote dopo il nome indicano che questa funzione non accetta argomenti. Più avanti costruiremo funzioni che accettano argomenti come input.
+Le parentesi vuote dopo il nome indicano che questa funzione non accetta argomenti. Più avanti progetteremo funzioni che accettano argomenti come input.
 \index{parentesi!vuote}
 \index{intestazione}
 \index{corpo}
 \index{indentazione}
 \index{due punti}
 
-La prima riga della definizione di funzione si chiama *intestazione* (header); il resto si chiama *corpo* (body). L'intestazione deve terminare con i due punti e il corpo deve essere indentato. Per convenzione, l'indentazione è sempre di quattro spazi. Il corpo può contenere un numero qualsiasi di istruzioni.
+La prima riga della definizione di funzione è l'*intestazione* (header); il resto è il *corpo* (body). L'intestazione deve terminare con i due punti e il corpo deve essere indentato. Per convenzione, l'indentazione è sempre di quattro spazi. Il corpo può contenere un numero qualsiasi di istruzioni.
 \index{puntini di sospensione}
 
-Se digiti una definizione di funzione in modalità interattiva, l'interprete stampa dei puntini di sospensione (`...`) per farti sapere che la definizione non è completa:
+Se digiti una definizione di funzione in modalità interattiva, l'interprete stampa dei puntini di sospensione (`...`) per ricordarti che la definizione non è completa:
 
 ~~~~ {.python}
 >>> def print_lyrics():
@@ -296,7 +296,7 @@ Se digiti una definizione di funzione in modalità interattiva, l'interprete sta
 ...
 ~~~~
 
-Per terminare la funzione devi inserire una riga vuota (in uno script non è necessario).
+Per terminare la funzione devi inserire una riga vuota (ricorda che in uno script non è necessario).
 
 La definizione di una funzione crea una variabile con lo stesso nome.
 
@@ -342,7 +342,7 @@ Dormo tutta la notte e lavoro tutto il giorno.
 ~~~~
 
 
-Ma la canzone non fa proprio così.
+Ripensandoci, la canzone non fa proprio così.
 
 Definizioni e usi
 --------------------
@@ -357,9 +357,9 @@ Questo programma ha due definizioni di funzione: `print_lyrics` e `repeat_lyrics
 
 Come puoi immaginare, devi creare una funzione prima di poterla eseguire. In altre parole, la definizione di funzione deve essere eseguita prima che la funzione venga chiamata per la prima volta.
 
-**Esercizio 2:** Sposta l'ultima riga di questo programma all'inizio, in modo che la chiamata di funzione compaia prima delle definizioni. Esegui il programma e guarda quale messaggio di errore ottieni.
+**Esercizio 2:** Sposta l'ultima riga di questo programma all'inizio, in modo che la chiamata di funzione compaia prima delle definizioni. Esegui lo script e leggi il messaggio di errore che ottieni.
 
-**Esercizio 3:** Riporta la chiamata di funzione in fondo e sposta la definizione di `print_lyrics` dopo la definizione di `repeat_lyrics`. Cosa succede quando esegui questo programma?
+**Esercizio 3:** Riporta la chiamata di funzione in fondo e sposta la definizione di `print_lyrics` dopo la definizione di `repeat_lyrics`. Cosa succede quando esegui questo script?
 
 Flusso di esecuzione
 -----------------
@@ -367,9 +367,9 @@ Flusso di esecuzione
 \index{flusso di esecuzione}
 Per assicurarti che una funzione sia definita prima del suo primo uso, devi conoscere l'ordine in cui vengono eseguite le istruzioni, cioè il *flusso di esecuzione* (flow of execution).
 
-L'esecuzione inizia sempre dalla prima istruzione del programma. Le istruzioni vengono eseguite una alla volta, in ordine, dall'alto verso il basso.
+L'esecuzione inizia sempre dalla prima istruzione dello script. Le istruzioni vengono eseguite una alla volta, in ordine, dall'alto verso il basso.
 
-Le *definizioni* di funzione non alterano il flusso di esecuzione del programma, ma ricorda che le istruzioni all'interno della funzione non vengono eseguite finché la funzione non viene chiamata.
+Le *definizioni* di funzione non alterano il flusso di esecuzione del programma, ma tieni a mente che le istruzioni all'interno della funzione non vengono eseguite finché la funzione non viene chiamata.
 
 Una chiamata di funzione è come una deviazione nel flusso di esecuzione: invece di passare all'istruzione successiva, il flusso salta al corpo della funzione, esegue tutte le istruzioni che contiene e poi torna indietro per riprendere dal punto in cui si era interrotto.
 
@@ -377,7 +377,7 @@ Sembra abbastanza semplice, finché non ti ricordi che una funzione può chiamar
 
 Fortunatamente Python è bravo a tenere traccia del punto in cui si trova, quindi ogni volta che una funzione termina, il programma riprende da dove si era interrotto nella funzione che l'ha chiamata. Quando arriva alla fine del programma, termina.
 
-Qual è la morale di questa sordida storia? Quando leggi un programma, non sempre conviene leggerlo dall'alto verso il basso. A volte ha più senso seguire il flusso di esecuzione.
+Qual è la morale di questa sordida storia? Quando leggi un programma, non sempre conviene leggerlo dall'alto verso il basso. A volte ha più senso seguirne il flusso di esecuzione.
 
 Parametri e argomenti
 ------------------------
@@ -386,7 +386,7 @@ Parametri e argomenti
 \index{parametro di funzione}
 \index{argomento}
 \index{argomento di funzione}
-Alcune delle funzioni built-in che abbiamo visto richiedono degli argomenti. Ad esempio, quando chiami `math.sin`, passi un numero come argomento. Alcune funzioni accettano più di un argomento: `math.pow` ne accetta due, la base e l'esponente.
+Alcune delle funzioni built-in che abbiamo visto richiedono degli argomenti. Quando chiami `math.sin`, passi ad esempio un numero come argomento. Alcune funzioni accettano più di un argomento: `math.pow` ne accetta due, la base e l'esponente.
 
 All'interno della funzione, gli argomenti sono assegnati a variabili chiamate *parametri*.
 Ecco un esempio di una funzione definita dall'utente che accetta un argomento:
@@ -402,7 +402,7 @@ def print_twice(bruce):
 
 Questa funzione assegna l'argomento a un parametro chiamato `bruce`. Quando la funzione viene chiamata, stampa due volte il valore del parametro (qualunque esso sia).
 
-Questa funzione va bene per qualsiasi valore che si possa stampare.
+Questa funzione funziona con qualsiasi valore che si possa stampare.
 
 ~~~~ {.python}
 >>> print_twice('Spam')
@@ -432,7 +432,7 @@ Spam Spam Spam Spam
 ~~~~
 
 
-L'argomento viene valutato prima che la funzione sia chiamata, quindi negli esempi le espressioni `'Spam '*4` e `math.cos(math.pi)` vengono valutate una sola volta.
+L'argomento viene valutato prima che la funzione sia chiamata; negli esempi le espressioni `'Spam '*4` e `math.cos(math.pi)` vengono valutate una sola volta.
 
 \index{argomento}
 
@@ -446,7 +446,7 @@ Eric, the half a bee.
 ~~~~
 
 
-Il nome della variabile che passiamo come argomento (`michael`) non ha nulla a che fare con il nome del parametro (`bruce`). Non importa come si chiamava il valore a casa sua (nel chiamante): qui, in `print_twice`, chiamiamo tutti `bruce`.
+Il nome della variabile che passiamo come argomento (`michael`) non ha nulla a che fare con il nome del parametro (`bruce`). Non importa come si chiamava il valore (nel chiamante): qui, in `print_twice`, chiamiamo tutti `bruce`.
 
 Funzioni produttive e funzioni vuote
 -------------------------------------
@@ -457,7 +457,7 @@ Funzioni produttive e funzioni vuote
 \index{funzione!vuota}
 Alcune delle funzioni che stiamo usando, come le funzioni matematiche, producono risultati; in mancanza di un nome migliore, le chiamo *funzioni produttive* (fruitful function). Altre funzioni, come `print_twice`, eseguono un'azione ma non restituiscono alcun valore. Si chiamano *funzioni vuote* (void function).
 
-Quando chiami una funzione produttiva, quasi sempre vuoi fare qualcosa con il risultato; ad esempio, potresti assegnarlo a una variabile o usarlo come parte di un'espressione:
+Quando chiami una funzione produttiva, quasi sempre vuoi fare qualcosa con il risultato, ad esempio potresti assegnarlo a una variabile o usarlo come parte di un'espressione:
 
 ~~~~ {.python}
 x = math.cos(radians)
@@ -480,7 +480,7 @@ math.sqrt(5)
 ~~~~
 
 
-Questo script calcola la radice quadrata di 5 ma, poiché non memorizza il risultato in una variabile e non lo visualizza, non è molto utile.
+Questo script calcola la radice quadrata di 5, ma poiché il risultato non viene salvato in una variabile e non viene visualizzato, non è molto utile.
 \index{modalità interattiva}
 \index{modalità script}
 
@@ -510,42 +510,42 @@ Per restituire un risultato da una funzione, usiamo l'istruzione `return` nella 
 
 \VerbatimInput{../code3/addtwo.py}
 
-Quando questo script viene eseguito, l'istruzione `print` stampa `8` perché la funzione `addtwo` è stata chiamata con `3` e `5` come argomenti. All'interno della funzione, i parametri `a` e `b` valevano rispettivamente `3` e `5`. La funzione ha calcolato la somma dei due numeri e l'ha inserita in una variabile locale della funzione, chiamata `added`. Poi ha usato l'istruzione `return` per rimandare il valore calcolato al codice chiamante come risultato della funzione; il valore è stato assegnato alla variabile `x` e stampato.
+Quando questo script viene eseguito, l'istruzione `print` stampa il valore `8` perché la funzione `addtwo` è stata chiamata con `3` e `5` come argomenti. All'interno della funzione, i parametri `a` e `b` valevano rispettivamente `3` e `5`. La funzione ha calcolato la somma dei due numeri e l'ha inserita in una variabile locale della funzione, chiamata `added`. Poi ha usato l'istruzione `return` per rimandare il valore calcolato al codice chiamante come risultato della funzione; infine il valore è stato assegnato alla variabile `x` e stampato.
 
 Perché le funzioni?
 --------------
 
 \index{funzione!ragioni per usarla}
-Forse non è chiaro perché valga la pena di dividere un programma in funzioni. I motivi sono diversi:
+Forse non è sempre immediato capire perché valga la pena di dividere un programma in funzioni. I motivi sono diversi:
 
-- Creare una nuova funzione ti dà l'occasione di dare un nome a un gruppo di istruzioni, e questo semplifica la lettura, la comprensione e il debug del programma.
-- Le funzioni possono rendere un programma più piccolo eliminando il codice ripetitivo. Se in seguito fai una modifica, ti basta farla in un solo punto.
+- Creare una nuova funzione ti dà l'opportunità di dare un nome a un gruppo di istruzioni. Questo semplifica la lettura, la comprensione e il debug dello script.
+- Le funzioni possono ridurre le dimensioni di un programma eliminando il codice ripetitivo. Se in seguito farai una modifica, ti basterà farla in un solo punto.
 - Dividere un programma lungo in funzioni ti permette di fare il debug delle parti una alla volta e poi di assemblarle in un insieme funzionante.
-- Le funzioni ben progettate sono spesso utili per molti programmi. Dopo aver scritto una funzione e averne fatto il debug, puoi riutilizzarla.
+- Le funzioni ben progettate sono spesso utili in più programmi. Dopo aver scritto la funzione e averne fatto il debug, puoi riutilizzarla a piacimento.
 
-Nel resto del libro useremo spesso una definizione di funzione per spiegare un concetto. Parte dell'abilità nel creare e usare le funzioni sta nel fare in modo che una funzione racchiuda bene un'idea, come "trova il valore più piccolo in un elenco di valori". Più avanti ti mostreremo il codice che trova il valore più piccolo in un elenco di valori e te lo presenteremo come una funzione chiamata `min`, che accetta come argomento un elenco di valori e restituisce il valore più piccolo dell'elenco.
+Nel resto del libro useremo spesso una definizione di funzione per spiegare un concetto. Parte dell'abilità nel creare e usare le funzioni sta nel fare in modo che una funzione racchiuda bene un'idea, come "trova il valore più piccolo in un elenco di valori". Più avanti ti mostreremo uno script che trova il valore più piccolo in un elenco di valori e te lo presenteremo come una funzione chiamata `min`, che accetta come argomento un elenco di valori e ne restituisce il valore più piccolo.
 
 Debug
 ---------
 
 \index{debug}
-Se usi un editor di testo per scrivere i tuoi script, potresti avere problemi con spazi e tabulazioni. Il modo migliore per evitarli è usare solo gli spazi (niente tabulazioni). La maggior parte degli editor di testo che conoscono Python lo fa per impostazione predefinita, ma alcuni no.
+Se usi un editor di testo per scrivere i tuoi script, potresti avere problemi con spazi e tabulazioni. Il modo migliore per mitigare questi problemi è usare solo gli spazi (niente tabulazioni). La maggior parte degli editor di testo che riconoscono Python lo fanno già, ma alcuni no.
 
 \index{spazio bianco}
 
-Tabulazioni e spazi sono di solito invisibili, il che rende difficile il debug: cerca quindi un editor che gestisca l'indentazione al posto tuo.
+Tabulazioni e spazi sono di solito invisibili, il che rende difficile il debug: ti suggerisco quindi un editor che gestisca l'indentazione al posto tuo.
 
-Inoltre, non dimenticare di salvare il programma prima di eseguirlo. Alcuni ambienti di sviluppo lo fanno automaticamente, altri no. In quel caso, il programma che stai guardando nell'editor di testo non è lo stesso che stai eseguendo.
+Inoltre, non dimenticare di salvare il programma prima di eseguirlo. Alcuni ambienti di sviluppo lo fanno automaticamente, altri no. In quel caso, il programma che stai guardando, presente nell'editor di testo, non è lo stesso che stai eseguendo.
 
-Il debug può richiedere molto tempo se continui a eseguire più e più volte lo stesso programma sbagliato!
+Il debug può richiedere molto tempo se continui a eseguire più e più volte lo stesso programma non aggiornato!
 
-Assicurati che il codice che stai guardando sia il codice che stai eseguendo. Se non ne sei sicuro, inserisci qualcosa come `print("ciao")` all'inizio del programma ed eseguilo di nuovo. Se non vedi `ciao`, non stai eseguendo il programma giusto!
+Assicurati che il codice che stai guardando sia il codice che stai eseguendo. Se non ne sei sicuro, inserisci qualcosa come `print("ciao")` all'inizio del programma ed eseguilo di nuovo. Se non vedi `ciao`, probabilmente non stai eseguendo il programma giusto!
 
 Glossario
 --------
 
 **Algoritmo**
-: Un procedimento generale per risolvere una categoria di problemi.
+: Un procedimento generico progettato per risolvere una categoria di problemi.
 \index{algoritmo}
 
 **Argomento**
@@ -569,15 +569,15 @@ Glossario
 \index{definizione di funzione}
 
 **Deterministico**
-: Relativo a un programma che fa la stessa cosa ogni volta che viene eseguito, dati gli stessi input.
+: Relativo a un programma che fa la stessa cosa ogni volta che viene eseguito, dati gli stessi dati in input.
 \index{deterministico}
 
 **Flusso di esecuzione**
-: L'ordine in cui le istruzioni vengono eseguite durante l'esecuzione di un programma.
+: L'ordine con cui le istruzioni vengono eseguite durante l'esecuzione di un programma.
 \index{flusso di esecuzione}
 
 **Funzione**
-: Una sequenza di istruzioni con un nome, che svolge qualche operazione utile. Le funzioni possono accettare argomenti oppure no e possono produrre un risultato oppure no.
+: Una sequenza di istruzioni con un nome, che svolge una o più operazioni utili. Le funzioni possono accettare argomenti e possono produrre un risultato.
 \index{funzione}
 
 **Funzione produttiva**
@@ -662,7 +662,7 @@ Paga: 475.0
 ~~~~
 
 
-**Esercizio 7:** Riscrivi il programma dei voti del capitolo precedente usando una funzione chiamata `computegrade` che accetta un punteggio come parametro e restituisce un voto sotto forma di stringa.
+**Esercizio 7:** Riscrivi il programma dei voti creato nel capitolo precedente usando una funzione chiamata `computegrade` che accetta un punteggio come parametro e restituisce un voto sotto forma di stringa.
 
 ~~~~
 Punteggio  Voto
@@ -714,14 +714,14 @@ F
 ~~~~
 
 
-Esegui più volte il programma per testare i diversi valori di input.
+Esegui più volte il programma per testare diversi valori di input.
 
 Facciamolo assieme
 ------------------
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Alla fine di questo esercizio avrai scritto una funzione produttiva che converte una temperatura da Celsius a Fahrenheit. La chiamerai più volte con valori diversi e la proverai su una temperatura scelta a caso con il modulo `random`.
+Alla fine di questo esercizio avrai scritto una funzione produttiva che converte una temperatura da Celsius a Fahrenheit. La chiamerai più volte con valori diversi e la proverai su una temperatura scelta a caso tramite il modulo `random`.
 
 ### Passaggi {.unnumbered .unlisted}
 
@@ -729,7 +729,7 @@ Alla fine di questo esercizio avrai scritto una funzione produttiva che converte
 
 2.  Definisci una funzione `fahrenheit_from_celsius(celsius)` che restituisca con `return` il valore di `celsius * 9 / 5 + 32`.
 
-3.  Chiama la funzione tre volte, con 0, 37 e 100 gradi, e stampa ogni risultato. Scrivi le tre chiamate una dopo l'altra: i cicli, che ripetono le istruzioni al posto tuo, arrivano nel Capitolo 5.
+3.  Chiama la funzione tre volte, utilizzando in input i valori 0, 37 e 100 gradi, e stampa ogni risultato. Scrivi le tre chiamate una dopo l'altra: i cicli, che ripetono le istruzioni al posto tuo, li vedremo nel Capitolo 5.
 
 4.  All'inizio del file importa il modulo `random`. Poi usa `random.randint(-10, 40)` per ottenere una temperatura casuale in gradi Celsius.
 
@@ -737,7 +737,7 @@ Alla fine di questo esercizio avrai scritto una funzione produttiva che converte
 
 6.  Esegui il programma con `python temperatura.py` (su Linux e macOS il comando è di solito `python3 temperatura.py`) un paio di volte.
 
-### Il programma finito {.unnumbered .unlisted}
+### Lo script finale {.unnumbered .unlisted}
 
 ~~~~ {.python}
 import random
@@ -773,7 +773,7 @@ Prova da solo
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Scrivi due funzioni produttive. La prima, `is_even(n)` (in inglese "è pari"), restituisce `True` se `n` è pari e `False` altrimenti. La seconda, `circle_area(radius)`, restituisce l'area di un cerchio, cioè pi greco per il quadrato del raggio. Per pi greco puoi usare `3.14159`, oppure `math.pi`, che hai visto in questo capitolo. Chiama ogni funzione un paio di volte con valori diversi, per controllare che funzioni.
+Scrivi due funzioni produttive. La prima, `is_even(n)` (in inglese "è pari"), restituisce `True` se `n` è pari e `False` in caso contrario. La seconda, `circle_area(radius)`, restituisce l'area di un cerchio, cioè pi greco per il quadrato del raggio. Per il pi greco puoi usare `3.14159`, oppure `math.pi`, nominato in questo capitolo. Chiama ogni funzione un paio di volte con valori diversi, per controllare che funzioni.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 
@@ -801,7 +801,7 @@ False
 78.53975
 ~~~~
 
-Se usi `math.pi` al posto di `3.14159`, le aree hanno più cifre decimali.
+Se usi `math.pi` al posto di `3.14159`, le aree avranno più cifre decimali.
 
 Scrivere Python nel modo giusto
 -------------------------------
@@ -809,11 +809,11 @@ Scrivere Python nel modo giusto
 +--------------------------------------+--------------------------------------+
 | Fai                                  | Non fare                             |
 +======================================+======================================+
-| - Una funzione fa una cosa sola, e   | - Usare dentro la funzione variabili |
-|   il nome lo dice.                   |   definite fuori, invece di passarle |
-| - Usa `return` se il risultato serve |   come argomenti.                    |
-|   altrove nel programma.             | - Troppi parametri: se sono tanti,   |
-|                                      |   forse la funzione fa più di una    |
+| - Crea funzioni che facciano una     | - Usare dentro la funzione variabili |
+|   singola cosa e che abbiano un nome |   definite fuori, invece di passarle |
+|   esplicativo.                       |   come argomenti.                    |
+| - Usa `return` se il risultato serve | - Troppi parametri: se sono tanti,   |
+|   altrove nel programma.             |   forse la funzione fa più di una    |
 |                                      |   cosa.                              |
 +--------------------------------------+--------------------------------------+
 
