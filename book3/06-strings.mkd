@@ -624,7 +624,7 @@ Facciamolo assieme
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Alla fine di questo esercizio avrai scritto un programma che spezza una data scritta come `24/11/2026` nei suoi tre pezzi (giorno, mese e anno) con le slice di stringhe. Userai anche il metodo `find` per trovare la posizione di un carattere dentro una stringa.
+Alla fine di questo esercizio avrai scritto un programma che spezza una data, come `24/11/2026`, in giorno, mese e anno. Userai le slice per ricavare le tre parti e il metodo `find` per trovare la posizione di un carattere specifico all'interno di una stringa.
 
 ### Passaggi {.unnumbered .unlisted}
 
