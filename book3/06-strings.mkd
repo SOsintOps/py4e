@@ -704,7 +704,7 @@ Dammi la parola da analizzare: Python
 python non è palindroma
 ~~~~
 
-L'indice `len(word) - 1 - i` conta dalla fine della parola: quando `i` vale 0, indica l'ultimo carattere; quando vale 1, il penultimo. Il programma stampa la parola in minuscolo perché, dopo `word = word.lower()`, la variabile `word` contiene la versione in minuscolo.
+L'indice `len(word) - 1 - i` serve a contare dalla fine della parola. La parola `anna` ha 4 caratteri, ma le posizioni partono da 0: l'ultimo carattere è quindi in posizione 3, cioè `len(word) - 1`. Sottraendo anche `i`, a ogni iterazione ci si sposta di un carattere verso l'inizio: quando `i` vale 0, l'indice è 3 (l'ultimo carattere); quando vale 1, è 2 (il penultimo). Il programma stampa `anna`, e non `Anna`, perché l'istruzione `word = word.lower()` sostituisce la parola inserita con la sua versione in minuscolo.
 
 Scrivere Python nel modo giusto
 -------------------------------
