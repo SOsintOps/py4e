@@ -500,11 +500,11 @@ Debug
 
 Quando programmi, prendi l'abitudine di chiederti sempre: "Che cosa potrebbe andare storto qui?" oppure: "Che cosa potrebbe inventarsi l'utente per far piantare il mio script, che mi sembra così perfetto?"
 
-Ad esempio, guarda il programma che abbiamo usato per illustrare il ciclo `while` nel capitolo sull'iterazione:
+Ad esempio, riprendiamo lo script che abbiamo usato per spiegare il ciclo `while` nel capitolo sull'iterazione:
 
 \VerbatimInput{../code3/copytildone2.py}
 
-Guarda cosa succede quando l'utente inserisce una riga di input vuota:
+Ecco che cosa succede se l'utente preme Invio senza scrivere niente, cioè inserisce una riga vuota:
 
 ~~~~ {.python}
 > ciao ciao
