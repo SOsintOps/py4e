@@ -381,7 +381,7 @@ Come secondo argomento possiamo indicare l'indice da cui far partire la ricerca:
 4
 ~~~~
 
-Un compito comune è rimuovere gli spazi bianchi (spazi, tabulazioni o newline, cioè caratteri di fine riga) dall'inizio e dalla fine di una stringa usando il metodo `strip`:
+Spesso abbiamo bisogno di togliere gli spazi bianchi all'inizio e/o alla fine di una stringa. Per farlo possiamo usare `strip`, che ci permette di eliminare appunto spazi, tabulazioni e newline, cioè i caratteri di fine riga:
 
 ~~~~ {.python}
 >>> line = '  Here we go  '
