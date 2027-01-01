@@ -588,7 +588,7 @@ Glossario
 \index{sequenza}
 
 **Slice**
-: Una parte di una stringa specificata da un intervallo di indici.
+: Una parte di una stringa indicata da due indici: quello iniziale è compreso, quello finale è escluso. Ad esempio, `'banana'[0:3]` è `'ban'`.
 \index{slice}
 
 **Stringa vuota**
