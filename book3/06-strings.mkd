@@ -693,7 +693,7 @@ else:
     print(word, "non è palindroma")
 ~~~~
 
-Se salvi il programma in `palindroma.py` e lo esegui due volte, prima con `Anna` e poi con `Python`, otterrai:
+Salva lo script come `palindroma.py` ed eseguilo due volte, inserendo prima `Anna` e poi `Python`. Dovresti ottenere il seguente risultato:
 
 ~~~~
 $ python palindroma.py
