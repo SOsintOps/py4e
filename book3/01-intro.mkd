@@ -5,7 +5,7 @@
 Perché dovresti imparare a programmare?
 =======================================
 
-Scrivere programmi (o programmare) è un'attività molto creativa e gratificante. Puoi scrivere programmi per molte ragioni: per guadagnarti da vivere, per risolvere un problema complesso di analisi dei dati, per divertirti o per aiutare qualcun altro a risolvere il suo problema. Questo libro parte dal presupposto che *tutti* vogliano saper programmare e che, una volta imparato a programmare, capirai da solo cosa vuoi fare con le capacità che avrai acquisito.
+Scrivere programmi (o programmare) è un'attività molto creativa e gratificante. Puoi scrivere programmi per molte ragioni: per guadagnarti da vivere, per risolvere un problema complesso di analisi dei dati, per divertirti o per aiutare qualcuno a risolvere un suo problema. Questo libro parte dal presupposto che *tutti* abbiano bisogno di saper programmare e che, una volta imparato a programmare, capiscano da soli cosa vogliono fare con le capacità che hanno acquisito.
 
 
 Nella vita di tutti i giorni siamo circondati da computer, dai portatili ai cellulari. Possiamo pensare a questi computer come ai nostri "assistenti personali" che possono occuparsi di molte cose al posto nostro. L'hardware dei computer di oggi è costruito, in sostanza, per farci di continuo la domanda: "Cosa vorresti che facessi ora?"
@@ -14,31 +14,31 @@ Nella vita di tutti i giorni siamo circondati da computer, dai portatili ai cell
 
 I programmatori aggiungono all'hardware un sistema operativo e una serie di applicazioni, e così ci ritroviamo con uno smartphone, un assistente personale piuttosto utile, capace di aiutarci a fare molte cose diverse.
 
-I nostri computer sono veloci, hanno enormi quantità di memoria e potrebbero esserci molto utili se solo conoscessimo la lingua per spiegare al computer cosa vorremmo che "facesse ora". Se conoscessimo questa lingua, potremmo dire al computer di svolgere al posto nostro i compiti ripetitivi. Curiosamente, le cose che i computer sanno fare meglio sono spesso proprio quelle che noi umani troviamo noiose e alienanti.
+I nostri computer sono veloci, hanno enormi quantità di memoria e possono esserci molto utili, se solo conosciamo la lingua per spiegare al computer cosa vogliamo che "faccia ora". Se conoscessimo questa lingua, potremmo dire al computer di svolgere al posto nostro i compiti ripetitivi. Curiosamente, le cose che i computer sanno fare meglio sono spesso proprio quelle che noi umani troviamo noiose e alienanti.
 
-Ad esempio, guarda i primi tre paragrafi di questo capitolo e dimmi qual è la parola più usata e quante volte compare. Sei riuscito a leggere e capire le parole in pochi secondi, ma contarle è quasi una sofferenza, perché non è il tipo di problema che la mente umana è fatta per risolvere. Per un computer vale il contrario: leggere e capire un testo scritto su un foglio di carta gli riesce difficile, mentre contare le parole e dirti quante volte compare la parola più usata gli riesce molto facile:
+Ad esempio, leggi i primi tre paragrafi di questo capitolo e dimmi qual è la parola più usata e quante volte compare. Sei in grado di leggere e capire le parole in pochi secondi, ma contarle è quasi una sofferenza, perché non è il tipo di compito che la mente umana è fatta per risolvere. Per il computer vale il contrario: leggere e capire un testo scritto su un foglio di carta gli riesce difficile, mentre contare le parole e dirti quante volte compare la parola più usata è un compito molto più semplice:
 
 ~~~~ {.python}
 python words.py
-Inserisci nome file: words.txt
-to 16
+Inserisci nome file: paragrafi.txt
+di 8
 ~~~~
 
-Il nostro "assistente personale per l'analisi delle informazioni" ci ha detto subito che la parola `to` è stata usata sedici volte nei primi tre paragrafi di questo capitolo (nel testo originale inglese).
+Il nostro "assistente personale per l'analisi delle informazioni" ci ha detto subito che la parola `di` è stata usata otto volte nei primi tre paragrafi di questo capitolo.
 
-Proprio il fatto che i computer siano bravi in cose in cui gli umani non lo sono è il motivo per cui devi diventare bravo a parlare la "lingua dei computer". Una volta imparata questa nuova lingua, puoi delegare i compiti banali al tuo partner (il computer) e avere così più tempo per le cose per cui solo tu sei portato. In questa collaborazione tu porti creatività, intuito e inventiva.
+Proprio il fatto che i computer siano bravi in cose in cui gli umani non lo sono è il motivo per cui devi diventare bravo a parlare una delle "lingue dei computer". Una volta imparata questa nuova lingua, puoi delegare i compiti banali al tuo partner (il computer) e avere così più tempo per le cose per cui solo tu sei portato. In questa collaborazione tu apporti creatività, intuito e inventiva.
 
 Creatività e motivazione
 -------------------------
 
 Questo libro non è pensato per i programmatori professionisti, ma programmare per professione può essere un lavoro molto gratificante, sia sul piano economico sia su quello personale.
-Costruire programmi utili, eleganti e ingegnosi, che altri possano usare, è un'attività molto creativa. Il tuo computer o il tuo smartphone di solito contiene molti programmi diversi, scritti da molti gruppi diversi di programmatori, ciascuno in gara per conquistare la tua attenzione e il tuo interesse. Fanno del loro meglio per soddisfare le tue esigenze e, allo stesso tempo, per offrirti un'ottima esperienza d'uso. In certe situazioni, quando scegli un software, i programmatori vengono pagati direttamente grazie alla tua scelta.
+Sviluppare programmi utili, eleganti e ingegnosi, che altri possano usare, è un'attività molto creativa. Il tuo computer o il tuo smartphone di solito contiene molti programmi diversi, scritti da molti team diversi di programmatori, in gara per conquistare la tua attenzione e il tuo interesse. Fanno del loro meglio per soddisfare le tue esigenze e, allo stesso tempo, per offrirti un'ottima esperienza d'uso. In certe situazioni, quando scegli un software, i programmatori vengono pagati direttamente grazie alla tua scelta.
 
-Se pensiamo ai programmi come al prodotto creativo di gruppi di programmatori, forse la figura seguente è una versione più sensata del nostro smartphone:
+Se pensiamo ai programmi come al prodotto creativo di gruppi di programmatori, forse l'immagine seguente è una versione più sensata del nostro smartphone:
 
 ![I programmatori ti parlano](height=1.0in@../images/pda2)
 
-Per ora, la nostra motivazione principale non è fare soldi o soddisfare gli utenti finali, ma diventare più produttivi nel gestire i dati e le informazioni che incontreremo nella vita. All'inizio sarai sia il programmatore sia l'utente finale dei tuoi programmi. Man mano che diventi più bravo come programmatore e programmare ti sembra più creativo, potresti cominciare a pensare di sviluppare programmi per conto terzi.
+Per ora, la nostra motivazione principale non è fare soldi o soddisfare degli utenti finali, ma diventare più produttivi nel gestire i dati e le informazioni che incontreremo nella vita. All'inizio sarai sia il programmatore sia l'utente finale dei tuoi programmi. Man mano che diventi più bravo come programmatore e programmare ti sembra più creativo, potresti cominciare a pensare di sviluppare programmi per conto terzi.
 
 Architettura hardware del computer
 ------------------------------
@@ -52,43 +52,43 @@ Prima di cominciare a imparare la lingua necessaria per dare istruzioni ai compu
 
 - L'*unità centrale di elaborazione* (CPU, Central Processing Unit) è la parte del computer progettata per essere ossessionata dalla domanda "e adesso?". Se il tuo computer ha una frequenza di 3,0 gigahertz, vuol dire che la CPU chiederà "E adesso?" tre miliardi di volte al secondo. Dovrai imparare a parlare in fretta per stare al passo con la CPU.
 
-- La *memoria principale* serve a memorizzare le informazioni di cui la CPU ha bisogno in fretta. La memoria principale è veloce quasi quanto la CPU. Ma le informazioni memorizzate nella memoria principale svaniscono quando il computer viene spento.
+- La *memoria principale* serve a memorizzare le informazioni di cui la CPU ha bisogno rapidamente. La memoria principale è veloce quasi quanto la CPU, ma le informazioni che sta conservando svaniscono quando il computer viene spento.
 
-- Anche la *memoria secondaria* serve a memorizzare informazioni, ma è molto più lenta della memoria principale. Il vantaggio della memoria secondaria è che può memorizzare le informazioni anche quando il computer non è alimentato. Esempi di memoria secondaria sono le unità disco o le memorie flash (che di solito si trovano nelle chiavette USB e nelle unità SSD).
+- Anche la *memoria secondaria* serve a memorizzare informazioni, ma è molto più lenta della memoria principale. Il vantaggio della memoria secondaria è che può memorizzare le informazioni anche quando il computer è spento e non alimentato. Esempi di memoria secondaria sono le unità disco e le memorie flash, come ad esempio le chiavette USB.
 
-- Le *periferiche di input e output* sono semplicemente lo schermo, la tastiera, il mouse, il microfono, l'altoparlante, il touchpad, ecc. Sono tutti i modi in cui interagiamo con il computer.
+- Le *periferiche di input e output* sono lo schermo, la tastiera, il mouse, il microfono, l'altoparlante e il touchpad. Sono quelle che ci permettono di interagire con il computer.
 
-- Oggi quasi tutti i computer hanno anche una *connessione di rete*, per recuperare informazioni attraverso una rete. Possiamo pensare alla rete come a un posto molto lento in cui memorizzare e recuperare dati, che potrebbe non essere sempre "attivo". In un certo senso, quindi, la rete è una forma più lenta e a volte inaffidabile di *memoria secondaria*.
+- Oggi quasi tutti i computer hanno anche una *connessione di rete*, per recuperare informazioni attraverso una rete. Possiamo pensare alla rete come a un posto molto lento in cui memorizzare e recuperare dati, che potrebbe non essere sempre "attivo". In un certo senso, quindi, la rete è una forma più lenta e a volte inaffidabile di *memoria secondaria* o di "periferica di input/output".
 
-La maggior parte dei dettagli sul funzionamento di questi componenti è meglio lasciarla a chi costruisce i computer; è comunque utile conoscere un po' di terminologia per poter parlare di queste parti mentre scriviamo i nostri programmi.
+Anche se la maggior parte dei dettagli sul funzionamento di questi componenti è meglio lasciarla a chi costruisce i computer, è utile conoscere un po' di terminologia per poter parlare di queste parti mentre scriviamo i nostri programmi.
 
 Come programmatore, il tuo lavoro sarà usare e orchestrare ciascuna di queste risorse per venire a capo del problema che devi risolvere e di cui devi analizzare i dati. Come programmatore "parlerai" soprattutto con la CPU, per dirle qual è la prossima cosa da fare. A volte dovrai dire alla CPU di usare la memoria principale, la memoria secondaria, la rete o le periferiche di input/output.
 
 ![Dove sei?](height=1.75in@../images/arch2)
 
-Devi essere tu a rispondere alla domanda "E adesso?" della CPU. Ma sarebbe molto scomodo rimpicciolirti fino a 5 mm di altezza e infilarti nel computer solo perché tu possa dare un comando tre miliardi di volte al secondo. Meglio scrivere le tue istruzioni in anticipo. Chiamiamo *programma* o *script* queste istruzioni memorizzate e *programmazione* l'attività di scrivere correttamente queste istruzioni.
+Devi essere tu a rispondere alla domanda "E adesso?" della CPU. Ma sarebbe molto scomodo rimpicciolirti fino a 5 mm di altezza e infilarti nel computer solo perché tu possa darle un comando tre miliardi di volte al secondo. Meglio invece scrivere le istruzioni in anticipo. Chiamiamo *programma* o *script* queste istruzioni memorizzate e *programmazione* l'attività di scrivere queste istruzioni correttamente.
 
 Capire la programmazione
 -------------------------
 
-Nel resto di questo libro cercheremo di fare di te una persona esperta nell'arte della programmazione. Alla fine diventerai un *programmatore*: forse non un programmatore professionista, ma almeno avrai le capacità per esaminare un problema di analisi di dati/informazioni e sviluppare un programma che lo possa risolvere.
+Nel resto di questo libro cercheremo di fare di te una persona esperta nell'arte della programmazione. Alla fine diventerai un *programmatore*: forse non un programmatore professionista, ma almeno avrai la capacità di esaminare un problema di analisi di dati e di informazioni e di sviluppare un programma che lo possa risolvere.
 
 \index{risoluzione dei problemi}
 
 In altre parole, per essere un programmatore ti servono due abilità:
 
-- Primo, devi conoscere il linguaggio di programmazione (Python): devi conoscerne il vocabolario e la grammatica. Devi saper scrivere correttamente le parole di questo nuovo linguaggio e saper costruire "frasi" correttamente formate.
+- Primo, devi conoscere il linguaggio di programmazione (Python) e ne devi conoscere il vocabolario e la grammatica. Devi saper scrivere correttamente le parole di questo nuovo linguaggio e saper costruire "frasi" formate correttamente.
 
-- Secondo, devi "raccontare una storia". Quando scrivi una storia, combini parole e frasi per trasmettere un'idea al lettore. Affrontare la storia richiede abilità e arte, e l'abilità nello scrivere storie migliora con l'esercizio. Nella programmazione, il nostro programma è la "storia" e il problema che stai cercando di risolvere è l'"idea".
+- Secondo, devi "raccontare una storia". Quando scrivi una storia, combini parole e frasi per trasmettere un'idea al lettore. Mettere assieme una storia richiede abilità e arte, e l'abilità nello scrivere storie migliora con l'esercizio e ricevendo qualche commento. Nella programmazione, il nostro programma è la "storia" e il problema che stai cercando di risolvere è l'"idea".
 
-Una volta imparato un linguaggio di programmazione come Python, ti sarà molto più facile impararne un secondo, come JavaScript o C++. Il nuovo linguaggio di programmazione ha un vocabolario e una grammatica molto diversi, ma le abilità nel risolvere i problemi saranno le stesse in tutti i linguaggi di programmazione.
+Una volta imparato un linguaggio di programmazione come Python, ti sarà molto più facile impararne un secondo, come ad esempio JavaScript o C++. Il nuovo linguaggio di programmazione ha un vocabolario e una grammatica molto diversi, ma le abilità nel risolvere i problemi saranno le stesse in tutti i linguaggi di programmazione.
 
 Anche se imparerai il "vocabolario" e le "frasi" di Python piuttosto in fretta, ti ci vorrà un po' più di tempo per riuscire a scrivere un programma coerente che risolva un problema del tutto nuovo.
 
 Si insegna a programmare più o meno come si insegna a scrivere. Cominciamo leggendo e spiegando programmi di base, poi ti chiederemo di scrivere programmi semplici e poi, col tempo, programmi sempre più complessi. A un certo punto troverai la tua musa, vedrai gli schemi da solo e ti verrà più naturale capire come affrontare un problema e scrivere un programma che lo risolva. E una volta arrivato a quel punto, programmare diventerà un processo piacevole e creativo.
 
 
-Cominciamo dal vocabolario e dalla struttura dei programmi Python. Abbi pazienza se questi esempi semplici ti ricordano quando hai cominciato a leggere per la prima volta.
+Cominciamo ora dal vocabolario e dalla struttura di base dei programmi Python. Abbi pazienza se questi esempi semplici ti ricordano quando hai cominciato a leggere per la prima volta.
 
 Parole e frasi
 -------------------
@@ -99,12 +99,12 @@ Parole e frasi
 \index{parola chiave}
 
 A differenza di quello delle lingue umane, il vocabolario di Python è in realtà piuttosto ridotto.
-Chiamiamo questo "vocabolario" *parole riservate* o *parole chiave*. Sono parole che per Python hanno un significato molto speciale. Quando Python trova queste parole in un programma, per Python hanno un solo e unico significato. Più avanti, quando scriverai programmi, utilizzerai parole tue che avranno un significato preciso, chiamate *variabili*. Avrai grande libertà nello scegliere i nomi delle tue variabili, ma non potrai usare nessuna delle parole riservate di Python come nome di una variabile.
+Chiamiamo questo "vocabolario" *parole riservate* o *parole chiave*. Sono parole che per Python hanno un significato molto speciale. Quando Python trova queste parole in un programma, per Python hanno un solo e unico significato. Più avanti, quando scriverai programmi, utilizzerai parole tue che avranno un significato preciso, chiamate *variabili*. Anche se avrai grande libertà nello scegliere i nomi delle tue variabili, non potrai usare nessuna delle parole riservate di Python come nome di una variabile.
 
-Quando addestriamo un cane, usiamo parole speciali come "seduto", "resta" e "porta". Quando parli a un cane senza usare nessuna delle parole riservate, il cane ti guarda con aria interrogativa finché non dici una parola riservata. Ad esempio, se dici "Vorrei che più persone facessero una passeggiata per migliorare la propria salute generale", quello che la maggior parte dei cani probabilmente sente è "bla bla bla *passeggiata* bla bla bla bla". Questo perché "passeggiata" è una parola riservata nel linguaggio dei cani^[Molti potrebbero sostenere che il linguaggio tra umani e gatti non abbia parole riservate. http://xkcd.com/231/].
+Quando addestriamo un cane, usiamo parole speciali come "seduto", "resta" e "porta". Quando parli a un cane senza usare nessuna delle parole riservate, il cane ti guarda con aria interrogativa finché non dici una parola riservata. Ad esempio, se dici "Vorrei che più persone facessero una *passeggiata* per migliorare la propria salute generale", quello che la maggior parte dei cani probabilmente sente è "bla bla bla *passeggiata* bla bla bla bla". Questo perché "passeggiata" è una parola riservata nel linguaggio dei cani^[Molti potrebbero sostenere che il linguaggio tra umani e gatti non abbia parole riservate. http://xkcd.com/231/].
 
 
-Le parole riservate del linguaggio con cui gli umani parlano a Python comprendono le seguenti:
+Le parole riservate del linguaggio con cui gli umani parlano a Python comprendono:
 
     False      await      else       import     pass
     None       break      except     in         raise
@@ -116,13 +116,13 @@ Le parole riservate del linguaggio con cui gli umani parlano a Python comprendon
 
 È tutto qui e, a differenza di un cane, Python è già completamente addestrato. Quando dici `try` (prova), Python prova ogni volta che lo scrivi, immancabilmente.
 
-Impareremo a tempo debito queste parole riservate e il modo in cui usarle. Per ora ci concentreremo sull'equivalente in Python di "parla" (nel linguaggio uomo-cane). Il bello di dire a Python di parlare è che possiamo anche dirgli cosa dire, dandogli un messaggio tra virgolette:
+Impareremo a tempo debito queste parole riservate e il modo in cui usarle. Per ora ci concentreremo sull'equivalente in Python di "parla" (nel linguaggio uomo-cane). Il bello di dire a Python di parlare è che possiamo anche dirgli cosa dire, dandogli il messaggio tra virgolette:
 
 ~~~~ {.python}
 print('Hello world!')
 ~~~~
 
-E così abbiamo persino scritto la nostra prima frase Python sintatticamente corretta^["Hello world!" ("Ciao mondo!") è la frase più tradizionale che ci sia per il primo programma in un linguaggio nuovo. Se preferisci, puoi tranquillamente scriverla in italiano.]. La nostra frase comincia con la funzione `print`, seguita da una stringa di testo racchiusa tra virgolette singole. Nelle istruzioni `print` le stringhe sono racchiuse tra virgolette. Le virgolette singole e le virgolette doppie fanno la stessa cosa; la maggior parte delle persone usa le virgolette singole, tranne quando nella stringa compare una virgoletta singola (che è anche un apostrofo).
+E così abbiamo persino scritto la nostra prima frase Python sintatticamente corretta^["Hello world!" ("Ciao mondo!") è la frase più tradizionale che ci sia per il primo programma in un linguaggio nuovo. Se preferisci, puoi tranquillamente scriverla in italiano.]. La nostra frase comincia con la funzione `print`, seguita da una stringa di testo racchiusa tra virgolette singole. Nelle istruzioni `print` le stringhe sono racchiuse tra virgolette. Tieni a mente che le virgolette singole e le virgolette doppie fanno la stessa cosa; la maggior parte delle persone usa le virgolette singole, tranne quando nella stringa compare una virgoletta singola (che è anche un apostrofo).
 
 Conversare con Python
 ----------------------
@@ -145,7 +145,7 @@ information.
 
 I vari script presenti in questa edizione del libro sono stati testati con Python 3.15.x, cioè con la versione 3.15 e i suoi aggiornamenti.
 
-Il prompt `>>>` è il modo in cui l'interprete Python ti chiede: "Cosa vuoi che faccia adesso?". Python è pronto a conversare con te. Devi solo sapere come si parla il linguaggio Python.
+Il prompt `>>>` è il modo in cui l'interprete Python ti chiede: "Cosa vuoi che faccia adesso?". Python è pronto a conversare con te, devi solo sapere come si parla il linguaggio Python.
 
 
 Supponiamo, ad esempio, che tu non conosca nemmeno le parole o le frasi più semplici del linguaggio Python. Potresti usare la frase di rito che gli astronauti usano quando atterrano su un pianeta lontano e cercano di comunicare con gli abitanti locali:
@@ -185,15 +185,15 @@ SyntaxError: unterminated string literal (detected at line 1)
 >>>
 ~~~~
 
-Per un po' la conversazione stava andando così bene, poi hai fatto il più piccolo degli errori nell'usare il linguaggio Python e Python ha tirato di nuovo fuori le lance.
+La conversazione stava andando così bene, poi hai fatto un piccolo errore nell'usare il linguaggio Python e Python ha tirato di nuovo fuori le lance.
 
 
-A questo punto dovresti anche renderti conto che Python, per quanto incredibilmente complesso, potente e molto pignolo sulla sintassi che usi per comunicare con lui, *non* è intelligente. In realtà stai solo conversando con te stesso, ma con una sintassi specifica.
+A questo punto dovresti anche renderti conto che Python, per quanto incredibilmente complesso, potente e molto pignolo sulla sintassi che usi per comunicare, *non* è intelligente. In realtà stai solo conversando con te stesso, con una sintassi specifica.
 
 
-In un certo senso, quando usi un programma scritto da qualcun altro, la conversazione avviene tra te e quei programmatori, con Python che fa da intermediario. Python è un modo con cui chi crea i programmi indica come dovrebbe procedere la conversazione. Sarai uno di quei programmatori che usano Python per parlare agli utenti del proprio programma.
+In un certo senso, quando usi un programma scritto da qualcun altro, la conversazione avviene tra te e quei programmatori, con Python che fa da intermediario. Python è un modo con cui chi crea i programmi indica come dovrebbe procedere la conversazione. Tra pochi capitoli sarai uno di quei programmatori che usano Python per parlare agli utenti del proprio programma.
 
-Prima di concludere la nostra prima conversazione con l'interprete Python, probabilmente dovresti conoscere il modo giusto di dire "arrivederci" agli abitanti del Pianeta Python:
+Prima di concludere la nostra prima conversazione con l'interprete Python, probabilmente dovresti conoscere il modo giusto per dire "arrivederci" agli abitanti del Pianeta Python:
 
 ~~~~ {.python}
 >>> arrivederci
@@ -209,15 +209,15 @@ SyntaxError: invalid syntax
 >>> quit()
 ~~~~
 
-Noterai che nei primi due tentativi sbagliati l'errore è diverso. Il secondo errore è diverso perché `del` è una parola riservata: Python ha visto la parola riservata e ha pensato che stessimo cercando di dire qualcosa, sbagliando nella sintassi della frase.
+Noterai che nei primi due tentativi sbagliati l'errore è diverso. Il secondo errore è diverso perché `del` è una parola riservata: Python ha visto la parola riservata e ha pensato che stessimo cercando di dire qualcosa, sbagliando la sintassi della frase.
 
-Il modo giusto di dire "arrivederci" a Python è inserire `quit()` al prompt interattivo `>>>`. Probabilmente ci avresti messo un bel po' a indovinarlo, quindi avere un libro a portata di mano probabilmente si rivelerà utile.
+Il modo giusto di dire "arrivederci" a Python è inserire `quit()` nel prompt interattivo `>>>`. Probabilmente ci avresti messo un bel po' a indovinarlo, quindi avere un libro come questo a portata di mano probabilmente si rivelerà utile.
 
 Terminologia: interprete e compilatore
 -------------------------------------
 
 Python è un *linguaggio di alto livello*, pensato per essere relativamente semplice da leggere e scrivere per gli umani e da leggere ed elaborare per i computer. Tra gli altri linguaggi di alto livello annoveriamo Java, C++, PHP, Ruby, Basic, Perl, JavaScript e molti altri.
-La CPU non è in grado di capire direttamente nessuno di questi linguaggi di alto livello.
+La CPU di un computer o di uno smartphone non è in grado di capire direttamente nessuno di questi linguaggi di alto livello.
 
 La CPU capisce un linguaggio chiamato *linguaggio macchina*.
 Il linguaggio macchina è molto semplice e, francamente, molto faticoso da scrivere, perché è composto solo da zeri e uno:
@@ -228,16 +228,16 @@ Il linguaggio macchina è molto semplice e, francamente, molto faticoso da scriv
 ...
 ~~~~
 
-A prima vista il linguaggio macchina sembra piuttosto semplice, dato che ci sono solo zeri e uno, ma la sua sintassi è ancora più complessa e molto più intricata di quella di Python. Per questo pochissimi programmatori scrivono in linguaggio macchina. Costruiamo invece vari traduttori, che permettono ai programmatori di scrivere in linguaggi di alto livello come Python o JavaScript e che convertono i programmi in linguaggio macchina per l'esecuzione vera e propria da parte della CPU.
+A prima vista il linguaggio macchina sembra piuttosto semplice, dato che è composto solo da zeri e uno, ma la sua sintassi è ancora più complessa e molto più intricata di quella di Python. Per questo pochissimi programmatori scrivono direttamente in linguaggio macchina. Di solito si utilizzano invece vari traduttori, che permettono ai programmatori di scrivere in linguaggi di alto livello come Python o JavaScript e che convertono i loro programmi in linguaggio macchina per l'esecuzione vera e propria da parte della CPU.
 
-Dato che è legato all'hardware del computer, il linguaggio macchina non è *portabile* tra tipi diversi di hardware. I programmi scritti in linguaggi di alto livello si possono spostare da un computer all'altro usando un interprete specifico per la nuova macchina, oppure ricompilando il codice per creare una versione in linguaggio macchina del programma per la nuova macchina.
+Dato che è legato all'hardware del computer, il linguaggio macchina non è *portabile* (né compatibile) tra tipi diversi di hardware. I programmi scritti in linguaggi di alto livello si possono spostare da un computer all'altro usando un interprete specifico per la nuova macchina, oppure ricompilando il codice per creare una versione in linguaggio macchina del programma per la nuova macchina.
 
 Questi traduttori di linguaggi di programmazione si dividono in due categorie generali: (1) *interpreti* e (2) *compilatori*.
 
 Un *interprete* legge il codice sorgente del programma così come l'ha scritto il programmatore, analizza il codice sorgente e interpreta le istruzioni al volo.
-Python è un interprete e, quando eseguiamo Python in modalità interattiva, possiamo digitare una riga di Python (una frase): Python la elabora subito ed è pronto a farci digitare un'altra riga di Python.
+Python è un interprete e, quando eseguiamo Python in modalità interattiva, possiamo digitare una riga di Python (una frase) alla volta: Python la elabora subito ed è pronto a farci digitare un'altra riga di Python.
 
-Alcune righe di Python dicono a Python che vuoi che ricordi un valore per dopo. Dobbiamo scegliere un nome per quel valore da ricordare, che useremo per recuperarlo più tardi. Usiamo il termine *variabile* per indicare quelle etichette con cui ci riferiamo ai dati memorizzati.
+Alcune righe di Python dicono a Python che vuoi che ricordi un valore per dopo. Dobbiamo scegliere un nome per quel valore da ricordare, che verrà utilizzato per recuperare il valore più tardi. Usiamo il termine *variabile* per indicare queste etichette con cui ci riferiamo ai dati memorizzati.
 
 ~~~~ {.python}
 >>> x = 6
@@ -249,15 +249,15 @@ Alcune righe di Python dicono a Python che vuoi che ricordi un valore per dopo. 
 >>>
 ~~~~
 
-In questo esempio chiediamo a Python di ricordare il valore sei usando l'etichetta `x`, così da poter recuperare il valore più tardi. Con `print` verifichiamo che Python stia davvero ricordando il valore. Poi chiediamo a Python di recuperare `x`, di moltiplicarlo per sette e di mettere il valore appena calcolato in `y`. Poi chiediamo a Python di stampare il valore che si trova ora in `y`.
+In questo esempio chiediamo a Python di ricordare il valore sei usando l'etichetta `x`, così da poter recuperare il valore più tardi. Con `print` verifichiamo che Python stia davvero ricordando il valore. Poi chiediamo a Python di recuperare `x`, di moltiplicarlo per sette e di salvare il valore appena calcolato in `y`. Poi chiediamo a Python di stampare il valore che si trova ora in `y`.
 
 Anche se digitiamo questi comandi in Python una riga alla volta, Python li tratta come una sequenza ordinata di istruzioni, in cui le istruzioni successive possono recuperare i dati creati da quelle precedenti. Nota che stiamo scrivendo il nostro primo, semplice paragrafo: quattro frasi in un ordine logico e sensato.
 
 È nella natura di un *interprete* poter sostenere una conversazione interattiva come quella mostrata sopra. Un *compilatore* ha bisogno invece che gli venga consegnato un file contenente l'intero programma prima di eseguire un processo che traduce il codice sorgente di alto livello in linguaggio macchina. Al termine salverà il linguaggio macchina risultante in un file pronto per l'esecuzione successiva.
 
-Nei sistemi Windows, spesso questi programmi eseguibili hanno il suffisso `.exe` o `.dll`, che stanno rispettivamente per "eseguibile" (executable) e "libreria a collegamento dinamico" (dynamic link library). In Linux e Macintosh non c'è un suffisso che contrassegni in modo univoco un file come eseguibile.
+Nei sistemi Windows questi programmi eseguibili hanno il suffisso `.exe` o `.dll`, che stanno rispettivamente per "eseguibile" (executable) e "libreria a collegamento dinamico" (dynamic link library). In Linux e Macintosh non c'è un suffisso che contrassegni in modo univoco un file come eseguibile.
 
-Se aprissi un file eseguibile in un editor di testo, avrebbe un aspetto del tutto folle e sarebbe illeggibile:
+Se aprissi un file eseguibile con un editor di testo, il suo contenuto avrebbe un aspetto del tutto folle e sarebbe illeggibile:
 
 ~~~~
 ^?ELF^A^A^A^@^@^@^@^@^@^@^@^@^B^@^C^@^A^@^@^@\xa0\x82
@@ -268,9 +268,9 @@ Se aprissi un file eseguibile in un editor di testo, avrebbe un aspetto del tutt
 ....
 ~~~~
 
-Come avrai capito, leggere o scrivere il linguaggio macchina non è facile, quindi è bello avere *interpreti* e *compilatori* che ci permettono di scrivere in linguaggi di alto livello come Python o C.
+Come avrai capito, leggere o scrivere in linguaggio macchina non è facile, è quindi bello avere *interpreti* e *compilatori* che ci permettano di scrivere in linguaggi di alto livello come Python e C.
 
-A questo punto del nostro discorso su compilatori e interpreti, probabilmente avrai iniziato a farti qualche domanda sull'interprete Python stesso. In che linguaggio è scritto? È scritto in un linguaggio compilato? Quando digitiamo `python`, cosa succede esattamente?
+A questo punto del nostro discorso sui compilatori e interpreti, probabilmente avrai iniziato a farti qualche domanda sull'interprete Python stesso. In che linguaggio è scritto? È scritto in un linguaggio compilato? Quando digitiamo `python`, cosa succede esattamente?
 
 L'interprete Python è scritto in un linguaggio di alto livello chiamato "C". Puoi leggere il codice sorgente dell'interprete Python andando su [www.python.org](http://www.python.org) e facendoti strada fino al codice sorgente.
 Quindi Python è a sua volta un programma compilato in codice macchina. Quando hai installato Python sul tuo computer (o quando l'ha installato il fornitore), hai copiato sul tuo sistema una versione in codice macchina del programma Python tradotto. In Windows, il codice macchina eseguibile di Python stesso si trova probabilmente in un file con un nome simile a questo:
@@ -284,13 +284,13 @@ Tutto questo è più di quanto ti serva davvero sapere per essere un programmato
 Scrivere un programma
 -----------------
 
-Digitare comandi nell'interprete Python è un ottimo modo per sperimentare le funzionalità di Python, ma non è consigliato per risolvere problemi più complessi.
+Digitare i comandi nell'interprete Python è un ottimo modo per sperimentare le funzionalità di Python, ma non è quello consigliato per risolvere problemi più complessi.
 
-Quando vogliamo scrivere un programma, usiamo un editor di testo per scrivere le istruzioni Python in un file, solitamente chiamato script. Per convenzione, gli script Python hanno nomi che finiscono con `.py`.
+Quando vogliamo scrivere un programma, usiamo un editor di testo per scrivere le istruzioni Python in un file, solitamente chiamato script. Per convenzione, i file degli script Python hanno nomi che finiscono con `.py`.
 
 \index{script}
 
-Per eseguire lo script, devi dire all'interprete Python il nome del file, come nell'esempio seguente:
+Per eseguire lo script, devi dire all'interprete Python il nome del file usando il comando `python hello.py`, come nell'esempio seguente:
 
 ~~~~ {.bash}
 $ cat hello.py
@@ -299,53 +299,53 @@ $ python hello.py
 Hello world!
 ~~~~
 
-Il `$` è il prompt del sistema operativo, e il comando `cat hello.py` ci mostra che il file `hello.py` contiene un programma Python di una sola riga, che stampa una stringa.
+Il `$` è il prompt del sistema operativo. Il comando `cat hello.py` ci mostra che il file `hello.py` contiene una sola riga, che stampa una stringa.
 
-Usando il comando `python hello.py`, diciamo all'interprete Python di leggere il suo codice sorgente dal file `hello.py` ed eseguirlo, invece di fornirgli in modo interattivo righe di codice Python.
+Usando il comando `python hello.py` diciamo all'interprete Python di leggere ed eseguire il codice sorgente del file `hello.py`, invece di fornirgli in modo interattivo righe di codice.
 
-Noterai che non c'è bisogno di mettere `quit()` alla fine del programma Python nel file. Quando Python legge il codice sorgente da un file, sa che deve fermarsi quando arriva alla fine del file.
+Noterai che non c'è bisogno di mettere `quit()` alla fine del file. Quando Python legge il codice da un file, sa che deve fermarsi quando arriva alla fine del file.
 
 Cos'è un programma?
 ------------------
 
-Nella sua definizione più elementare, un *programma* è una sequenza di istruzioni Python progettata per fare qualcosa. Anche il nostro semplice script `hello.py` è un programma. È un programma composto da una sola riga e non è particolarmente utile ma, secondo la definizione più rigorosa, è un programma Python.
+Nella sua definizione più elementare, un *programma* o uno script è una sequenza di istruzioni Python progettata per fare qualcosa. Anche il nostro semplice script `hello.py` è un programma: è composto da una sola riga e non è particolarmente utile ma, secondo la definizione più rigorosa, è un programma Python.
 
 Forse il modo più facile per capire cos'è un programma è pensare a un problema per cui si potrebbe costruire un programma, poi guardare un programma che risolverebbe quel problema.
 
-Immaginiamo che tu stia facendo una ricerca di social computing sui post di Facebook e che ti interessi la parola usata più spesso in una serie di post.
-Potresti stampare il flusso dei post di Facebook e passare manualmente al setaccio il testo alla ricerca della parola più comune, ma ci vorrebbe molto tempo e sarebbe molto facile sbagliare. Meglio scrivere un programma Python che svolga il compito in modo rapido e accurato, così da poter passare il fine settimana a fare qualcosa di divertente.
+Immaginiamo che tu stia facendo una ricerca di social computing sui post di Facebook e ti interessi sapere la parola usata più spesso in una serie di post.
+Potresti stampare il flusso dei post di Facebook e passare manualmente al setaccio il testo alla ricerca della parola più comune, ma ti ci vorrebbe molto tempo e sarebbe molto facile sbagliare. Meglio scrivere un programma Python che svolga il compito in modo rapido e accurato, così da poter passare il fine settimana a fare qualcosa di divertente.
 
-Ad esempio, guarda il testo seguente, che parla di un clown e di un'automobile. Guarda il testo e trova qual è la parola più comune e quante volte compare.
+Ad esempio, osserva il testo seguente, che parla di un clown e di un'automobile. Guarda il testo e trova qual è la parola più comune e quante volte compare.
 
 ~~~~
 the clown ran after the car and the car ran into the tent
 and the tent fell down on the clown and the car
 ~~~~
 
-Poi immagina di svolgere questo compito guardando milioni di righe di testo. Francamente, faresti prima a imparare Python e a scrivere un programma Python per contare le parole, piuttosto che passarle in rassegna a mano.
+Poi immagina di estendere questo compito a milioni di righe di testo. Francamente, faresti prima a imparare Python e a scrivere un programma Python per contare le parole, piuttosto che passarle in rassegna una per una.
 
 
-La notizia ancora migliore è che ho già preparato un semplice programma per trovare la parola più comune in un file di testo. L'ho scritto, l'ho testato e adesso te lo do da usare, così puoi risparmiare un po' di tempo.
+La notizia migliore è che ho già preparato un semplice programma per trovare la parola più comune in un file di testo. L'ho scritto, l'ho testato e adesso te lo do da usare, in modo da farti risparmiare un po' di tempo.
 
 \VerbatimInput{../code3/words.py}
 
-Non hai nemmeno bisogno di conoscere Python per usare questo programma. Dovrai arrivare alla fine del Capitolo 10 di questo libro per capire fino in fondo le straordinarie tecniche Python usate per scriverlo. Tu sei l'utente finale: usi semplicemente il programma e ti meravigli della sua ingegnosità e di quanta fatica manuale ti ha risparmiato. Ti basta digitare il codice in un file chiamato `words.py` ed eseguirlo, oppure scaricare il codice sorgente da <http://www.py4e.com/code3/> ed eseguirlo.
+Per ora non hai nemmeno bisogno di conoscere Python per usare questo programma. Quando arriverai alla fine del Capitolo 10 di questo libro potrai capire fino in fondo le straordinarie tecniche Python usate per scriverlo. Per ora sei solo l'utente finale: usa semplicemente il programma e meravigliati della sua ingegnosità e di quanta fatica ti ha risparmiato. Ti basta digitare il codice in un file chiamato `words.py` ed eseguirlo, oppure scaricare il codice sorgente da <http://www.py4e.com/code3/> ed eseguirlo.
 
 \index{programma}
 
-Questo è un buon esempio di come Python e il linguaggio Python facciano da intermediario tra te (l'utente finale) e me (il programmatore).
-Python è per noi un modo di scambiarci sequenze di istruzioni utili (cioè programmi) in un linguaggio comune, che può essere usato da chiunque installi Python sul proprio computer.
-Nessuno di noi due sta quindi parlando *a Python*: comunichiamo tra di noi *attraverso* Python.
+Questo è un buon esempio di come il linguaggio Python faccia da intermediario tra te (l'utente finale) e me (il programmatore).
+Python è un modo di scambiarci sequenze di istruzioni utili (cioè programmi) in un linguaggio comune, che può essere usato da chiunque installi Python sul proprio computer.
+Nessuno di noi due sta quindi parlando *a Python*, ma comunichiamo tra di noi *attraverso* Python.
 
 Gli elementi di base dei programmi
 -------------------------------
 
-Nei prossimi capitoli impareremo di più sul vocabolario di Python e sulla struttura delle sue frasi, dei suoi paragrafi e delle sue storie. Conosceremo le potenti capacità di Python e impareremo a comporle per creare programmi utili.
+Nei prossimi capitoli impareremo di più sul vocabolario di Python e sulla struttura delle sue frasi, dei suoi paragrafi e delle sue storie. Conosceremo le potenti capacità di Python e impareremo a combinarle per creare programmi.
 
-Ci sono alcuni schemi concettuali di basso livello che usiamo per costruire i programmi. Questi costrutti non valgono solo per i programmi Python: fanno parte di ogni linguaggio di programmazione, dal linguaggio macchina fino ai linguaggi di alto livello.
+Ci sono alcuni schemi concettuali di basso livello che dobbiamo conoscere e che usiamo per costruire i programmi. Questi costrutti non valgono solo per i programmi Python, ma fanno parte di ogni linguaggio di programmazione, dal linguaggio macchina fino ai linguaggi di alto livello.
 
 input
-: Ottenere dati dal "mondo esterno". Può trattarsi di leggere dati da un file, o anche da qualche tipo di sensore, come un microfono o un GPS. Nei nostri primi programmi, l'input verrà dall'utente, che digita i dati sulla tastiera.
+: Ottenere i dati dal "mondo esterno". Può trattarsi di leggere dati da un file, o anche da qualche tipo di sensore, come un microfono o un GPS. Nei nostri primi programmi, l'input verrà fornito dall'utente tramite una tastiera.
 
 output
 : Visualizzare i risultati del programma su uno schermo, memorizzarli in un file o magari scriverli su un dispositivo come un altoparlante, per riprodurre musica o pronunciare un testo.
@@ -354,24 +354,24 @@ esecuzione sequenziale
 : Eseguire le istruzioni una dopo l'altra, nell'ordine in cui si incontrano nello script.
 
 esecuzione condizionale
-: Controllare certe condizioni e poi eseguire o saltare una sequenza di istruzioni.
+: In presenza di certe condizioni, viene eseguita o saltata una sequenza di istruzioni.
 
 esecuzione ripetuta
 : Eseguire ripetutamente un insieme di istruzioni, di solito con qualche variazione.
 
 riutilizzo
-: Scrivere un insieme di istruzioni una volta sola, dargli un nome e poi riutilizzare quelle istruzioni dove serve, in tutto il programma.
+: Scrivere un insieme di istruzioni una volta sola, dargli un nome e poi riutilizzarle dove necessario nel programma.
 
 Sembra quasi troppo semplice per essere vero e, naturalmente, non è mai così semplice. È come dire che camminare è semplicemente "mettere un piede davanti all'altro". L'"arte" di scrivere un programma sta nel comporre e intrecciare tante e tante volte questi elementi di base, per produrre qualcosa di utile ai suoi utenti.
 
-Il programma per contare le parole visto sopra usa direttamente tutti questi schemi tranne uno.
+Il programma per contare le parole che abbiamo appena visto usa direttamente tutti questi schemi tranne uno.
 
 Cosa potrebbe mai andare storto?
 -----------------------------
 
 Come abbiamo visto nelle nostre prime conversazioni con Python, quando scriviamo codice Python dobbiamo comunicare in modo molto preciso. Basta la minima deviazione o il minimo errore perché Python rinunci a guardare il tuo programma.
 
-I programmatori principianti spesso prendono il fatto che Python non lascia spazio agli errori come la prova che Python è cattivo, odioso e crudele. A Python tutti gli altri sembrano piacere, ma i principianti li conosce di persona e serba loro rancore. Per via di questo rancore, Python prende i nostri programmi scritti alla perfezione e li rifiuta come "inadatti" solo per tormentarci.
+I principianti spesso prendono il fatto che Python non lasci spazio agli errori come la prova che Python sia cattivo, odioso e crudele. Python sembra apprezzare tutti gli altri, ma ai principianti riserva solo rancore e risentimento. Per via di questo rancore, Python considera inadatti i nostri programmi scritti alla perfezione e li rifiuta, solo per tormentarci.
 
 ~~~~ {.python}
 >>> primt 'Hello world!'
@@ -400,11 +400,11 @@ SyntaxError: invalid syntax
 >>>
 ~~~~
 
-C'è poco da guadagnare a discutere con Python. È solo uno strumento. Non ha emozioni ed è felice e pronto a servirti ogni volta che ne hai bisogno. I suoi messaggi di errore suonano duri, ma sono solo la richiesta di aiuto di Python. Ha guardato ciò che hai digitato e, semplicemente, non riesce a capire ciò che hai inserito.
+C'è poco da guadagnare a discutere con Python: è solo uno strumento. Non ha emozioni ed è pronto a servirti ogni volta che ne hai bisogno. I suoi messaggi di errore possono suonare duri, ma sono solo la sua richiesta di aiuto. Ha guardato ciò che hai digitato e non riesce a capire ciò che hai inserito.
 
-Python somiglia molto di più a un cane: ti ama incondizionatamente, capisce poche parole chiave, ti guarda con un'espressione dolce (`>>>`) e aspetta che tu dica qualcosa che capisce. Quando Python dice `SyntaxError: invalid syntax`, sta semplicemente scodinzolando e dicendo: "Mi sembra che tu abbia detto qualcosa, ma proprio non capisco cosa intendevi; però continua a parlarmi, per favore (`>>>`)".
+Python ricorda molto un cane: ti ama incondizionatamente, capisce poche parole chiave, ti guarda con un'espressione dolce (`>>>`) e aspetta che tu dica qualcosa che capisce. Quando Python dice `SyntaxError: invalid syntax`, sta semplicemente scodinzolando e dicendo: "Mi sembra che tu abbia detto qualcosa, ma proprio non capisco cosa intendevi; ma continua a parlarmi, per favore (`>>>`)".
 
-Man mano che i tuoi programmi diventeranno sempre più sofisticati, incapperai in tre tipi generali di errore:
+Man mano che i tuoi programmi diventeranno più sofisticati, incapperai in tre tipi generali di errore:
 
 Errori di sintassi
 : Sono i primi errori che farai e i più facili da correggere. Un errore di sintassi significa che hai violato le regole della "grammatica" di Python. Python fa del suo meglio per indicare proprio la riga e il carattere che lo stanno confondendo. L'unica insidia degli errori di sintassi è che a volte l'errore da correggere si trova in realtà più indietro nel programma rispetto al punto che Python sta indicando. Quindi la riga e il carattere che Python indica in un errore di sintassi possono essere solo un punto di partenza della tua indagine.
@@ -423,54 +423,54 @@ Debug
 
 \index{debug}
 
-Quando Python segnala un errore, o anche quando ti dà un risultato diverso da quello che volevi, comincia la caccia alla causa dell'errore. Il debug è il processo con cui si trova la causa dell'errore nel codice. Quando esegui il debug di un programma, specialmente se stai lavorando su un bug ostico, ci sono quattro cose da provare:
+Quando Python segnala un errore, o anche quando ti dà un risultato diverso da quello che volevi, comincia la caccia alla causa dell'errore. Il debug è il processo con cui si cerca la causa dell'errore nel codice. Quando esegui il debug di un programma, specialmente se stai lavorando su un bug ostico, ci sono quattro cose da provare:
 
 lettura
-: Esamina il tuo codice, rileggilo tra te e te e controlla che dica quello che volevi dire.
+: Esamina il tuo codice, rileggilo tra te e te e controlla che dica quello che volevi che dicesse.
 
 esecuzione
-: Sperimenta apportando modifiche ed eseguendo versioni diverse. Spesso, se visualizzi la cosa giusta nel punto giusto del programma, il problema diventa ovvio. A volte, però, devi passare un po' di tempo a costruire un'*impalcatura* (scaffolding).
+: Sperimenta apportando modifiche ed eseguendo versioni diverse dello script. Spesso, se visualizzi la cosa giusta nel punto giusto del programma, il problema diventa ovvio. A volte, però, devi passare un po' di tempo a costruire un'*impalcatura* (scaffolding).
 
 riflessione
 : Prenditi un po' di tempo per pensare! Di che tipo di errore si tratta: di sintassi, logico, semantico? Quali informazioni puoi ottenere dai messaggi di errore o dall'output del programma? Che tipo di errore potrebbe causare il problema che stai osservando? Cosa hai cambiato per ultimo, prima che apparisse il problema?
 
 ritirata
-: A un certo punto la cosa migliore da fare è tornare indietro, annullando le modifiche recenti, fino a riavere un programma che funziona e che comprendi. Da lì puoi iniziare la ricostruzione.
+: A volte la cosa migliore da fare è tornare indietro, annullando le modifiche recenti, fino a riavere un programma che funziona e che comprendi. Da lì puoi iniziare la ricostruzione.
 
 I programmatori principianti a volte rimangono bloccati in una di queste attività e dimenticano le altre. Per trovare un bug ostico occorre leggere, eseguire, riflettere e talvolta ritirarsi. Se rimani bloccato in una di queste attività, prova le altre. Ognuna di queste attività fallisce a modo suo.
 
 \index{errore tipografico}
 
-Ad esempio, leggere il codice potrebbe essere d'aiuto se il problema è un errore tipografico, ma non serve se il problema è un errore concettuale. Se non capisci cosa fa il tuo programma, puoi leggerlo 100 volte e non vedere mai l'errore, perché l'errore è nella tua testa.
+Ad esempio, leggere il codice potrebbe essere d'aiuto se il problema è un typo, cioè un errore tipografico, ma non serve se il problema è un errore concettuale. Se non capisci cosa fa il tuo programma, puoi leggerlo 100 volte e non vedere mai l'errore, perché l'errore è nella tua testa.
 
 \index{debug!sperimentale}
 
-Fare esperimenti può essere d'aiuto, specialmente se esegui test piccoli e semplici. Ma se fai esperimenti senza pensare o senza leggere il tuo codice, potresti cadere in uno schema che chiamo *programmazione per passeggiata aleatoria* (random walk programming): il processo di apportare modifiche casuali fino a quando il programma non fa la cosa giusta. Inutile dire che questo tipo di programmazione può richiedere molto tempo.
+Fare esperimenti può essere d'aiuto, specialmente se esegui test piccoli e semplici. Ma se fai esperimenti senza riflettere o senza leggere il tuo codice, potresti cadere in uno schema chiamato *programmazione per passeggiata aleatoria* (random walk programming): il processo di apportare modifiche casuali fino a quando il programma non fa la cosa giusta. Inutile dire che questo tipo di approccio può richiedere molto tempo.
 
 \index{programmazione per passeggiata aleatoria}
 \index{piano di sviluppo!programmazione per passeggiata aleatoria}
 
 Devi trovare il tempo per pensare. Il debug è come una scienza sperimentale. Dovresti avere almeno un'ipotesi su quale sia il problema. Se ci sono due o più possibilità, prova a pensare a un test che ne elimini una.
 
-Prendersi una pausa aiuta a pensare, e anche parlarne aiuta. Se spieghi il problema a qualcun altro (o anche a te stesso), a volte trovi la risposta prima di finire la domanda.
+Prendersi una pausa aiuta a pensare, e anche parlarne aiuta. Se spieghi il tuo problema a qualcun altro (o anche a te stesso), a volte riesci a trovare la risposta prima ancora di finire la domanda.
 
-Ma anche le migliori tecniche di debug falliscono se ci sono troppi errori, o se il codice che stai cercando di correggere è troppo grande e complicato. A volte l'opzione migliore è ritirarsi, semplificando il programma fino ad arrivare a qualcosa che funziona e che riesci a capire.
+Ma anche le migliori tecniche di debug falliscono se ci sono troppi errori, o se il codice che stai cercando di correggere è troppo grande e complicato. A volte l'opzione migliore è ritirarsi e semplificare il programma fino ad arrivare a qualcosa che funziona e che riesci a capire.
 
-I programmatori principianti sono spesso riluttanti a ritirarsi perché non sopportano di eliminare una riga di codice (anche se è sbagliata). Se ti fa sentire meglio, copia il tuo programma in un altro file prima di iniziare a ridurlo. Poi puoi reincollare i pezzi un po' alla volta.
+I programmatori principianti sono spesso riluttanti a ritirarsi perché non sopportano di eliminare una riga di codice (anche se è sbagliata). Se ti fa sentire meglio, copia il tuo programma in un altro file prima di iniziare a ridurlo. Poi puoi reinserire i pezzi un po' alla volta.
 
 Il percorso di studio
 --------------------
 
-Mentre vai avanti nel resto del libro, non aver paura se i concetti non sembrano incastrarsi bene al primo colpo. Quando imparavi a parlare, non era un problema se nei primi anni facevi solo dei teneri gorgoglii. E andava bene se ti ci volevano sei mesi per passare da un vocabolario semplice a frasi semplici, altri 5 o 6 anni per passare dalle frasi ai paragrafi e qualche anno ancora per riuscire a scrivere da solo un racconto breve, completo e interessante.
+Mentre vai avanti nel resto del libro, non aver paura se i concetti non sembrano incastrarsi bene al primo colpo. Quando stavi imparando a parlare, non era un problema se nei primi anni facevi solo dei teneri gorgoglii. E andava bene se ti ci volevano sei mesi per passare da un vocabolario semplice a frasi semplici, altri 5 o 6 anni per passare dalle frasi ai paragrafi e qualche anno ancora per riuscire a scrivere da solo un racconto breve, completo e interessante.
 
-Vogliamo che tu impari Python molto più in fretta, quindi nei prossimi capitoli lo insegniamo tutto insieme. Ma è come imparare una lingua nuova: ci vuole tempo per assorbirla e capirla prima che ti venga naturale.
-Questo crea un po' di confusione, perché vediamo e rivediamo gli argomenti per cercare di farti cogliere il quadro d'insieme mentre definiamo i minuscoli frammenti che lo compongono. Il libro è scritto in modo lineare e, se segui un corso, anche il corso procederà in modo lineare; tu però non esitare ad affrontare il materiale in modo per niente lineare. Guarda avanti e indietro e leggi con mano leggera.
+Vogliamo che tu impari Python molto più in fretta, quindi nei prossimi capitoli lo insegniamo tutto in una volta. Ma è come imparare una lingua nuova: ci vuole tempo per assorbirla e capirla prima che ti venga naturale.
+Questo crea un po' di confusione, perché vediamo e rivediamo gli argomenti per cercare di farti cogliere il quadro d'insieme mentre definiamo i minuscoli frammenti che lo compongono. Il libro è scritto in modo lineare e, se segui un corso, anche il corso procederà in modo lineare; tu però non esitare ad affrontare il materiale in modo non lineare. Guarda avanti e indietro, leggendo con tranquillità.
 Sfogliando il materiale più avanzato senza capirne fino in fondo i dettagli, puoi farti un'idea migliore del "perché?" della programmazione.
-Ripassando il materiale precedente, e magari rifacendo gli esercizi già svolti, ti accorgerai di avere imparato davvero molte cose, anche se il materiale che hai davanti in questo momento ti sembra un po' impenetrabile.
+Ripassando il materiale già studiato, e magari rifacendo gli esercizi già svolti, ti accorgerai di avere imparato davvero molte cose, anche se il materiale che hai davanti in questo momento ti sembra indecifrabile.
 
-Di solito, quando impari il tuo primo linguaggio di programmazione, ci sono alcuni meravigliosi momenti "Eureka!", in cui puoi alzare lo sguardo dalla roccia che stai lavorando a colpi di martello e scalpello, fare un passo indietro e vedere che stai davvero costruendo una bellissima scultura.
+Di solito, quando impari il tuo primo linguaggio di programmazione, ci sono alcuni meravigliosi momenti "Eureka!", in cui alzi lo sguardo dalla roccia che stai lavorando a colpi di martello e scalpello, fai un passo indietro e vedi che stai davvero creando una bellissima scultura.
 
-Se qualcosa ti sembra particolarmente difficile, di solito non serve a niente restare sveglio tutta la notte a fissarlo. Fai una pausa, fai un pisolino, mangia qualcosa, spiega a qualcuno (o magari al tuo cane) qual è il tuo problema e poi tornaci sopra con occhi freschi. Ti assicuro che, una volta imparati i concetti di programmazione del libro, ti guarderai indietro e vedrai che era tutto davvero facile ed elegante, e che ti serviva solo un po' di tempo per assimilarlo.
+Se qualcosa ti sembra particolarmente difficile, di solito non serve a niente restare sveglio tutta la notte a fissarlo. Fai una pausa, fai un pisolino, mangia qualcosa, spiega a qualcuno (o magari al tuo cane) qual è il tuo problema e poi tornaci sopra a mente fresca. Ti assicuro che, una volta imparati i concetti di programmazione del libro, ti guarderai indietro e vedrai che era tutto davvero facile ed elegante, e che ti serviva solo un po' di tempo per assimilarlo.
 
 Glossario
 --------
@@ -492,7 +492,7 @@ Glossario
 \index{codice sorgente}
 
 **Compilare**
-: Tradurre in una sola volta un programma scritto in un linguaggio di alto livello in un linguaggio di basso livello, prima della successiva esecuzione.
+: Tradurre in una sola volta un programma scritto in un linguaggio di alto livello in un linguaggio di basso livello, prima della sua esecuzione.
 \index{compilare}
 
 **CPU**
@@ -617,7 +617,7 @@ Facciamolo assieme
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Alla fine di questo esercizio avrai scritto il tuo primo programma, che stampa tre righe su di te. Avrai anche visto con i tuoi occhi un `SyntaxError` e come si corregge.
+Alla fine di questo esercizio avrai scritto il tuo primo programma, che stampa tre righe su di te. Avrai anche visto con i tuoi occhi un `SyntaxError` e come lo si corregge.
 
 ### Passaggi {.unnumbered .unlisted}
 

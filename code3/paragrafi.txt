@@ -1,0 +1,5 @@
+Scrivere programmi (o programmare) è un'attività molto creativa e gratificante. Puoi scrivere programmi per molte ragioni: per guadagnarti da vivere, per risolvere un problema complesso di analisi dei dati, per divertirti o per aiutare qualcuno a risolvere un suo problema. Questo libro parte dal presupposto che tutti abbiano bisogno di saper programmare e che, una volta imparato a programmare, capiscano da soli cosa vogliono fare con le capacità che hanno acquisito.
+
+Nella vita di tutti i giorni siamo circondati da computer, dai portatili ai cellulari. Possiamo pensare a questi computer come ai nostri "assistenti personali" che possono occuparsi di molte cose al posto nostro. L'hardware dei computer di oggi è costruito, in sostanza, per farci di continuo la domanda: "Cosa vorresti che facessi ora?"
+
+I programmatori aggiungono all'hardware un sistema operativo e una serie di applicazioni, e così ci ritroviamo con uno smartphone, un assistente personale piuttosto utile, capace di aiutarci a fare molte cose diverse.
