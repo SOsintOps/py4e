@@ -638,7 +638,7 @@ Alla fine di questo esercizio avrai scritto un programma che spezza una data, co
 
 5.  Stampa le tre parti, una per riga.
 
-6.  Usa `date.find("/")` per trovare la posizione della prima barra e stampala.
+6.  Usa `date.find("/")` per trovare la posizione della prima barra, memorizzala nella variabile `position` e stampala.
 
 7.  Esegui il programma con `python spezza_data.py` (su Linux e macOS il comando è di solito `python3 spezza_data.py`).
 
