@@ -524,7 +524,7 @@ IndexError: string index out of range
 
 Il codice funziona bene finché l'utente non inserisce un input vuoto. In quel caso la stringa non contiene nessun carattere, nemmeno quello con indice zero, quindi otteniamo un errore di traceback. Il problema è nella terza riga del programma, `if line[0] == '#':`, che cerca il primo carattere anche quando non c'è. Possiamo risolverlo in due modi.
 
-Una possibilità è usare semplicemente il metodo `startswith`, che restituisce `False` se la stringa è vuota.
+Il primo è usare il metodo `startswith`, che con una stringa vuota restituisce `False` invece di dare errore:
 
 ~~~~ {.python}
 if line.startswith('#'):
