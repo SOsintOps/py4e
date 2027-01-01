@@ -329,12 +329,12 @@ La funzione `dir` elenca i metodi e puoi usare `help` per ottenere una semplice 
 
 Un *metodo* si usa in modo simile a una funzione: può accettare argomenti e restituisce un valore. Cambia però la sintassi: si scrive il nome della variabile, poi un punto e infine il nome del metodo, seguito dalle parentesi.
 
-Ad esempio, il metodo `upper` accetta una stringa e restituisce una nuova stringa con tutte le lettere maiuscole:
+Ad esempio, tra i metodi elencati da `dir` c'è `upper`. È un metodo del tipo `str`, quindi è già incluso in Python e può essere usato con ogni stringa. Restituisce una nuova stringa con tutte le lettere maiuscole.
 
 \index{metodo}
 \index{stringa!metodo}
 
-Non usa la sintassi delle funzioni, `upper(word)`, ma quella dei metodi, `word.upper()`.
+Non si usa la sintassi delle funzioni, `upper(word)`, ma quella dei metodi, `word.upper()`:
 
 \index{notazione puntata}
 
