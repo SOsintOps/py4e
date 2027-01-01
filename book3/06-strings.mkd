@@ -630,7 +630,7 @@ Alla fine di questo esercizio avrai scritto un programma che spezza una data, co
 
 1.  Crea un file di testo e chiamalo `spezza_data.py`.
 
-2.  Memorizza la stringa `"24/11/2026"` in una variabile `date`.
+2.  Memorizza la stringa `"24/11/2026"` nella variabile `date`.
 
 3.  Conta a mano le posizioni dei caratteri, ricordando che il primo carattere ha indice 0: il giorno occupa le posizioni 0 e 1, la prima barra la 2, il mese la 3 e la 4, la seconda barra la 5, l'anno le posizioni dalla 6 alla 9.
 
