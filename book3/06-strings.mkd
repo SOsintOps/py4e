@@ -506,7 +506,7 @@ Ad esempio, riprendiamo lo script che abbiamo usato per spiegare il ciclo `while
 
 \VerbatimInput{../code3/copytildone2.py}
 
-Ecco che cosa succede se l'utente preme Invio senza scrivere niente, cioè inserisce una riga vuota:
+Ecco che cosa succede se l'utente preme Invio senza scrivere niente, cioè inserisce un input vuoto:
 
 ~~~~ {.python}
 > ciao ciao
@@ -522,7 +522,7 @@ Traceback (most recent call last):
 IndexError: string index out of range
 ~~~~
 
-Il codice funziona bene finché non riceve una riga vuota. A quel punto non c'è un carattere numero zero, quindi otteniamo un traceback. Ci sono due soluzioni per rendere "sicura" la riga tre anche quando la riga è vuota.
+Il codice funziona bene finché l'utente non inserisce un input vuoto. In quel caso la stringa non contiene nessun carattere, nemmeno quello con indice zero, quindi otteniamo un errore di traceback. Il problema è nella terza riga del programma, `if line[0] == '#':`, che cerca il primo carattere anche quando non c'è. Possiamo risolverlo in due modi.
 
 Una possibilità è usare semplicemente il metodo `startswith`, che restituisce `False` se la stringa è vuota.
 
