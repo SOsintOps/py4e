@@ -429,14 +429,14 @@ Analisi delle stringhe
 
 Potremmo aver bisogno di cercare una parte di testo all'interno di una stringa. Ad esempio, supponiamo di avere una serie di righe come questa:
 
-`From sandro.rossetti@`*`unive.it`*` Tue Oct 28 11:15:00 2025`
+`From sandro.rossetti@`*`unive.it`*` Wed Oct 29 11:15:00 2025`
 
 Se da ogni riga vogliamo estrarre solo il dominio dell'indirizzo email, cioè la parte di testo dopo la chiocciola (`unive.it`), possiamo usare il metodo `find` e lo slicing.
 
 Per prima cosa cerchiamo la posizione della chiocciola nella stringa, poi quella del primo spazio *dopo* la chiocciola. Infine usiamo lo slicing per estrarre la parte di testo che ci interessa, cioè quella compresa tra le due posizioni:
 
 ~~~~ {.python}
->>> data = 'From sandro.rossetti@unive.it Tue Oct 28 11:15:00 2025'
+>>> data = 'From sandro.rossetti@unive.it Wed Oct 29 11:15:00 2025'
 >>> atpos = data.find('@')
 >>> print(atpos)
 20
@@ -449,7 +449,7 @@ unive.it
 >>>
 ~~~~
 
-La sottostringa che ci interessa è compresa tra la chiocciola e il primo spazio che la segue. Con il primo `find` troviamo la chiocciola, con il secondo troviamo lo spazio. Utilizzando `atpos` possiamo indicare il punto di partenza della ricerca, la chiocciola, evitando di farla partire dall'inizio della riga. Infine, con lo slicing `data[atpos+1:sppos]`, estraiamo la sottostringa: il `+1` ci permette di escludere la chiocciola.
+La sottostringa che ci interessa è compresa tra la chiocciola e il primo spazio che la segue. Con il primo `find` troviamo la chiocciola, con il secondo troviamo lo spazio. Utilizzando `atpos` possiamo indicare il punto di partenza della ricerca, la chiocciola, evitando di farla partire dall'inizio della riga. Infine, con lo slicing `data[atpos+1:sppos]`, estraiamo la sottostringa: il `+1` ci permette di escludere la chiocciola, e lo spazio resta fuori perché lo slicing si ferma prima dell'indice finale.
 
 La documentazione del metodo `find` è disponibile all'indirizzo:
 
