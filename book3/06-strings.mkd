@@ -425,25 +425,25 @@ Ora usa il metodo `count` per contare quante volte la lettera `a` compare nella 
 Analisi delle stringhe
 ---------------
 
-Spesso vogliamo guardare dentro una stringa e trovare una sottostringa. Ad esempio, se abbiamo davanti una serie di righe formattate come segue:
+Potremmo aver bisogno di cercare una parte di testo all'interno di una stringa. Ad esempio, supponiamo di avere una serie di righe come questa:
 
-`From stephen.marquard@`*`uct.ac.za`*` Sat Jan  5 09:14:16 2008`
+`From sandro.rossetti@`*`unive.it`*` Tue Oct 28 11:15:00 2025`
 
-e vogliamo estrarre da ogni riga solo la seconda metà dell'indirizzo (cioè `uct.ac.za`), possiamo farlo usando il metodo `find` e lo slicing delle stringhe.
+Se da ogni riga vogliamo estrarre solo il dominio dell'indirizzo email, cioè la parte di testo dopo la chiocciola (`unive.it`), possiamo usare il metodo `find` e lo slicing.
 
 Per prima cosa troveremo la posizione della chiocciola nella stringa. Poi troveremo la posizione del primo spazio *dopo* la chiocciola. Infine useremo lo slicing delle stringhe per estrarre la porzione di stringa che stiamo cercando.
 
 ~~~~ {.python}
->>> data = 'From stephen.marquard@uct.ac.za Sat Jan  5 09:14:16 2008'
+>>> data = 'From sandro.rossetti@unive.it Tue Oct 28 11:15:00 2025'
 >>> atpos = data.find('@')
 >>> print(atpos)
-21
+20
 >>> sppos = data.find(' ',atpos)
 >>> print(sppos)
-31
+29
 >>> host = data[atpos+1:sppos]
 >>> print(host)
-uct.ac.za
+unive.it
 >>>
 ~~~~
 
