@@ -327,7 +327,7 @@ La funzione `dir` elenca i metodi e puoi usare `help` per ottenere una semplice 
 
 <https://docs.python.org/library/stdtypes.html#string-methods>
 
-Chiamare un *metodo* è simile a chiamare una funzione (accetta argomenti e restituisce un valore), ma la sintassi è diversa. Chiamiamo un metodo aggiungendo il nome del metodo al nome della variabile, con il punto come delimitatore.
+Un *metodo* si usa in modo simile a una funzione: può accettare argomenti e restituisce un valore. Cambia però la sintassi: si scrive il nome della variabile, poi un punto e infine il nome del metodo, seguito dalle parentesi.
 
 Ad esempio, il metodo `upper` accetta una stringa e restituisce una nuova stringa con tutte le lettere maiuscole:
 
