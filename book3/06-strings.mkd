@@ -580,7 +580,7 @@ Glossario
 \index{schema!ricerca}
 
 **Scorrere**
-: Iterare sugli elementi di una sequenza, eseguendo un'operazione simile su ciascuno.
+: Esaminare gli elementi di una sequenza uno alla volta, eseguendo la stessa operazione su ognuno.
 \index{scorrimento}
 
 **Sequenza**
