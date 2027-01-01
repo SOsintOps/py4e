@@ -489,7 +489,7 @@ Nella stessa f-string possiamo inserire più espressioni, per creare stringhe pi
 'In 3 anni ho visto 0.1 cammelli.'
 ~~~~
 
-Le stringhe letterali formattate sono potenti e possono fare anche più di quanto si è visto qui. Puoi saperne di più su:
+Le f-string ti permettono di fare molto altro. Per approfondire questo argomento puoi fare riferimento alla loro documentazione su:
 
 <https://docs.python.org/3/tutorial/inputoutput.html#formatted-string-literals>
 
