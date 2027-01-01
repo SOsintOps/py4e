@@ -158,7 +158,7 @@ Connection: close
 Content-Type: image/jpeg
 ~~~~
 
-Ora, tranne che nell'ultima chiamata a `recv()`, riceviamo 5120 caratteri ogni volta che chiediamo nuovi dati.
+Ora, tranne che nell'ultima chiamata a `recv()` e a volte anche nella prima, riceviamo 5120 caratteri ogni volta che chiediamo nuovi dati.
 
 Tra il server che fa richieste `send()` e la nostra applicazione che fa richieste `recv()` c'è un buffer. Quando eseguiamo il programma con il ritardo attivo, a un certo punto il server potrebbe riempire il buffer del socket ed essere costretto a fermarsi finché il nostro programma non comincia a svuotarlo. La pausa dell'applicazione che invia o di quella che riceve si chiama *controllo di flusso* (flow control).
 
