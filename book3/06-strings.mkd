@@ -469,14 +469,14 @@ Ad esempio, se tra le graffe mettiamo il nome di una variabile, Python lo sostit
 '42'
 ~~~~
 
-Il risultato è la stringa `'42'`, da non confondere con il valore intero `42`.
+Il risultato è la stringa `'42'`, che non va confusa con il valore intero (integer) `42`.
 
-Un'espressione può comparire in qualsiasi punto della stringa, quindi puoi inserire un valore in una frase:
+Possiamo inserire l'espressione in un punto qualsiasi della stringa, ad esempio all'interno di una frase:
 
 ~~~~ {.python}
 >>> camels = 42
->>> f'I have spotted {camels} camels.'
-'I have spotted 42 camels.'
+>>> f'Ho visto {camels} cammelli.'
+'Ho visto 42 cammelli.'
 ~~~~
 
 In una singola stringa letterale si possono includere più espressioni, per creare stringhe più complesse.
