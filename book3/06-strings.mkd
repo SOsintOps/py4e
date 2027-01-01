@@ -674,7 +674,7 @@ Prova da solo
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Scrivi un programma che chieda una parola e dica se è palindroma, cioè se si legge uguale anche al contrario, come "Anna" o "radar". Non distinguere tra maiuscole e minuscole: per Python `A` e `a` sono caratteri diversi, quindi prima converti la parola in minuscolo con il metodo `lower`. Poi, con un ciclo `while`, confronta il primo carattere con l'ultimo, il secondo con il penultimo, e così via.
+Scrivi un programma che chieda in input una parola e indichi se è palindroma, cioè se rimane identica anche quando la leggi da destra a sinistra, come "tenet" o "radar". Un altro requisito è che lo script non faccia distinzioni tra maiuscole e minuscole (per Python `A` e `a` sono due caratteri differenti). Una possibile soluzione è convertire per prima cosa la parola in minuscolo con il metodo `lower` e poi, con un ciclo `while`, confrontare il primo carattere con l'ultimo, il secondo con il penultimo, e così via.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 
