@@ -293,7 +293,7 @@ Un modo comune per affrontare questo problema è convertire le stringhe in un fo
 Metodi delle stringhe
 ---------------------------
 
-Le stringhe sono un esempio di *oggetti* Python. Un oggetto contiene sia i dati (la stringa vera e propria) sia i *metodi*, che sono di fatto funzioni incorporate nell'oggetto e disponibili per qualsiasi *istanza* dell'oggetto.
+In Python le stringhe sono *oggetti*. Un oggetto può contenere sia dei dati, in questo caso il testo della stringa, sia dei *metodi*, cioè funzioni che lavorano su quei dati. Ogni stringa che crei è un'*istanza* del tipo `str` e ha a disposizione gli stessi metodi.
 
 Python ha una funzione chiamata `dir` che elenca i metodi disponibili per un oggetto. La funzione `type` mostra il tipo di un oggetto e la funzione `dir` mostra i metodi disponibili.
 
