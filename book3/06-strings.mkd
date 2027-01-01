@@ -411,7 +411,7 @@ False
 True
 ~~~~
 
-Nell'ultimo esempio viene chiamato il metodo `lower` e poi usiamo `startswith` per vedere se la stringa risultante, in minuscolo, inizia con la lettera `h`. Purché facciamo attenzione all'ordine, possiamo fare più chiamate di metodo in una singola espressione.
+Nell'ultima riga di codice chiamiamo prima `lower` e poi `startswith`, per controllare se la stringa convertita in minuscolo inizia con la lettera `h`. Possiamo quindi chiamare più metodi in una sola espressione, facendo attenzione all'ordine, dato che Python li esegue da sinistra a destra.
 
 \index{metodo count}
 \index{metodo!count}
