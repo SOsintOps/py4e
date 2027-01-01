@@ -295,7 +295,7 @@ Metodi delle stringhe
 
 In Python le stringhe sono *oggetti*. Un oggetto può contenere sia dei dati, in questo caso il testo della stringa, sia dei *metodi*, cioè funzioni che lavorano su quei dati. Ogni stringa che crei è un'*istanza* del tipo `str` e ha a disposizione gli stessi metodi.
 
-Python ha una funzione chiamata `dir` che elenca i metodi disponibili per un oggetto. La funzione `type` mostra il tipo di un oggetto e la funzione `dir` mostra i metodi disponibili.
+Per scoprire quali sono questi metodi puoi usare la funzione `dir`, che elenca quelli disponibili per un oggetto. La funzione `type`, invece, ti dice di che tipo è l'oggetto. Proviamole con una stringa:
 
 ~~~~ {.python}
 >>> stuff = 'Hello world'
