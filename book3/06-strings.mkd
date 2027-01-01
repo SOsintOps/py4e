@@ -459,7 +459,7 @@ Stringhe letterali formattate
 \index{stringa letterale formattata}
 \index{f-string}
 
-Una *stringa letterale formattata* (spesso chiamata semplicemente *f-string*) permette di usare espressioni Python all'interno delle stringhe letterali. Per farlo si antepone una `f` alla stringa letterale e si racchiudono le espressioni tra parentesi graffe `{}`.
+Se abbiamo bisogno di inserire in una stringa il valore di un'espressione, ad esempio una variabile o un calcolo, possiamo utilizzare una *stringa letterale formattata*, chiamata di solito *f-string*. Per crearla scriviamo una `f` subito prima delle virgolette o degli apici e mettiamo l'espressione tra parentesi graffe `{}`.
 
 Ad esempio, se racchiudi il nome di una variabile tra parentesi graffe dentro una f-string, il nome viene sostituito dal suo valore:
 
