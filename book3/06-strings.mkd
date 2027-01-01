@@ -447,7 +447,7 @@ unive.it
 >>>
 ~~~~
 
-Usiamo una versione del metodo `find` che ci permette di specificare la posizione nella stringa da cui vogliamo che `find` inizi a cercare. Quando applichiamo lo slicing, estraiamo i caratteri "da quello successivo alla chiocciola fino allo spazio, *ma senza includerlo*".
+La sottostringa che ci interessa è compresa tra la chiocciola e il primo spazio che la segue. Con il primo `find` troviamo la chiocciola, con il secondo troviamo lo spazio. Utilizzando `atpos` possiamo indicare il punto di partenza della ricerca, la chiocciola, evitando di farla partire dall'inizio della riga. Infine, con lo slicing `data[atpos+1:sppos]`, estraiamo la sottostringa: il `+1` ci permette di escludere la chiocciola.
 
 La documentazione del metodo `find` è disponibile all'indirizzo:
 
