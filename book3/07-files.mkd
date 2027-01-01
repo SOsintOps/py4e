@@ -585,8 +585,11 @@ Scrivere Python nel modo giusto
 | - Metti `open` in un `try`/`except`  | - Scrivere il nome del file nel      |
 |   se il file può non esserci.        |   codice, se il programma deve       |
 | - Chiudi con `close()` i file che    |   leggere file diversi.              |
-|   hai aperto in scrittura.           | - Dare per scontato che il file      |
-|                                      |   abbia sempre il formato previsto.  |
+|   hai aperto in scrittura.           | - Dare per scontato che i dati       |
+| - Controlla il formato dei dati      |   abbiano sempre il formato che ti   |
+|   prima di usarli: punto o virgola   |   aspetti.                           |
+|   nei numeri, giorno/mese o          |                                      |
+|   mese/giorno nelle date.            |                                      |
 +--------------------------------------+--------------------------------------+
 
 Un esempio:
