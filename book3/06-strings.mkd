@@ -345,11 +345,11 @@ Non si usa la sintassi delle funzioni, `upper(word)`, ma quella dei metodi, `wor
 BANANA
 ~~~~
 
-Questa forma di notazione puntata specifica il nome del metodo, `upper`, e il nome della stringa a cui applicare il metodo, `word`. Le parentesi vuote indicano che questo metodo non accetta argomenti.
+Questa sintassi viene chiamata *notazione puntata*: prima del punto c'è il nome della stringa su cui lavorare, `word`, e dopo il punto il nome del metodo da applicare, `upper`. Le parentesi sono vuote perché `upper` non accetta argomenti.
 
 \index{parentesi!vuote}
 
-Una chiamata di metodo è detta *invocazione*; in questo caso diremmo che stiamo invocando `upper` su `word`.
+La chiamata di un metodo è detta anche *invocazione*: in questo caso invochiamo `upper` su `word`.
 
 \index{invocazione}
 
