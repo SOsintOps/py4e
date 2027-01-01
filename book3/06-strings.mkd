@@ -679,7 +679,7 @@ Scrivi un programma che chieda in input una parola e indichi se è palindroma, c
 ### Una possibile soluzione {.unnumbered .unlisted}
 
 ~~~~ {.python}
-word = input("Scrivi una parola: ")
+word = input("Dammi la parola da analizzare: ")
 word = word.lower()
 is_palindrome = True
 i = 0
@@ -697,10 +697,10 @@ Se salvi il programma in `palindroma.py` e lo esegui due volte, prima con `Anna`
 
 ~~~~
 $ python palindroma.py
-Scrivi una parola: Anna
+Dammi la parola da analizzare: Anna
 anna è palindroma
 $ python palindroma.py
-Scrivi una parola: Python
+Dammi la parola da analizzare: Python
 python non è palindroma
 ~~~~
 
