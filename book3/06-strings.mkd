@@ -636,7 +636,7 @@ Alla fine di questo esercizio avrai scritto un programma che spezza una data, co
 
 4.  Ricava `day`, `month` e `year` usando le slice, che si scrivono `date[start:end]`. La slice comprende il carattere in posizione `start` ma non quello in posizione `end`. Per il giorno, quindi, ti serve `date[0:2]`.
 
-5.  Stampa i tre pezzi, uno per riga.
+5.  Stampa le tre parti, una per riga.
 
 6.  Usa `date.find("/")` per trovare la posizione della prima barra e stampala.
 
