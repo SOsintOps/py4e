@@ -57,7 +57,7 @@
         <rect x="18" y="18" width="143" height="180" rx="8" ry="8" stroke="#1a1a1a" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"/>
         <text transform="translate(23 156.604)" fill="black">
           <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="1.292" y="15">Il tuo programma</tspan>
-          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="37.748" y="33.448">python</tspan>
+          <tspan font-family="EasyReadingPRO, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="black" x="37.612" y="33.448">Python</tspan>
         </text>
       </g>
       <g id="Graphic_14">
