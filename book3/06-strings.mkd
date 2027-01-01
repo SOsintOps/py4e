@@ -712,11 +712,11 @@ Scrivere Python nel modo giusto
 +--------------------------------------+--------------------------------------+
 | Fai                                  | Non fare                             |
 +======================================+======================================+
-| - Usa i metodi delle stringhe        | - Unire con `+` molti pezzi di       |
-|   (`strip`, `lower`, `find`) invece  |   stringa quando basta una f-string. |
+| - Usa i metodi delle stringhe        | - Unire con `+` molte stringhe       |
+|   (`strip`, `lower`, `find`) invece  |   quando basta una f-string.         |
 |   di scrivere un ciclo che faccia la | - Confrontare due stringhe senza     |
-|   stessa cosa.                       |   pensare a maiuscole e minuscole.   |
-| - Usa le f-string per i messaggi che |                                      |
+|   stessa cosa.                       |   gestire la presenza di maiuscole e |
+| - Usa le f-string per i messaggi che |   minuscole.                         |
 |   devono contenere delle variabili.  |                                      |
 +--------------------------------------+--------------------------------------+
 
