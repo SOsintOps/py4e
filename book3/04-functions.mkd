@@ -222,7 +222,7 @@ Questo programma produce il seguente elenco di 10 numeri casuali compresi tra `0
 ~~~~
 
 
-**Esercizio 1:** Esegui il programma sul tuo sistema e controlla quali numeri ottieni, poi eseguilo più volte e guarda quali numeri ottieni.
+**Esercizio 1:** Esegui lo script sul tuo computer più volte e controlla che numeri ottieni.
 
 La funzione `random` è solo una delle molte funzioni che gestiscono i numeri casuali. La funzione `randint` accetta i parametri `low` e `high` e restituisce un intero compreso tra `low` e `high` (estremi inclusi).
 \index{funzione randint}
