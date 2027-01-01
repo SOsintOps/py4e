@@ -404,7 +404,7 @@ Alla fine di questo esercizio avrai scritto un ciclo `while` che conta quanti nu
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `conta_positivi.py`.
+1.  Crea un file di testo e chiamalo `conta_positivi.py`.
 
 2.  Inizializza un contatore utilizzando `count = 0`.
 

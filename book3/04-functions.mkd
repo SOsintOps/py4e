@@ -725,7 +725,7 @@ Alla fine di questo esercizio avrai scritto una funzione produttiva che converte
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `temperatura.py`.
+1.  Crea un file di testo e chiamalo `temperatura.py`.
 
 2.  Definisci una funzione `fahrenheit_from_celsius(celsius)` che restituisca con `return` il valore di `celsius * 9 / 5 + 32`.
 

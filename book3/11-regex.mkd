@@ -472,7 +472,7 @@ Alla fine di questo esercizio avrai scritto un programma che estrae con un'espre
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `estrai_cap.py`.
+1.  Crea un file di testo e chiamalo `estrai_cap.py`.
 
 2.  Importa il modulo `re` e crea una lista `addresses` con quattro indirizzi come stringhe: tre con il CAP e uno senza.
 

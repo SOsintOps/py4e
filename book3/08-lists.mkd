@@ -946,7 +946,7 @@ Alla fine di questo esercizio avrai scritto un programma che gestisce una lista 
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `spesa.py`.
+1.  Crea un file di testo e chiamalo `spesa.py`.
 
 2.  Crea una lista `shopping_list` con tre articoli: `'pane'`, `'latte'` e `'uova'`.
 

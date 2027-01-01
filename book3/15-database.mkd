@@ -913,7 +913,7 @@ Alla fine di questo esercizio avrai creato un piccolo database SQLite con una ta
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `biblioteca.py`.
+1.  Crea un file di testo e chiamalo `biblioteca.py`.
 
 2.  Importa il modulo `sqlite3` e apri una connessione con `sqlite3.connect('biblioteca.sqlite')`.
 

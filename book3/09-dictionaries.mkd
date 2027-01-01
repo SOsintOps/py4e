@@ -495,7 +495,7 @@ Alla fine di questo esercizio avrai scritto un programma che conta, con un dizio
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `conta_lettere.py`.
+1.  Crea un file di testo e chiamalo `conta_lettere.py`.
 
 2.  Memorizza una parola in una variabile `word`, ad esempio `'programmazione'`.
 

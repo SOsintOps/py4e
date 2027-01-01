@@ -628,7 +628,7 @@ Alla fine di questo esercizio avrai scritto un programma che spezza una data, co
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file e chiamalo `spezza_data.py`.
+1.  Crea un file di testo e chiamalo `spezza_data.py`.
 
 2.  Memorizza la stringa `"24/11/2026"` in una variabile `date`.
 

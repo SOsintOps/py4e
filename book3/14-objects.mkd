@@ -389,7 +389,7 @@ Alla fine di questo esercizio avrai scritto la tua prima classe, `Book`. Il cost
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `libri.py`.
+1.  Crea un file di testo e chiamalo `libri.py`.
 
 2.  Definisci la classe `Book` con la parola chiave `class`: `class Book:`.
 

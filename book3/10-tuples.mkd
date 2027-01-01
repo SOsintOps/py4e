@@ -565,7 +565,7 @@ Alla fine di questo esercizio avrai scritto una funzione che restituisce due val
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `voti.py`.
+1.  Crea un file di testo e chiamalo `voti.py`.
 
 2.  Definisci una funzione `min_and_max(numbers)` che restituisca `min(numbers), max(numbers)`. I due valori sono separati da una virgola, quindi Python li mette insieme in una tupla, come in `t = 'a', 'b', 'c', 'd', 'e'` all'inizio di questo capitolo.
 

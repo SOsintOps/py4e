@@ -461,7 +461,7 @@ Alla fine di questo esercizio avrai scritto un programma che recupera un file di
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `conta_romeo.py`.
+1.  Crea un file di testo e chiamalo `conta_romeo.py`.
 
 2.  Importa `urllib.request`.
 

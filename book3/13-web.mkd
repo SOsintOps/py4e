@@ -299,7 +299,7 @@ Alla fine di questo esercizio avrai scritto un programma che analizza una rubric
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `rubrica.py`.
+1.  Crea un file di testo e chiamalo `rubrica.py`.
 
 2.  Importa la libreria con `import xml.etree.ElementTree as ET`.
 

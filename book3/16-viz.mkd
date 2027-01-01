@@ -361,7 +361,7 @@ Alla fine di questo esercizio avrai scritto una versione in miniatura dell'idea 
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `parole.py`.
+1.  Crea un file di testo e chiamalo `parole.py`.
 
 2.  Memorizza alcune frasi in una variabile `text`. Per scrivere una stringa su più righe usa le triple virgolette, come hai visto nel Capitolo 13 (e nei comandi SQL su più righe del Capitolo 15).
 
