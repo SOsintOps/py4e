@@ -195,7 +195,7 @@ Il modulo `random` fornisce funzioni che generano numeri pseudo-casuali (che chi
 \index{funzione random}
 \index{funzione!random}
 
-La funzione `random` restituisce un numero casuale in virgola mobile compreso tra `0.0` e `1.0` (`0.0` incluso, `1.0` escluso). Ogni volta che chiami la `random`, ottieni il numero successivo di una lunga serie. Per vederne un esempio, esegui questo ciclo:
+La funzione `random` restituisce un numero casuale in virgola mobile compreso tra `0.0` e `1.0` (`0.0` incluso, `1.0` escluso). Ogni volta che chiami questa funzione, ottieni il numero successivo di una lunga serie. Per vederne un esempio, esegui questo ciclo:
 
 ~~~~ {.python}
 import random
