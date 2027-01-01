@@ -611,13 +611,13 @@ Usa `find` e lo slicing per estrarre la parte di stringa che segue i due punti. 
 
 **Esercizio 6:** Metodi delle stringhe
 
-Leggi la documentazione dei metodi delle stringhe su:
+Leggi la documentazione dei metodi delle stringhe:
 
 <https://docs.python.org/library/stdtypes.html#string-methods>
 
-Ti conviene fare esperimenti con alcuni di questi metodi per assicurarti di aver capito come funzionano. `strip` e `replace` sono particolarmente utili.
+Prova alcuni di questi metodi, per assicurarti di aver capito come funzionano. `strip` e `replace` sono particolarmente utili.
 
-La documentazione usa una sintassi che potrebbe creare confusione. Ad esempio, in `find(sub[, start[, end]])` le parentesi quadre indicano argomenti opzionali. Quindi `sub` è obbligatorio, ma `start` è opzionale, e se includi `start`, allora `end` è opzionale.
+Potresti essere un po' confuso dalla sintassi usata nella documentazione. Ad esempio, in `find(sub[, start[, end]])` le parentesi quadre indicano gli argomenti opzionali: `sub` è obbligatorio, `start` è opzionale e `end` si può aggiungere solo se c'è anche `start`.
 
 Facciamolo assieme
 ------------------
