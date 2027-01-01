@@ -498,7 +498,7 @@ Debug
 
 \index{debug}
 
-Un'abilità che dovresti coltivare mentre programmi è chiederti sempre: "Cosa potrebbe andare storto qui?" oppure: "Quale follia potrebbe fare l'utente per mandare in crash il nostro programma (apparentemente) perfetto?"
+Quando programmi, prendi l'abitudine di chiederti sempre: "Che cosa potrebbe andare storto qui?" oppure: "Che cosa potrebbe inventarsi l'utente per far piantare il mio script, che mi sembra così perfetto?"
 
 Ad esempio, guarda il programma che abbiamo usato per illustrare il ciclo `while` nel capitolo sull'iterazione:
 
