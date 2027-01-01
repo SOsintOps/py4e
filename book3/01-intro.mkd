@@ -83,7 +83,9 @@ In altre parole, per essere un programmatore ti servono due abilità:
 
 Una volta imparato un linguaggio di programmazione come Python, ti sarà molto più facile impararne un secondo, come JavaScript o C++. Il nuovo linguaggio di programmazione ha un vocabolario e una grammatica molto diversi, ma le abilità nel risolvere i problemi saranno le stesse in tutti i linguaggi di programmazione.
 
-Imparerai il "vocabolario" e le "frasi" di Python piuttosto in fretta. Ti ci vorrà più tempo per riuscire a scrivere un programma coerente che risolva un problema del tutto nuovo. Si insegna a programmare più o meno come si insegna a scrivere. Cominciamo leggendo e spiegando programmi, poi scriviamo programmi semplici e poi, col tempo, programmi sempre più complessi. A un certo punto troverai la tua musa, vedrai gli schemi da solo e ti verrà più naturale capire come affrontare un problema e scrivere un programma che lo risolva. E una volta arrivato a quel punto, programmare diventerà un processo piacevole e creativo.
+Anche se imparerai il "vocabolario" e le "frasi" di Python piuttosto in fretta, ti ci vorrà un po' più di tempo per riuscire a scrivere un programma coerente che risolva un problema del tutto nuovo.
+
+Si insegna a programmare più o meno come si insegna a scrivere. Cominciamo leggendo e spiegando programmi di base, poi ti chiederemo di scrivere programmi semplici e poi, col tempo, programmi sempre più complessi. A un certo punto troverai la tua musa, vedrai gli schemi da solo e ti verrà più naturale capire come affrontare un problema e scrivere un programma che lo risolva. E una volta arrivato a quel punto, programmare diventerà un processo piacevole e creativo.
 
 
 Cominciamo dal vocabolario e dalla struttura dei programmi Python. Abbi pazienza se questi esempi semplici ti ricordano quando hai cominciato a leggere per la prima volta.
@@ -685,7 +687,7 @@ Perché mi è piaciuto: la storia è breve ma fa pensare
 Scrivere Python nel modo giusto
 -------------------------------
 
-Da qui in avanti, ogni capitolo si chiude con un breve elenco di buone abitudini per scrivere il codice. Non insegnano istruzioni nuove: mostrano come scrivere, con quello che hai già imparato, codice più chiaro e più facile da correggere. Le indicazioni uniscono la pratica comune in Python e la PEP 8, la guida di stile ufficiale del linguaggio, adattate al livello del capitolo: ogni punto usa solo concetti già spiegati fin qui.
+Da qui in avanti, ogni capitolo si chiude con un breve elenco di buone abitudini da adottare nello scrivere codice. Non sono istruzioni nuove: mostrano come scrivere, con quello che hai già imparato, codice più chiaro e più facile da correggere. Le indicazioni uniscono le best practice in Python e la PEP 8, la guida di stile ufficiale del linguaggio, adattate al livello del capitolo: ogni punto usa solo concetti già spiegati fin qui.
 
 +--------------------------------------+--------------------------------------+
 | Fai                                  | Non fare                             |
