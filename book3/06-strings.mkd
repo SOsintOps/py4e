@@ -543,7 +543,7 @@ Glossario
 --------
 
 **Contatore**
-: Una variabile usata per contare qualcosa, di solito inizializzata a zero e poi incrementata.
+: Una variabile usata per contare quante volte succede qualcosa. Di solito parte da zero e viene incrementata di uno ogni volta.
 \index{contatore}
 
 **Elemento**
