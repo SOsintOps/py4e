@@ -170,7 +170,7 @@ La colonna «Voce attuale» riporta la voce com'era prima della revisione. La co
 | floating point | Virgola mobile | virgola mobile |  |
 | integer | Interi | intero | al singolare, come le altre voci |
 | keyword | Parola chiave o riservata | parola chiave | «parola riservata» solo dove l'inglese dice «reserved word» |
-| mnemonic | Mnemonico | mnemonico |  |
+| mnemonic | Mnemonico | mnemonico | voce tolta dal glossario del capitolo 2 (gennaio 2027); la parola resta nel testo |
 | modulus operator | Operatore modulo | operatore modulo |  |
 | operand | Operando | operando |  |
 | operator | Operatore | operatore |  |

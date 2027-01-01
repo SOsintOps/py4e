@@ -10,9 +10,11 @@ Valori e tipi
 \index{stringa}
 Un *valore* è uno degli elementi di base con cui lavora un programma, come una lettera o un numero. I valori che abbiamo visto finora sono `1`, `2` e `'Hello, World!'`.
 
-Questi valori appartengono a *tipi* diversi: `2` è un intero e `'Hello, World!'` è una *stringa* (string, che in inglese vuol dire anche "fila"), così chiamata perché contiene una fila di lettere. Tu (insieme all'interprete) puoi riconoscere le stringhe perché sono racchiuse tra virgolette.\index{virgolette}
+Questi valori appartengono a *tipi* diversi: `2` è un *intero* (integer) e `'Hello, World!'` è una *stringa* (string, che in inglese vuol dire anche "fila"), così chiamata perché contiene una fila di lettere. Tu (insieme all'interprete) puoi riconoscere le stringhe perché sono racchiuse tra virgolette.\index{virgolette}
 
-L'istruzione `print` funziona anche con i numeri interi. Usiamo il comando `python` per avviare l'interprete.
+L'istruzione `print` funziona anche con i numeri interi.
+
+Usiamo il comando `python` per avviare l'interprete.
 
 ~~~~ {.python}
 python
@@ -47,7 +49,7 @@ Non sorprende che le stringhe appartengano al tipo `str` e gli interi al tipo `i
 ~~~~
 
 
-E valori come `'17'` e `'3.2'`? Sembrano numeri, ma sono tra virgolette come le stringhe.
+Valori come `'17'` e `'3.2'`? Sembrano numeri, ma sono tra virgolette come le stringhe.
 \index{virgolette}
 
 
@@ -61,7 +63,7 @@ E valori come `'17'` e `'3.2'`? Sembrano numeri, ma sono tra virgolette come le 
 
 Sono stringhe.
 
-Quando digiti un intero grande, potresti essere tentato di mettere le virgole tra i gruppi di tre cifre, come in `1,000,000`. In Python questo non è un intero valido, ma è comunque ammesso:
+Quando digiti un intero grande, potresti essere tentato di separare le migliaia: con i punti, come in italiano (1.000.000), o con le virgole, come in inglese (1,000,000). In Python non devi usare nessun separatore: scrivi `1000000`. Nei numeri il punto serve solo per i decimali: `3.2` è il numero che in italiano scrivi 3,2. Per questo `1.000` non è mille ma `1.0`, e `1.000.000` è un errore di sintassi. Con le virgole l'istruzione è comunque ammessa, ma guarda cosa succede:
 
 ~~~~ {.python height="120"}
 >>> print(1,000,000)
@@ -71,7 +73,7 @@ Quando digiti un intero grande, potresti essere tentato di mettere le virgole tr
 
 Be', non è affatto quello che ci aspettavamo! Python interpreta `1,000,000` come una sequenza di interi separati da virgole, che stampa mettendo uno spazio tra l'uno e l'altro.\index{errore semantico}\index{errore!semantico}\index{messaggio di errore}
 
-Questo è il primo esempio di errore semantico che abbiamo visto: il codice viene eseguito senza produrre un messaggio di errore, ma non fa la cosa "giusta".  
+Questo è il primo esempio dell'errore semantico che abbiamo nominato nel Capitolo 1: il codice viene eseguito senza produrre un messaggio di errore, ma non fa la cosa "giusta".  
 
 Variabili
 ---------
@@ -79,7 +81,7 @@ Variabili
 \index{variabile}
 \index{istruzione di assegnazione}
 \index{istruzione!assegnazione}
-Una delle funzionalità più potenti di un linguaggio di programmazione è la possibilità di manipolare le *variabili*. Una variabile è un nome che si riferisce a un valore.
+Una delle funzionalità più potenti di un linguaggio di programmazione è la possibilità di manipolare le *variabili*. Una variabile è un nome che viene collegato a un valore.
 
 Un'*istruzione di assegnazione* crea nuove variabili e dà loro un valore:
 
@@ -120,9 +122,9 @@ Nomi delle variabili e parole chiave
 \index{parola chiave}
 Di solito i programmatori scelgono per le variabili nomi significativi, che documentano a cosa serve la variabile.
 
-I nomi delle variabili possono essere lunghi a piacere. Possono contenere sia lettere sia numeri, ma non possono iniziare con un numero^[Nota per chi scrive in italiano: Python accetta nei nomi anche lettere non ASCII, come quelle accentate (`città` è un nome valido), ma è meglio non usarle. Un nome così è facile da digitare su una tastiera italiana, difficile da riscrivere su un'altra e facile da confondere con lo stesso nome senza accento. Usa solo lettere senza accento, cifre e underscore, come negli esempi e negli esercizi di questo libro.]. Le lettere maiuscole sono ammesse, ma è una buona idea iniziare i nomi delle variabili con una lettera minuscola (più avanti vedrai perché).
+I nomi delle variabili possono essere lunghi a piacere. Possono contenere sia lettere sia numeri, ma non possono iniziare con un numero^[Nota per chi scrive in italiano: Python accetta nei nomi anche lettere non ASCII, come quelle accentate (`città` è un nome valido), ma è meglio non usarle. Un nome così è facile da digitare su una tastiera italiana, difficile da riscrivere su un'altra e facile da confondere con lo stesso nome senza accento. Meglio usare solo lettere senza accento, cifre e underscore, come negli esempi e negli esercizi di questo libro.]. Le lettere maiuscole sono ammesse, ma è una buona abitudine iniziare i nomi delle variabili con una lettera minuscola (più avanti vedrai perché).
 
-Il carattere underscore (`_`) può comparire in un nome. Si usa spesso nei nomi composti da più parole, come `my_name` o `airspeed_of_unladen_swallow`. I nomi delle variabili possono iniziare con un underscore, ma di solito lo evitiamo, a meno che non stiamo scrivendo codice di libreria che useranno altri.\index{carattere underscore}
+Il carattere underscore (`_`) può comparire in un nome. Si usa spesso nei nomi composti da più parole, come `my_name` o `airspeed_of_unladen_swallow`. I nomi delle variabili possono iniziare con un underscore, ma di solito lo evitiamo, a meno che non stiamo scrivendo una libreria che useranno altri.\index{carattere underscore}
 
 Se dai a una variabile un nome non valido, ottieni un errore di sintassi:
 
@@ -147,7 +149,7 @@ SyntaxError: invalid syntax
 
 `76trombones` non è valido perché inizia con un numero. `more@` non è valido perché contiene un carattere non ammesso, `@`. Ma cosa c'è che non va in `class`?
 
-Il fatto è che `class` è una delle *parole chiave* di Python. L'interprete usa le parole chiave per riconoscere la struttura del programma, e queste non si possono usare come nomi di variabili.\index{parola chiave}
+Il problema è che `class` è una delle *parole chiave* di Python. L'interprete usa le parole chiave per riconoscere la struttura del programma, e queste non si possono usare come nomi di variabili.\index{parola chiave}
 
 Python riserva 35 parole chiave:
 
@@ -162,14 +164,14 @@ async      elif       if         or         yield
 ~~~~
 
 
-Ti conviene tenere questo elenco a portata di mano. Se l'interprete si lamenta del nome di una tua variabile e non capisci perché, controlla se è in questo elenco.  
+Ti conviene tenere questo elenco a portata di mano. Se l'interprete si lamenta del nome di una tua variabile e non capisci perché, controlla se quella parola è in questo elenco.  
 
 Istruzioni
 ----------
 
 Un'*istruzione* è un'unità di codice che l'interprete Python può eseguire. Abbiamo visto due tipi di istruzioni: `print`, che è un'istruzione di espressione, e l'assegnazione.\index{istruzione}\index{modalità interattiva}\index{modalità script}
 
-Quando digiti un'istruzione in modalità interattiva, l'interprete la esegue e ne visualizza il risultato, se c'è.
+Quando digiti un'istruzione in modalità interattiva, l'interprete la esegue e ne visualizza il risultato, se presente.
 
 Generalmente uno script contiene una sequenza di istruzioni. Se c'è più di un'istruzione, i risultati compaiono uno alla volta, man mano che le istruzioni vengono eseguite.
 
@@ -189,15 +191,15 @@ produce l'output
 2
 ~~~~
 
-L'istruzione di assegnazione non produce output.
+Nota che l'istruzione di assegnazione non produce output.
 
 Operatori e operandi
 ----------------------
 
 \index{operatore!aritmetico}\index{operatore aritmetico}\index{operando}\index{espressione}
-Gli *operatori* sono simboli speciali che rappresentano calcoli come l'addizione e la moltiplicazione. I valori a cui è applicato l'operatore sono chiamati *operandi*.
+Gli *operatori* sono simboli speciali che rappresentano calcoli come l'addizione e la moltiplicazione. I valori a cui viene applicato l'operatore sono chiamati *operandi*.
 
-Gli operatori `+`, `-`, `*`, `/` e `**` eseguono l'addizione, la sottrazione, la moltiplicazione, la divisione e l'elevamento a potenza, come negli esempi seguenti:
+Gli operatori `+`, `-`, `*`, `/` e `**` eseguono l'addizione, la sottrazione, la moltiplicazione, la divisione e l'elevamento a potenza, come puoi vedere negli esempi seguenti:
 
 ~~~~ {.python}
 20+32
@@ -209,7 +211,7 @@ minute/60
 ~~~~
 
 
-Tra Python 2 e Python 3 l'operatore di divisione è cambiato. In Python 3 il risultato di questa divisione è un numero in virgola mobile:
+Nota come la divisione sia cambiata tra la versione 2 e la 3 di Python. In Python 3 il risultato di questa divisione è un numero in virgola mobile:
 
 ~~~~ {.python height="160"}
 >>> minute = 59
@@ -226,7 +228,7 @@ In Python 2 l'operatore di divisione divideva due interi e troncava il risultato
 ~~~~
 
 
-Per ottenere lo stesso risultato in Python 3, usa la divisione intera (`//`), che arrotonda per difetto.
+Se vuoi ottenere lo stesso risultato in Python 3, usa la divisione intera (`//`), che arrotonda per difetto.
 
 ~~~~ {.python  height="160"}
 >>> minute = 59
@@ -235,7 +237,7 @@ Per ottenere lo stesso risultato in Python 3, usa la divisione intera (`//`), ch
 ~~~~
 
 
-In Python 3 la divisione tra interi funziona in modo molto più simile a ciò che ti aspetteresti se inserissi l'espressione in una calcolatrice.
+In Python 3 la divisione tra interi funziona in modo molto simile a quanto vedi quando l'espressione viene gestita da una calcolatrice.
 \index{Python 3}
 \index{Python 2}
 \index{divisione in virgola mobile}
@@ -244,7 +246,7 @@ In Python 3 la divisione tra interi funziona in modo molto più simile a ciò ch
 Espressioni
 -----------
 
-Un'*espressione* è una combinazione di valori, variabili e operatori. Un valore da solo è considerato un'espressione, e così anche una variabile; quindi le seguenti sono tutte espressioni valide (supponendo che alla variabile `x` sia stato assegnato un valore):
+Un'*espressione* è una combinazione di valori, variabili e operatori. Un valore da solo è considerato un'espressione, e così anche una variabile; quindi le seguenti sono tutte ritenute espressioni valide (supponendo che alla variabile `x` sia stato assegnato un valore):
 \index{espressione}
 \index{valutare}
 
@@ -264,7 +266,9 @@ Se digiti un'espressione in modalità interattiva, l'interprete la *valuta* e ne
 ~~~~
 
 
-In uno script, invece, un'espressione da sola non fa nulla! Questo crea spesso confusione tra i principianti.
+In uno script, invece, un'espressione da sola non fa nulla!
+
+Questo crea spesso confusione tra i principianti.
 
 **Esercizio 1:** Digita le seguenti istruzioni nell'interprete Python per vedere cosa fanno:
 
@@ -284,7 +288,7 @@ Ordine delle operazioni
 Quando in un'espressione compare più di un operatore, l'ordine di valutazione dipende dalle *regole di precedenza*. Per gli operatori matematici, Python segue le convenzioni della matematica. L'acronimo *PEMDAS* è un modo utile per ricordare le regole:
 \index{parentesi!forzare la precedenza}
 
-- Le *P*arentesi hanno la precedenza più alta e si possono usare per forzare la valutazione di un'espressione nell'ordine che vuoi. Dato che le espressioni tra parentesi vengono valutate per prime, `2 * (3-1)` fa 4 e `(1+1)**(5-2)` fa 8. Puoi usare le parentesi anche per rendere un'espressione più facile da leggere, come in `(minute * 100) / 60`, anche se il risultato non cambia.
+- Le *P*arentesi hanno la precedenza più alta e si usano per forzare la valutazione di un'espressione nell'ordine che preferisci. Dato che le espressioni tra parentesi vengono valutate per prime, `2 * (3-1)` fa 4 e `(1+1)**(5-2)` fa 8. Puoi usare le parentesi anche per rendere un'espressione più facile da leggere, come in `(minute * 100) / 60`, anche se il risultato non cambia.
 - L'*E*levamento a potenza viene subito dopo per precedenza, quindi
     `2**1+1` fa 3, non 4, e `3*1**3` fa 3, non 27.
 - La *M*oltiplicazione e la *D*ivisione hanno
@@ -292,7 +296,7 @@ Quando in un'espressione compare più di un operatore, l'ordine di valutazione d
 - Gli operatori con la stessa precedenza vengono valutati da sinistra a destra:
     l'espressione `5-3-1` fa 1, non 3, perché `5-3` viene calcolato per primo e poi `1` viene sottratto da `2`.
 
-Nel dubbio, metti sempre le parentesi nelle espressioni, per essere sicuro che i calcoli vengano eseguiti nell'ordine che intendi.
+Nel dubbio, utilizza sempre le parentesi nelle espressioni, per essere sicuro che i calcoli vengano eseguiti nell'ordine che intendi.
 
 Operatore modulo
 ----------------
@@ -322,7 +326,7 @@ Operazioni con le stringhe
 
 \index{stringa!operazione}
 \index{operatore!stringa}
-L'operatore `+` funziona con le stringhe, ma non è un'addizione in senso matematico. Esegue invece la *concatenazione*, cioè unisce le stringhe attaccandole una di seguito all'altra. Ad esempio:
+L'operatore `+` viene utilizzato anche con le stringhe, ma non è un'addizione in senso matematico. Esegue invece la *concatenazione*, cioè unisce le stringhe attaccandole una di seguito all'altra. Ad esempio:
 \index{concatenazione}
 
 
@@ -338,7 +342,7 @@ L'operatore `+` funziona con le stringhe, ma non è un'addizione in senso matema
 ~~~~
 
 
-Anche l'operatore `*` funziona con le stringhe: moltiplica il contenuto di una stringa per un intero. Ad esempio:
+Anche l'operatore `*` può essere utilizzato con le stringhe: moltiplica il contenuto di una stringa per un intero. Ad esempio:
 
 ~~~~ {.python}
 >>> first = 'Test '
@@ -352,7 +356,7 @@ Chiedere un input all'utente
 -------------------------
 
 \index{input da tastiera}
-A volte vorremmo ricevere dall'utente il valore di una variabile, tramite la tastiera. Python fornisce una funzione built-in chiamata `input` che prende l'input dalla tastiera^[In Python 2, questa funzione si chiamava `raw_input`.]. Quando questa funzione viene chiamata, il programma si ferma e aspetta che l'utente digiti qualcosa. Quando l'utente preme `Invio` o `Enter`, il programma riprende e `input` restituisce come stringa ciò che l'utente ha digitato.
+A volte vorremmo ricevere dall'utente il valore di una variabile, tramite la tastiera. Python ti mette a disposizione la funzione chiamata `input` che prende l'input dalla tastiera^[In Python 2, questa funzione si chiamava `raw_input`.]. Quando questa funzione viene chiamata, il programma si ferma e aspetta che l'utente digiti qualcosa. Quando l'utente preme `Invio` (o `Enter`), il programma riprende e `input` restituisce come stringa ciò che l'utente ha digitato.
 \index{Python 2}
 
 
@@ -364,7 +368,7 @@ Una sciocchezza qualsiasi
 ~~~~
 
 
-Prima di ricevere l'input dall'utente, è una buona idea stampare un prompt che gli dica cosa inserire. Puoi passare a `input` una stringa, che viene visualizzata all'utente prima che il programma si fermi ad aspettare l'input:
+Prima di ricevere l'input dall'utente, è una buona idea mostrare un prompt che gli dica cosa inserire. Puoi passare a `input` una stringa, che viene visualizzata all'utente prima che il programma si fermi ad aspettare l'input:
 \index{prompt}
 
 
@@ -377,7 +381,7 @@ Chuck
 ~~~~
 
 
-La sequenza `\n` alla fine del prompt rappresenta un *newline* (carattere di fine riga), un carattere speciale che manda a capo il testo. Ecco perché l'input dell'utente appare sotto il prompt.\index{newline}\index{a capo}
+`\n` alla fine del prompt rappresenta un *newline* (carattere di fine riga), un carattere speciale che manda a capo il testo. Ecco perché l'input dell'utente appare sotto il prompt.\index{newline}\index{a capo}
 
 Se ti aspetti che l'utente digiti un intero, puoi provare a convertire il valore di ritorno in `int` con la funzione `int()`:
 
@@ -393,19 +397,19 @@ Qual è la velocità massima che può raggiungere una rondine?
 ~~~~
 
 
-Ma se l'utente digita qualcosa di diverso da una stringa composta da cifre, ottieni un errore:
+Ma se l'utente digita qualcosa di diverso da una stringa composta da cifre, incorrerai in un errore:
 
 ~~~~ {.python}
 >>> speed = input(prompt)
 Qual è la velocità massima che può raggiungere una rondine?
-Be', dipende. Una rondine africana o europea?
+Mmm, dipende. Una rondine africana o europea?
 >>> int(speed)
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
     int(speed)
     ~~~^^^^^^^
 ValueError: invalid literal for int() with
-base 10: "Be', dipende. Una rondine africana o europea?"
+base 10: 'Mmm, dipende. Una rondine africana o europea?'
 ~~~~
 
 
@@ -417,9 +421,9 @@ Commenti
 --------
 
 \index{commento}
-Man mano che diventano più grandi e complicati, i programmi diventano anche più difficili da leggere. I linguaggi formali sono densi, e spesso è difficile guardare un pezzo di codice e capire cosa fa, o perché.
+Man mano che diventano più grandi e complicati, i programmi diventano anche più difficili da leggere. I linguaggi formali sono densi, e spesso è difficile leggere un pezzo di codice e capire cosa fa, o perché.
 
-Per questo è una buona idea aggiungere ai programmi delle note che spiegano in linguaggio naturale cosa fa il programma. Queste note si chiamano *commenti* e in Python iniziano con il simbolo `#`:
+Per questo è una buona idea aggiungere ai programmi delle note che spiegano in linguaggio naturale cosa fa il programma. Queste note si chiamano *commenti* e in Python iniziano sempre con il simbolo `#`:
 
 ~~~~ {.python}
 # calcola la percentuale dell'ora che è trascorsa
@@ -436,7 +440,7 @@ percentage = (minute * 100) / 60     # percentuale di un'ora
 
 Tutto ciò che è compreso tra `#` e la fine della riga viene ignorato e non ha alcun effetto sul programma.
 
-I commenti sono utili soprattutto quando documentano aspetti non ovvi del codice. È ragionevole presumere che chi legge riesca a capire *cosa* fa il codice; è molto più utile spiegare *perché*.
+I commenti sono utili soprattutto quando documentano aspetti non ovvi del codice. Anche se è ragionevole presumere che chi legge riesca a capire *cosa* fa il codice, è meglio spiegarne il *perché*.
 
 Questo commento ripete ciò che dice il codice ed è inutile:
 
@@ -452,13 +456,13 @@ v = 5     # velocità in metri al secondo.
 ~~~~
 
 
-Dei buoni nomi di variabili possono ridurre il bisogno di commenti, ma i nomi lunghi possono rendere difficili da leggere le espressioni complesse, quindi bisogna trovare un compromesso.  
+Dei buoni nomi di variabili possono ridurre il bisogno di commenti, ma i nomi lunghi possono rendere difficili da leggere le espressioni complesse, quindi va trovato un compromesso.  
 
 Scegliere nomi mnemonici per le variabili
 --------------------------------
 
 \index{mnemonico}
-Purché tu segua le semplici regole sui nomi delle variabili ed eviti le parole riservate, hai molta scelta quando dai un nome alle variabili. All'inizio questa scelta può confondere, sia quando leggi un programma sia quando scrivi i tuoi. Ad esempio, i tre programmi seguenti sono identici in ciò che fanno, ma molto diversi quando li leggi e cerchi di capirli.
+Purché tu segua le semplici regole sui nomi delle variabili ed eviti le parole riservate, hai molta libertà nel dare un nome alle variabili. All'inizio questa libertà può confondere, sia quando leggi un programma sia quando scrivi i tuoi. Ad esempio, i tre programmi seguenti sono identici in ciò che fanno, ma molto diversi quando cerchi di capire a cosa servono.
 
 ~~~~ {.python}
 a = 35.0
@@ -488,13 +492,13 @@ print(x1q3p9afd)
 ~~~~
 
 
-Per l'interprete Python questi tre programmi sono *esattamente uguali*, ma gli esseri umani li vedono e li capiscono in modo molto diverso. Gli esseri umani capiscono più in fretta l'*intento* del secondo programma, perché il programmatore ha scelto nomi di variabili che rispecchiano ciò che intende memorizzare in ciascuna variabile.
+Per l'interprete Python questi tre programmi sono *esattamente uguali*, ma gli esseri umani li vedono e li capiscono in modo molto diverso. Un utente capirà più in fretta l'*intento* del secondo programma, perché il programmatore ha scelto nomi di variabili che rispecchiano ciò che intende memorizzare in ciascuna variabile.
 
-Chiamiamo questi nomi di variabili scelti con saggezza "nomi mnemonici per le variabili". La parola *mnemonico*^[Vedi https://www.treccani.it/vocabolario/mnemonico/ per una descrizione estesa della parola "mnemonico".] significa "che aiuta la memoria". Scegliamo nomi mnemonici per le variabili perché ci aiutino a ricordare il motivo per cui le abbiamo create.
+Chiamiamo questi nomi di variabili scelti con saggezza "nomi mnemonici per le variabili". La parola *mnemonico* significa "che aiuta la memoria". Scegliamo nomi mnemonici per le variabili perché ci aiutino a ricordare il motivo per cui le abbiamo create.
 
 Tutto questo sembra ottimo, ed è davvero una buona idea usare nomi mnemonici per le variabili; però questi nomi possono ostacolare un programmatore alle prime armi quando cerca di analizzare e capire il codice. Il motivo è che i programmatori principianti non hanno ancora imparato a memoria le parole riservate (sono solo 35), e a volte le variabili con nomi troppo descrittivi cominciano a sembrare parte del linguaggio, e non semplici nomi di variabili scelti bene.
 
-Dai una rapida occhiata al seguente codice Python di esempio, che scorre alcuni dati. Tratteremo presto i cicli, ma per ora prova solo a decifrare cosa significa:
+Analizza il seguente codice Python, che scorre alcuni dati. Tratteremo presto i cicli, ma per ora prova solo a decifrare cosa significa:
 
 ~~~~ {.python}
 for word in words:
@@ -502,9 +506,9 @@ for word in words:
 ~~~~
 
 
-Cosa succede qui? Quali token (`for`, `word`, `in`, ecc.) sono parole riservate e quali sono solo nomi di variabili? Python capisce a un livello fondamentale il concetto di parole? I programmatori principianti faticano a distinguere quali parti del codice *devono* essere uguali a questo esempio e quali sono semplicemente scelte del programmatore.
+A cosa serve? Come funziona? Quali token (`for`, `word`, `in`, ecc.) sono parole riservate e quali sono solo nomi di variabili? Python capisce a un livello fondamentale il concetto di parole (`word`)? I principianti faticano a distinguere quali parti del codice *devono* essere uguali a questo esempio e quali sono semplicemente scelte del programmatore.
 
-Il seguente codice equivale al precedente:
+Questo script equivale al precedente:
 
 ~~~~ {.python}
 for slice in pizza:
@@ -512,11 +516,11 @@ for slice in pizza:
 ~~~~
 
 
-Per il programmatore alle prime armi è più facile guardare questo codice e capire quali parti sono parole riservate definite da Python e quali sono semplicemente nomi di variabili scelti dal programmatore. È abbastanza chiaro che Python non ha alcuna comprensione di fondo delle pizze e dei tranci (slice), né del fatto che una pizza è composta da un insieme di uno o più tranci.
+Per chi è alle prime armi è più facile guardare questo codice e capire quali parti sono parole riservate di Python e quali sono semplicemente nomi di variabili scelti dal programmatore. È abbastanza chiaro che Python non ha alcuna consapevolezza delle pizze e dei tranci (slice), né del fatto che una pizza è composta da uno o più tranci.
 
 Ma se il nostro programma serve davvero a leggere dati e a cercare parole in quei dati, `pizza` e `slice` sono nomi di variabili ben poco mnemonici. Sceglierli come nomi di variabili distrae dal significato del programma.
 
-Dopo un periodo piuttosto breve conoscerai le parole riservate più comuni e comincerai a vedertele saltare agli occhi:
+Tra non molto, le parole riservate più comuni comincerai a vederle saltare agli occhi:
 
 <pre>
 <b>for</b> word <b>in</b> words<b>:</b>
@@ -530,15 +534,15 @@ Dopo un periodo piuttosto breve conoscerai le parole riservate più comuni e com
 \end{Verbatim}
 ```
 
-Le parti del codice definite da Python (`for`, `in`, `print` e `:`) sono in grassetto, mentre le variabili scelte dal programmatore (`word` e `words`) non lo sono. Molti editor di testo conoscono la sintassi di Python e colorano le parole riservate in modo diverso, per darti degli indizi che aiutano a tenere distinte le variabili e le parole riservate. Dopo un po' comincerai a leggere Python e a stabilire rapidamente cos'è una variabile e cos'è una parola riservata.
+Le parti del codice definite da Python (`for`, `in`, `print` e `:`) sono in grassetto, mentre le variabili scelte dal programmatore (`word` e `words`) non lo sono. Molti editor di testo conoscono la sintassi di Python e colorano le parole riservate in modo diverso, per aiutarti a tenere distinte le variabili e le parole riservate. Dopo un po' comincerai a interpretare correttamente Python e a stabilire rapidamente cos'è una variabile e cos'è una parola riservata.
 
 Debug
 ---------
 
 \index{debug}
-A questo punto, l'errore di sintassi che hai più probabilità di fare è un nome di variabile non valido, come `class` e `yield`, che sono parole chiave, o `odd~job` e `US$`, che contengono caratteri non ammessi.\index{errore di sintassi}\index{errore!sintassi}
+A questo punto, l'errore di sintassi che hai più probabilità di fare è un nome di variabile non valido, come `class` e `yield`, che sono parole chiave, o `odd~job` e `US$`, che contengono caratteri non ammessi (`~`, `$`).\index{errore di sintassi}\index{errore!sintassi}
 
-Se inserisci uno spazio in un nome di variabile, Python pensa che siano due operandi senza un operatore:
+Se invece inserisci uno spazio in un nome di variabile, Python penserà che siano due operandi senza un operatore:
 
 ~~~~ {.python}
 >>> bad name = 5
@@ -549,9 +553,9 @@ SyntaxError: invalid syntax
 ~~~~
 
 
-Per gli errori di sintassi, i messaggi di errore non aiutano molto. Il messaggio più comune è `SyntaxError: invalid syntax`, che non è molto informativo.\index{messaggio di errore}\index{uso prima della definizione}\index{eccezione}\index{errore di runtime}\index{errore!runtime}
+Per gli errori di sintassi, i messaggi di errore non sono di molto aiuto. Il messaggio più comune è `SyntaxError: invalid syntax`, che non è molto informativo.\index{messaggio di errore}\index{uso prima della definizione}\index{eccezione}\index{errore di runtime}\index{errore!runtime}
 
-L'errore di runtime che hai più probabilità di fare è l'*uso prima della definizione* (use before def), cioè cercare di usare una variabile prima di averle assegnato un valore. Può succedere se sbagli a scrivere il nome di una variabile:
+L'errore di runtime più comune è l'*uso prima della definizione* (use before def) di una variabile, cioè cercare di usarla prima di averle assegnato un valore. Può capitare se sbagli a scrivere il nome di una variabile:
 
 ~~~~ {.python}
 >>> principal = 327.68
@@ -564,7 +568,7 @@ NameError: name 'principle' is not defined. Did you mean: 'principal'?
 ~~~~
 
 
-I nomi delle variabili distinguono tra maiuscole e minuscole (sono case-sensitive), quindi `LaTeX` non è la stessa cosa di `latex`.\index{maiuscole e minuscole!nome di variabile}\index{errore semantico}\index{errore!semantico}
+Ricorda che i nomi delle variabili distinguono tra maiuscole e minuscole (sono case-sensitive), quindi `LaTeX` è diverso da `latex`.\index{maiuscole e minuscole!nome di variabile}\index{errore semantico}\index{errore!semantico}
 
 A questo punto la causa più probabile di un errore semantico è l'ordine delle operazioni. Ad esempio, per valutare $1/2\pi$ potresti essere tentato di scrivere:
 
@@ -573,7 +577,7 @@ A questo punto la causa più probabile di un errore semantico è l'ordine delle 
 ~~~~
 
 
-Ma la divisione viene eseguita per prima, quindi otterresti $\pi / 2$, che non è la stessa cosa! Python non ha modo di sapere cosa intendevi scrivere, quindi in questo caso non ottieni un messaggio di errore: ottieni solo il risultato sbagliato.
+Dato che la divisione viene eseguita per prima, otterrai $\pi / 2$, che non è la stessa cosa! Python non ha modo di sapere cosa intendevi scrivere, quindi in questo caso non verrà mostrato un messaggio di errore; verrà mostrato solo il risultato sbagliato.
 \index{ordine delle operazioni}
 
 Glossario
@@ -584,7 +588,7 @@ Glossario
 \index{assegnazione}
 
 **Commento**
-: Un'informazione, contenuta in un programma, destinata ad altri programmatori (o a chiunque legga il codice sorgente) e senza alcun effetto sull'esecuzione del programma.
+: Un'informazione, contenuta in un programma, destinata a chiunque legga il codice sorgente, senza alcun effetto sull'esecuzione del programma.
 \index{commento}
 
 **Concatenare**
@@ -603,16 +607,12 @@ Glossario
 : Una sezione di codice che rappresenta un comando o un'azione. Finora le istruzioni che abbiamo visto sono le assegnazioni e l'istruzione di espressione `print`.
 \index{istruzione}
 
-**Mnemonico**
-: Relativo a ciò che aiuta la memoria. Spesso diamo alle variabili nomi mnemonici per aiutarci a ricordare cos'è memorizzato nella variabile.
-\index{mnemonico}
-
 **Operando**
 : Uno dei valori a cui si applica un operatore.
 \index{operando}
 
 **Operatore**
-: Un simbolo speciale che rappresenta un calcolo semplice, come l'addizione, la moltiplicazione o la concatenazione di stringhe.
+: Un simbolo speciale che viene utilizzato per fare operazioni, come l'addizione, la moltiplicazione o la concatenazione di stringhe.
 \index{operatore}
 
 **Operatore modulo**
@@ -621,7 +621,7 @@ Glossario
 \index{operatore!modulo}
 
 **Parola chiave**
-: Una parola riservata che il compilatore usa per analizzare un programma; non puoi usare parole chiave come `if`, `def` e `while` come nomi di variabili.
+: Una parola riservata che l'interprete usa per analizzare un programma; non puoi usare parole chiave come `if`, `def` e `while` come nomi di variabili.
 \index{parola chiave}
 
 **Regole di precedenza**
@@ -634,7 +634,7 @@ Glossario
 \index{stringa}
 
 **Tipo**
-: Una categoria di valori. I tipi che abbiamo visto finora sono gli interi (tipo `int`), i numeri in virgola mobile (tipo `float`) e le stringhe (tipo `str`).
+: Una categoria di valori. I tipi che abbiamo visto finora sono gli interi (`int`), i numeri in virgola mobile (`float`) e le stringhe (`str`).
 \index{tipo}
 
 **Valore**
@@ -646,11 +646,11 @@ Glossario
 \index{valutare}
 
 **Variabile**
-: Un nome che si riferisce a un valore.
+: Un nome collegato a un valore. Il programma usa il nome per recuperare il valore o per sostituirlo con uno nuovo.
 \index{variabile}
 
 **Virgola mobile**
-: Un tipo di dato che rappresenta numeri con una parte frazionaria.
+: Il modo in cui il computer rappresenta i numeri con una parte decimale, come `3.2` o `0.5`; in Python sono valori di tipo `float`.
 \index{virgola mobile}
 
 Esercizi
@@ -672,10 +672,12 @@ Inserisci la tariffa: 2.75
 Paga: 96.25
 ~~~~
 
+Quando rispondi al programma, scrivi la tariffa con il punto (`2.75`): con la virgola Python non riesce a convertirla in un numero.
+
 
 Per ora non ci preoccuperemo di fare in modo che la paga abbia esattamente due cifre decimali. Se vuoi, puoi giocare con la funzione built-in `round` di Python per arrotondare correttamente la paga risultante a due cifre decimali.   
 
-**Esercizio 4:** Supponiamo di eseguire le seguenti istruzioni di assegnazione:
+**Esercizio 4:** Esegui le seguenti istruzioni di assegnazione:
 
 ~~~~
 width = 17
@@ -696,28 +698,28 @@ Per ciascuna delle seguenti espressioni, scrivi il valore dell'espressione e il 
 
 Usa l'interprete Python per controllare le tue risposte.
 
-**Esercizio 5:** Scrivi un programma che chieda all'utente una temperatura in gradi Celsius, la converta in gradi Fahrenheit e stampi la temperatura convertita.
+**Esercizio 5:** Scrivi un programma che chieda all'utente una temperatura in gradi Celsius, la converta in gradi Fahrenheit e mostri il nuovo valore della temperatura.
 
 Facciamolo assieme
 ------------------
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Alla fine di questo esercizio avrai scritto un programma che chiede all'utente il nome e l'età e calcola in che anno compirà 100 anni. Metterai insieme le variabili, la funzione `input`, la conversione con `int()` e la concatenazione di stringhe.
+Alla fine di questo esercizio avrai scritto un programma che chiede all'utente il nome e l'età e calcola in che anno compirà 100 anni. Saranno utilizzate le variabili, la funzione `input`, la conversione con `int()` e la concatenazione di stringhe.
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Crea un file chiamato `secolo.py`.
+1.  Crea un file di testo e chiamalo `secolo.py`. Puoi farlo utilizzando un editor di testo come Notepad, Notepad++, Sublime Text, ecc. Quando salvi, controlla che il nome del file finisca con `.py` e non con `.py.txt`.
 
-2.  Chiedi il nome all'utente con `input()` e memorizzalo in una variabile `name`.
+2.  Nella prima istruzione chiedi il nome all'utente con `input()` e memorizzalo nella variabile `name`.
 
-3.  Chiedi l'età con `input()`. Metti la chiamata a `input()` dentro `int(...)`, così la risposta viene subito convertita in un numero intero, e memorizza il risultato in una variabile `age`.
+3.  Chiedi l'età con `input()`. Inserisci `input()` dentro `int(...)`, così l'età sarà subito convertita in un numero intero, e memorizza il risultato nella variabile `age`.
 
 4.  Calcola quanti anni mancano ai 100 con `100 - age` e memorizza il risultato in `years_to_century`.
 
-5.  Supponi che l'anno corrente sia il 2026 e calcola l'anno in cui l'utente compirà 100 anni: somma `years_to_century` all'anno corrente.
+5.  Supponi che l'anno corrente sia il 2027 e calcola l'anno in cui l'utente compirà 100 anni: somma `years_to_century` all'anno corrente.
 
-6.  Stampa un saluto e poi l'anno, unendo testo e valori con l'operatore `+`. Per unire un numero a una stringa devi prima trasformare il numero in una stringa con la funzione `str()`: ad esempio `str(2096)` restituisce la stringa `'2096'`. Vedrai meglio la funzione `str()` nel Capitolo 4.
+6.  Stampa un saluto e poi l'anno, unendo testo e valori con l'operatore `+`. Per unire un numero a una stringa devi prima trasformare il numero in una stringa con la funzione `str()`: ad esempio `str(2097)` restituisce la stringa `'2097'`. Vedremo meglio la funzione `str()` nel Capitolo 4.
 
 7.  Esegui il programma con `python secolo.py` (su Linux e macOS il comando è di solito `python3 secolo.py`) e rispondi alle due domande.
 
@@ -727,7 +729,7 @@ Alla fine di questo esercizio avrai scritto un programma che chiede all'utente i
 name = input("Come ti chiami? ")
 age = int(input("Quanti anni hai? "))
 years_to_century = 100 - age
-current_year = 2026
+current_year = 2027
 century_year = current_year + years_to_century
 print("Ciao " + name + "!")
 print("Compirai 100 anni nel " + str(century_year) + ".")
@@ -740,7 +742,7 @@ $ python secolo.py
 Come ti chiami? Gaia
 Quanti anni hai? 30
 Ciao Gaia!
-Compirai 100 anni nel 2096.
+Compirai 100 anni nel 2097.
 ~~~~
 
 Prova da solo
@@ -748,7 +750,7 @@ Prova da solo
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Scrivi una piccola calcolatrice. Chiedi all'utente due numeri interi con `input()` e convertili con `int()`. Poi stampa la loro somma, la differenza, il prodotto, il quoziente e il resto (operatore `%`), una riga per ciascuno.
+Progetta una piccola calcolatrice. Chiedi all'utente due numeri interi con `input()` e convertili con `int()`. Poi stampa la loro somma, la differenza, il prodotto, il quoziente e il resto (operatore `%`), una riga per ciascuno.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 
@@ -775,7 +777,7 @@ Quoziente: 3.3333333333333335
 Resto: 1
 ~~~~
 
-Il quoziente ha il punto decimale anche se `10` e `3` sono interi: in Python 3 l'operatore `/` dà sempre un numero in virgola mobile (per il quoziente intero senza parte decimale si usa `//`).
+Il quoziente ha il punto decimale anche se `10` e `3` sono interi: in Python 3 l'operatore `/` dà sempre un numero in virgola mobile (per il quoziente intero senza parte decimale devi usare `//`).
 
 Scrivere Python nel modo giusto
 -------------------------------
@@ -783,10 +785,10 @@ Scrivere Python nel modo giusto
 +--------------------------------------+--------------------------------------+
 | Fai                                  | Non fare                             |
 +======================================+======================================+
-| - Usa nomi che dicono cosa contiene  | - Nomi di una sola lettera quando il |
-|   la variabile.                      |   valore ha un significato preciso.  |
-| - Scrivi i nomi in minuscolo, con    | - Riusare lo stesso nome per cose    |
-|   l'underscore se sono più parole.   |   diverse nel programma.             |
+| - Usa nomi che indicano cosa         | - Nomi di una sola lettera quando il |
+|   contiene la variabile.             |   valore ha un significato preciso.  |
+| - Scrivi i nomi in minuscolo, usando | - Riusare lo stesso nome per         |
+|   l'underscore se sono più parole.   |   questioni diverse nel programma.   |
 +--------------------------------------+--------------------------------------+
 
 Un esempio:

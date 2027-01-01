@@ -277,10 +277,10 @@ In precedenza abbiamo visto un segmento di codice in cui usavamo le funzioni `in
 >>> prompt = "Qual è la velocità massima che può raggiungere una rondine?\n"
 >>> speed = input(prompt)
 Qual è la velocità massima che può raggiungere una rondine?
-Be', dipende. Una rondine africana o europea?
+Mmm, dipende. Una rondine africana o europea?
 >>> int(speed)
 ValueError: invalid literal for int() with
-base 10: "Be', dipende. Una rondine africana o europea?"
+base 10: 'Mmm, dipende. Una rondine africana o europea?'
 >>>
 ~~~~
 
