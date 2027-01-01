@@ -584,7 +584,7 @@ Glossario
 \index{scorrimento}
 
 **Sequenza**
-: Un insieme ordinato, cioè un insieme di valori in cui ogni valore è identificato da un indice intero.
+: Un insieme ordinato di valori, ognuno identificato da un indice intero. Una stringa, ad esempio, è una sequenza di caratteri.
 \index{sequenza}
 
 **Slice**
