@@ -416,11 +416,11 @@ Nell'ultima riga di codice chiamiamo prima `lower` e poi `startswith`, per contr
 \index{metodo count}
 \index{metodo!count}
 
-**Esercizio 4:** C'è un metodo delle stringhe chiamato `count` che è simile alla funzione dell'esercizio precedente. Leggi la documentazione di questo metodo su:
+**Esercizio 4:** Tra i metodi che possiamo usare con le stringhe c'è `count`, simile alla funzione `count` che hai scritto nell'Esercizio 3. Puoi leggere la documentazione di questo metodo su:
 
 <https://docs.python.org/library/stdtypes.html#string-methods>
 
-Scrivi un'invocazione che conti il numero di volte in cui la lettera `a` compare in `'banana'`.
+Ora usa il metodo `count` per contare quante volte la lettera `a` compare nella stringa `'banana'`.
 
 Analisi delle stringhe
 ---------------
