@@ -555,7 +555,7 @@ Glossario
 \index{flag}
 
 **Immutabile**
-: Relativo a una sequenza ai cui elementi non si può assegnare un valore.
+: Si dice di una sequenza i cui elementi non possono essere modificati. Le stringhe, ad esempio, sono immutabili.
 \index{immutabilità}
 
 **Indice**
