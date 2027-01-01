@@ -563,7 +563,7 @@ Glossario
 \index{indice}
 
 **Invocazione**
-: Un'istruzione che chiama un metodo.
+: La chiamata di un metodo, ad esempio `word.upper()`.
 \index{invocazione}
 
 **Metodo**
