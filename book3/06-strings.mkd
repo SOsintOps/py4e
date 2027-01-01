@@ -389,7 +389,7 @@ Spesso abbiamo bisogno di togliere gli spazi bianchi all'inizio e/o alla fine di
 'Here we go'
 ~~~~
 
-Alcuni metodi, come `startswith`, restituiscono valori booleani.
+Alcuni metodi restituiscono un valore booleano. Ad esempio, `startswith` controlla se una stringa inizia con il testo che gli passiamo:
 
 ~~~~ {.python}
 >>> line = 'Have a nice day'
@@ -399,7 +399,7 @@ True
 False
 ~~~~
 
-Noterai che `startswith` richiede che maiuscole e minuscole corrispondano, quindi a volte prendiamo una riga e la convertiamo tutta in minuscolo con il metodo `lower` prima di fare qualsiasi controllo.
+Il secondo risultato è `False` perché `startswith` distingue tra maiuscole e minuscole. Per questo a volte, prima del controllo, convertiamo tutta la stringa in minuscolo con il metodo `lower`:
 
 ~~~~ {.python}
 >>> line = 'Have a nice day'
