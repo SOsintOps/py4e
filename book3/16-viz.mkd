@@ -27,7 +27,7 @@ Il primo problema da risolvere è che queste API di geocodifica hanno un *limite
 
 \index{cache}
 
-Nella prima fase prendiamo i dati di input del "sondaggio", nel file `where.data`, li leggiamo una riga alla volta, recuperiamo da OpenStreetMap le informazioni geocodificate e le memorizziamo in un database, `opengeo.sqlite`. Per ogni località inserita da un utente, prima di usare l'API di geocodifica controlliamo semplicemente se abbiamo già i dati di quella riga di input. Il database funziona da "cache" locale dei dati di geocodifica, per essere sicuri di non chiedere mai a OpenStreetMap due volte gli stessi dati.
+Nella prima fase prendiamo i dati di input del "sondaggio", nel file `where.data`, li leggiamo una riga alla volta, recuperiamo da OpenStreetMap le informazioni geocodificate e le memorizziamo in un database, `opengeo.sqlite`. Per ogni località inserita da un utente, prima di usare l'API di geocodifica, controlliamo semplicemente se abbiamo già i dati di quella riga di input. Il database funziona da "cache" locale dei dati di geocodifica, per essere sicuri di non chiedere mai a OpenStreetMap due volte gli stessi dati.
 
 Puoi riavviare da zero il processo in qualsiasi momento eliminando il file `opengeo.sqlite`.
 
@@ -64,7 +64,7 @@ Recuperati 866 caratteri {"type":"FeatureColl
 
 Le prime sei località sono già nel database, quindi vengono saltate. Il programma scorre i dati fino al punto in cui trova località nuove e comincia a recuperarle.
 
-Il programma `geoload.py` si può fermare in qualsiasi momento, e c'è un contatore che puoi usare per limitare il numero di chiamate all'API di geocodifica a ogni esecuzione. Dato che `where.data` contiene solo qualche centinaio di elementi, non dovresti raggiungere il limite delle richieste; ma se avessi più dati, potrebbero servire diverse esecuzioni perché il database contenga tutti i dati geocodificati dell'input.
+Il programma `geoload.py` si può fermare in qualsiasi momento, e c'è un contatore che puoi usare per limitare il numero di chiamate all'API di geocodifica a ogni esecuzione. Dato che `where.data` contiene solo qualche centinaio di elementi, non dovresti raggiungere il limite di utilizzo; ma il programma si ferma dopo un centinaio di località nuove, quindi serviranno alcune esecuzioni perché il database contenga tutti i dati geocodificati dell'input.
 
 Una volta caricati alcuni dati in `opengeo.sqlite`, puoi visualizzarli con il programma `geodump.py`. Il programma legge il database e scrive il file `where.js` con la località, la latitudine e la longitudine, in forma di codice JavaScript eseguibile.
 
@@ -254,7 +254,7 @@ Il bello è che, una volta scansionati tutti i messaggi e messi in `content.sqli
 
 I dati di `content.sqlite` sono piuttosto grezzi, hanno un modello dei dati inefficiente e non sono compressi. La scelta è voluta: così puoi esaminare `content.sqlite` con il DB Browser for SQLite per fare il debug dei problemi della scansione. Eseguire query su questo database sarebbe una cattiva idea, perché sarebbero piuttosto lente.
 
-Il secondo processo consiste nell'eseguire il programma `gmodel.py`. Il programma legge i dati grezzi da `content.sqlite` e produce nel file `index.sqlite` una versione dei dati ripulita e ben modellata. Il file `index.sqlite` sarà molto più piccolo di `content.sqlite` (spesso 10 volte più piccolo), perché il programma comprime anche il testo delle intestazioni e del corpo.
+Il secondo processo consiste nell'eseguire il programma `gmodel.py`. Il programma legge i dati grezzi da `content.sqlite` e produce nel file `index.sqlite` una versione dei dati ripulita e ben modellata. Il file `index.sqlite` sarà molto più piccolo di `content.sqlite` (spesso dieci volte più piccolo), perché il programma comprime anche il testo delle intestazioni e del corpo.
 
 Ogni volta che viene eseguito, `gmodel.py` cancella e ricostruisce `index.sqlite`; così puoi regolare i parametri del programma e modificare le tabelle di mappatura in `mapping.sqlite` per mettere a punto la pulizia dei dati. Ecco un esempio di esecuzione di `gmodel.py`. Il programma stampa una riga ogni 250 messaggi di posta elaborati, così puoi vedere che il lavoro va avanti: l'esecuzione può durare un bel po', perché c'è quasi un gigabyte di dati di posta da elaborare.
 
@@ -329,6 +329,7 @@ Con il file `gword.py` puoi produrre una semplice visualizzazione della frequenz
 ~~~~
 Intervallo dei conteggi: 33229 129
 Output scritto in gword.js
+Apri gword.htm in un browser per vedere la visualizzazione
 ~~~~
 
 Il programma produce il file `gword.js`, che puoi visualizzare con `gword.htm` per ottenere una *nuvola di parole* (word cloud) simile a quella all'inizio di questa sezione.
@@ -342,6 +343,7 @@ Le 10 organizzazioni principali
 'unicon.net', 'tfd.co.uk', 'berkeley.edu', 'longsight.com',
 'stanford.edu', 'ox.ac.uk']
 Output scritto in gline.js
+Apri gline.htm per visualizzare i dati
 ~~~~
 
 L'output viene scritto in `gline.js`, che si visualizza con `gline.htm`.
@@ -420,7 +422,7 @@ Prova da solo
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Il programma `geoload.py` di questo capitolo usa il database come cache: prima di chiamare l'API di geocodifica controlla se ha già i dati di una località. Prova la stessa idea con un dizionario usato come cache. Scrivi una funzione `calculate_square(number)` che prima controlla se il numero è già nella cache: se c'è, restituisce subito il suo quadrato senza ricalcolarlo; altrimenti lo calcola, lo memorizza nella cache e lo restituisce. Chiama la funzione su una lista di numeri con qualche ripetizione e stampa, per ogni numero, se il risultato era già nella cache o è stato calcolato. Per simulare un calcolo lento, prima di calcolare il quadrato ferma il programma per due decimi di secondo con `time.sleep(0.2)` (hai visto `time.sleep()` nel Capitolo 12). Alla fine stampa quanti valori distinti sono stati calcolati davvero.
+Il programma `geoload.py` di questo capitolo usa il database come cache: prima di chiamare l'API di geocodifica, controlla se ha già i dati di una località. Prova la stessa idea con un dizionario usato come cache. Scrivi una funzione `calculate_square(number)` che prima controlla se il numero è già nella cache: se c'è, restituisce subito il suo quadrato senza ricalcolarlo; altrimenti lo calcola, lo memorizza nella cache e lo restituisce. Chiama la funzione su una lista di numeri con qualche ripetizione e stampa, per ogni numero, se il risultato era già nella cache o è stato calcolato. Per simulare un calcolo lento, prima di calcolare il quadrato, ferma il programma per due decimi di secondo con `time.sleep(0.2)` (hai visto `time.sleep()` nel Capitolo 12). Alla fine stampa quanti valori distinti sono stati calcolati davvero.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 

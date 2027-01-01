@@ -273,7 +273,7 @@ La colonna `artist_id` è un intero e, secondo la convenzione sui nomi, è una *
 
 \index{SQL!JOIN}
 \index{SQL!ON}
-Ora seguiamo le regole della normalizzazione del database, ma quando vogliamo estrarre i dati dal database non vogliamo vedere il `42`: vogliamo vedere il nome e il colore degli occhi dell'artista. Per farlo usiamo la parola chiave `JOIN` nell'istruzione `SELECT`.
+Ora seguiamo le regole della normalizzazione del database, ma quando vogliamo estrarre i dati dal database, non vogliamo vedere il `42`: vogliamo vedere il nome e il colore degli occhi dell'artista. Per farlo usiamo la parola chiave `JOIN` nell'istruzione `SELECT`.
 
 ~~~~ {.sql}
 SELECT title, plays, name, eyes
@@ -321,7 +321,7 @@ Creare automaticamente le chiavi primarie
 \index{chiave primaria}
 \index{autoincremento}
 \index{SQL!UNIQUE}
-Nell'esempio precedente abbiamo assegnato a Frank, in modo arbitrario, la chiave primaria `42`. Ma quando inseriamo milioni di righe è comodo che sia il database a generare automaticamente i valori della colonna `id`. Lo otteniamo dichiarando la colonna `id` come `PRIMARY KEY` e omettendo il valore di `id` quando inseriamo la riga:
+Nell'esempio precedente abbiamo assegnato a Frank, in modo arbitrario, la chiave primaria `42`. Ma quando inseriamo milioni di righe, è comodo che sia il database a generare automaticamente i valori della colonna `id`. Lo otteniamo dichiarando la colonna `id` come `PRIMARY KEY` e omettendo il valore di `id` quando inseriamo la riga:
 
 ~~~~ {.sql}
 DROP TABLE IF EXISTS Artist;
@@ -403,7 +403,7 @@ Aggiungere vincoli al database
 
 \index{vincolo}
 \index{SQL!UNIQUE}
-Possiamo usare un indice anche per imporre un vincolo (cioè delle regole) alle operazioni sul database. Il vincolo più comune è il *vincolo di unicità*, che richiede che tutti i valori di una colonna siano univoci. Possiamo aggiungere all'istruzione `CREATE INDEX` la parola chiave facoltativa `UNIQUE`, per chiedere al database di far rispettare il vincolo alle istruzioni SQL. Possiamo eliminare e ricreare l'indice `artist_name` con un vincolo `UNIQUE` in questo modo.
+Possiamo usare un indice anche per imporre un vincolo (cioè delle regole) alle operazioni sul database. Il vincolo più comune è il *vincolo di unicità*, che richiede che tutti i valori di una colonna siano univoci. Possiamo aggiungere all'istruzione `CREATE INDEX` la parola chiave facoltativa `UNIQUE`, per chiedere al database di far rispettare il vincolo alle istruzioni SQL. Possiamo eliminare e ricreare l'indice `artist_name` con un vincolo `UNIQUE` in questo modo:
 
 ~~~~
 DROP INDEX artist_name;
@@ -731,7 +731,7 @@ Come in un esempio precedente, per prima cosa ci assicuriamo di avere una voce n
 Nella tabella `Member` ci limitiamo a inserire i due interi in una riga nuova o in una già esistente, a seconda del vincolo, così non ci ritroviamo con voci duplicate nella tabella `Member` per una data combinazione `user_id` / `course_id`.
 
 \index{SQL!JOIN}
-Per ricostruire i dati delle tre tabelle, usiamo ancora una volta `JOIN` / `ON` per costruire una query `SELECT`. Con il file più piccolo `roster_data_small.json`, il risultato è questo:
+Per ricostruire i dati delle tre tabelle, usiamo ancora una volta `JOIN` / `ON` per costruire una query `SELECT`. Se nel programma sostituisci il nome del file con `roster_data_small.json`, che è più piccolo, il risultato è questo:
 
 ~~~~
 sqlite> SELECT * FROM Course
