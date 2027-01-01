@@ -481,7 +481,7 @@ Alla fine di questo esercizio avrai scritto un programma che apre un file di tes
 
 7.  Dopo il ciclo, stampa i due contatori.
 
-8.  Esegui il programma con `python cerca_parola.py` (su Linux e macOS spesso `python3 cerca_parola.py`).
+8.  Esegui il programma con `python cerca_parola.py` (su Linux e macOS il comando è di solito `python3 cerca_parola.py`).
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -505,7 +505,7 @@ print("Righe totali:", total_lines)
 print("Righe che contengono '" + word + "':", word_lines)
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python cerca_parola.py
@@ -551,7 +551,7 @@ fout.close()
 print("Risultato scritto in risultato.txt")
 ~~~~
 
-Se salvi il programma in `conta_righe.py` e lo esegui con `mbox-short.txt` e `Jira`, stamperà:
+Se salvi il programma in `conta_righe.py` e lo esegui con `mbox-short.txt` e `Jira`, otterrai:
 
 ~~~~
 $ python conta_righe.py
@@ -588,6 +588,8 @@ Scrivere Python nel modo giusto
 |   hai aperto in scrittura.           | - Dare per scontato che il file      |
 |                                      |   abbia sempre il formato previsto.  |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

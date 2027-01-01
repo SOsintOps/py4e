@@ -482,7 +482,7 @@ Alla fine di questo esercizio avrai scritto un programma che estrae con un'espre
 
 5.  Se la lista `zip_code` contiene almeno un elemento (`len(zip_code) > 0`), stampa l'indirizzo e il CAP trovato, cioè `zip_code[0]`. Altrimenti stampa che non è stato trovato nessun CAP.
 
-6.  Esegui il programma con `python estrai_cap.py` (su Linux e macOS spesso `python3 estrai_cap.py`).
+6.  Esegui il programma con `python estrai_cap.py` (su Linux e macOS il comando è di solito `python3 estrai_cap.py`).
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -504,7 +504,7 @@ for address in addresses:
         print(address, '-> nessun CAP trovato')
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python estrai_cap.py
@@ -542,7 +542,7 @@ print('Hashtag trovati:', len(hashtags))
 print('Hashtag distinti:', unique)
 ~~~~
 
-Se salvi il programma in `hashtag.py` e lo esegui, stamperà:
+Se salvi il programma in `hashtag.py` e lo esegui, otterrai:
 
 ~~~~
 $ python hashtag.py
@@ -564,6 +564,8 @@ Scrivere Python nel modo giusto
 |   semplici prima del file intero.    |   o un metodo di stringa come        |
 |                                      |   `split`.                           |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

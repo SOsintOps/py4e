@@ -719,7 +719,7 @@ Alla fine di questo esercizio avrai scritto un programma che chiede all'utente i
 
 6.  Stampa un saluto e poi l'anno, unendo testo e valori con l'operatore `+`. Per unire un numero a una stringa devi prima trasformare il numero in una stringa con la funzione `str()`: ad esempio `str(2096)` restituisce la stringa `'2096'`. Vedrai meglio la funzione `str()` nel Capitolo 4.
 
-7.  Esegui il programma con `python secolo.py` (su Linux e macOS spesso `python3 secolo.py`) e rispondi alle due domande.
+7.  Esegui il programma con `python secolo.py` (su Linux e macOS il comando è di solito `python3 secolo.py`) e rispondi alle due domande.
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -733,7 +733,7 @@ print("Ciao " + name + "!")
 print("Compirai 100 anni nel " + str(century_year) + ".")
 ~~~~
 
-Quando lo esegui e rispondi `Gaia` e `30`, stamperà:
+Quando lo esegui e rispondi `Gaia` e `30`, otterrai:
 
 ~~~~
 $ python secolo.py
@@ -762,7 +762,7 @@ print("Quoziente: " + str(a / b))
 print("Resto: " + str(a % b))
 ~~~~
 
-Se salvi il programma in `calcolatrice.py` e lo esegui con `10` e `3`, stamperà:
+Se salvi il programma in `calcolatrice.py` e lo esegui con `10` e `3`, otterrai:
 
 ~~~~
 $ python calcolatrice.py
@@ -788,6 +788,8 @@ Scrivere Python nel modo giusto
 | - Scrivi i nomi in minuscolo, con    | - Riusare lo stesso nome per cose    |
 |   l'underscore se sono più parole.   |   diverse nel programma.             |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

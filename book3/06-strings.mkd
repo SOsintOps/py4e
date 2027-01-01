@@ -638,7 +638,7 @@ Alla fine di questo esercizio avrai scritto un programma che spezza una data scr
 
 6.  Usa `date.find("/")` per trovare la posizione della prima barra e stampala.
 
-7.  Esegui il programma con `python spezza_data.py` (su Linux e macOS spesso `python3 spezza_data.py`).
+7.  Esegui il programma con `python spezza_data.py` (su Linux e macOS il comando è di solito `python3 spezza_data.py`).
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -655,7 +655,7 @@ position = date.find("/")
 print("La prima barra è alla posizione", position)
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python spezza_data.py
@@ -691,7 +691,7 @@ else:
     print(word, "non è palindroma")
 ~~~~
 
-Se salvi il programma in `palindroma.py` e lo esegui due volte, prima con `Anna` e poi con `Python`, stamperà:
+Se salvi il programma in `palindroma.py` e lo esegui due volte, prima con `Anna` e poi con `Python`, otterrai:
 
 ~~~~
 $ python palindroma.py
@@ -715,6 +715,8 @@ Scrivere Python nel modo giusto
 | - Usa le f-string per i messaggi con | - Confrontare due stringhe senza     |
 |   variabili dentro.                  |   pensare a maiuscole e minuscole.   |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

@@ -735,7 +735,7 @@ Alla fine di questo esercizio avrai scritto una funzione produttiva che converte
 
 5.  Passa quella temperatura alla tua funzione e stampa sia il valore in Celsius sia quello in Fahrenheit.
 
-6.  Esegui il programma con `python temperatura.py` (su Linux e macOS spesso `python3 temperatura.py`) un paio di volte.
+6.  Esegui il programma con `python temperatura.py` (su Linux e macOS il comando è di solito `python3 temperatura.py`) un paio di volte.
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -755,7 +755,7 @@ print("Temperatura casuale: " + str(random_celsius) + " gradi C")
 print("In Fahrenheit: " + str(random_fahrenheit) + " gradi F")
 ~~~~
 
-Quando lo esegui, stamperà ad esempio:
+Quando lo esegui, otterrai ad esempio:
 
 ~~~~
 $ python temperatura.py
@@ -791,7 +791,7 @@ print(circle_area(2))
 print(circle_area(5))
 ~~~~
 
-Se salvi il programma in `funzioni.py` e lo esegui, stamperà:
+Se salvi il programma in `funzioni.py` e lo esegui, otterrai:
 
 ~~~~
 $ python funzioni.py
@@ -816,6 +816,8 @@ Scrivere Python nel modo giusto
 |                                      |   forse la funzione fa più di una    |
 |                                      |   cosa.                              |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

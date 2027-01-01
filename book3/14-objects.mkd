@@ -401,7 +401,7 @@ Alla fine di questo esercizio avrai scritto la tua prima classe, `Book`. Il cost
 
 6.  Chiama `describe()` due volte su `book1` e una volta su `book2`.
 
-7.  Esegui il programma con `python libri.py` (su Linux e macOS spesso `python3 libri.py`).
+7.  Esegui il programma con `python libri.py` (su Linux e macOS il comando è di solito `python3 libri.py`).
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -426,7 +426,7 @@ book1.describe()
 book2.describe()
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python libri.py
@@ -468,7 +468,7 @@ dog.sound()
 print(type(dog))
 ~~~~
 
-Se salvi il programma in `animali.py` e lo esegui, stamperà:
+Se salvi il programma in `animali.py` e lo esegui, otterrai:
 
 ~~~~
 $ python animali.py
@@ -491,6 +491,8 @@ Scrivere Python nel modo giusto
 |   i valori iniziali degli attributi. |   un metodo lo farebbe in modo più   |
 |                                      |   chiaro.                            |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

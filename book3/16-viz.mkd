@@ -371,7 +371,7 @@ Alla fine di questo esercizio avrai scritto una versione in miniatura dell'idea 
 
 6.  Stampa il numero totale di parole, il numero di parole distinte e le tre parole più frequenti.
 
-7.  Esegui il programma con `python parole.py` (su Linux e macOS spesso `python3 parole.py`).
+7.  Esegui il programma con `python parole.py` (su Linux e macOS il comando è di solito `python3 parole.py`).
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -401,7 +401,7 @@ for count, word in ranking[:3]:
     print(' ', word, '->', count)
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python parole.py
@@ -446,7 +446,7 @@ for n in numbers:
 print('Valori distinti calcolati:', len(cache))
 ~~~~
 
-Se salvi il programma in `quadrati.py` e lo esegui, stamperà:
+Se salvi il programma in `quadrati.py` e lo esegui, otterrai:
 
 ~~~~
 $ python quadrati.py
@@ -476,6 +476,8 @@ Scrivere Python nel modo giusto
 |   scaricati, così puoi fermare e     |                                      |
 |   riavviare il programma.            |                                      |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

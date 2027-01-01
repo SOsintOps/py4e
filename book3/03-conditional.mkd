@@ -593,7 +593,7 @@ Alla fine di questo esercizio avrai scritto un programma che assegna un giudizio
 
 4.  Stampa il giudizio.
 
-5.  Esegui il programma con `python giudizio.py` (su Linux e macOS spesso `python3 giudizio.py`) e inserisci `28`. Poi eseguilo di nuovo e, al posto di un numero, digita `abc`: cosa succede?
+5.  Esegui il programma con `python giudizio.py` (su Linux e macOS il comando è di solito `python3 giudizio.py`) e inserisci `28`. Poi eseguilo di nuovo e, al posto di un numero, digita `abc`: cosa succede?
 
 6.  Metti le istruzioni dei passaggi 2-4 dentro un blocco `try`, con l'indentazione, e aggiungi un blocco `except` che stampi un messaggio gentile al posto del traceback.
 
@@ -630,7 +630,7 @@ except:
     print("Devi inserire un numero intero.")
 ~~~~
 
-Quando lo esegui due volte, prima con `28` e poi con `abc`, stamperà:
+Quando lo esegui due volte, prima con `28` e poi con `abc`, otterrai:
 
 ~~~~
 $ python giudizio.py
@@ -665,7 +665,7 @@ else:
 print(str(number) + " è " + sign + " e " + parity)
 ~~~~
 
-Se salvi il programma in `pari_dispari.py` e lo esegui con `-4`, stamperà:
+Se salvi il programma in `pari_dispari.py` e lo esegui con `-4`, otterrai:
 
 ~~~~
 $ python pari_dispari.py
@@ -685,6 +685,8 @@ Scrivere Python nel modo giusto
 | - Usa `elif` quando le condizioni si |   booleana con `True`.               |
 |   escludono a vicenda.               |                                      |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

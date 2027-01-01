@@ -577,7 +577,7 @@ Alla fine di questo esercizio avrai scritto una funzione che restituisce due val
 
 6.  Chiama di nuovo la funzione, questa volta senza assegnare il risultato a due variabili, e stampa la tupla intera.
 
-7.  Esegui il programma con `python voti.py` (su Linux e macOS spesso `python3 voti.py`).
+7.  Esegui il programma con `python voti.py` (su Linux e macOS il comando è di solito `python3 voti.py`).
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -593,7 +593,7 @@ print('Voto più alto:', largest)
 print('Coppia completa:', min_and_max(grades))
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python voti.py
@@ -635,7 +635,7 @@ for score, name in ranking:
 print('Primo classificato:', ranking[0][1])
 ~~~~
 
-Se salvi il programma in `classifica.py` e lo esegui, stamperà:
+Se salvi il programma in `classifica.py` e lo esegui, otterrai:
 
 ~~~~
 $ python classifica.py
@@ -660,6 +660,8 @@ Scrivere Python nel modo giusto
 |   due valori.                        |   difficile ricordare cosa c'è in    |
 |                                      |   ogni posizione.                    |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

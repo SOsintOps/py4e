@@ -311,7 +311,7 @@ Alla fine di questo esercizio avrai scritto un programma che analizza una rubric
 
 6.  Scorri la lista con un ciclo `for`. Per ogni contatto prendi il testo del nome con `find('nome').text` e quello del telefono con `find('telefono').text`, poi stampali.
 
-7.  Esegui il programma con `python rubrica.py` (su Linux e macOS spesso `python3 rubrica.py`).
+7.  Esegui il programma con `python rubrica.py` (su Linux e macOS il comando è di solito `python3 rubrica.py`).
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -339,7 +339,7 @@ for contact in contacts:
     print(name, '->', phone)
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python rubrica.py
@@ -378,7 +378,7 @@ for book in books:
 print('Anno medio di pubblicazione:', round(year_sum / len(books)))
 ~~~~
 
-Se salvi il programma in `libri_json.py` e lo esegui, stamperà:
+Se salvi il programma in `libri_json.py` e lo esegui, otterrai:
 
 ~~~~
 $ python libri_json.py
@@ -405,6 +405,8 @@ Scrivere Python nel modo giusto
 |   l'XML e `json.loads()` per il      |                                      |
 |   JSON.                              |                                      |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

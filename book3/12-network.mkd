@@ -475,7 +475,7 @@ Alla fine di questo esercizio avrai scritto un programma che recupera un file di
 
 7.  Dopo il ciclo, stampa i tre totali.
 
-8.  Esegui il programma con `python conta_romeo.py` (su Linux e macOS spesso `python3 conta_romeo.py`). Il computer deve essere collegato a Internet.
+8.  Esegui il programma con `python conta_romeo.py` (su Linux e macOS il comando è di solito `python3 conta_romeo.py`). Il computer deve essere collegato a Internet.
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -498,7 +498,7 @@ print('Parole:', words)
 print('Caratteri:', chars)
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python conta_romeo.py
@@ -536,7 +536,7 @@ print('Assoluti (http/https):', len(absolute_links))
 print('Relativi o interni:', len(all_links) - len(absolute_links))
 ~~~~
 
-Se salvi il programma in `conta_link.py` e lo esegui con l'URL `http://py4e-data.dr-chuck.net/`, stamperà:
+Se salvi il programma in `conta_link.py` e lo esegui con l'URL `http://py4e-data.dr-chuck.net/`, otterrai:
 
 ~~~~
 $ python conta_link.py
@@ -560,6 +560,8 @@ Scrivere Python nel modo giusto
 |   byte, non testo: decodificali con  | - Leggere in una volta sola un file  |
 |   `decode()`.                        |   grande: recupera i dati a blocchi. |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

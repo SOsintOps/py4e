@@ -927,7 +927,7 @@ Alla fine di questo esercizio avrai creato un piccolo database SQLite con una ta
 
 7.  Elimina tutte le righe con `DELETE FROM Book`, chiama di nuovo `conn.commit()` e chiudi la connessione con `conn.close()`.
 
-8.  Esegui il programma con `python biblioteca.py` (su Linux e macOS spesso `python3 biblioteca.py`).
+8.  Esegui il programma con `python biblioteca.py` (su Linux e macOS il comando è di solito `python3 biblioteca.py`).
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -955,7 +955,7 @@ conn.commit()
 conn.close()
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python biblioteca.py
@@ -1008,7 +1008,7 @@ for row in cur:
 conn.close()
 ~~~~
 
-Se salvi il programma in `scuola.py` e lo esegui, stamperà:
+Se salvi il programma in `scuola.py` e lo esegui, otterrai:
 
 ~~~~
 $ python scuola.py
@@ -1029,6 +1029,8 @@ Scrivere Python nel modo giusto
 | - Chiudi la connessione al database  | - Dimenticare `commit()` dopo una    |
 |   quando hai finito.                 |   modifica.                          |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|

@@ -958,7 +958,7 @@ Alla fine di questo esercizio avrai scritto un programma che gestisce una lista 
 
 6.  Stampa il numero di articoli con `len`.
 
-7.  Esegui il programma con `python spesa.py` (su Linux e macOS spesso `python3 spesa.py`).
+7.  Esegui il programma con `python spesa.py` (su Linux e macOS il comando è di solito `python3 spesa.py`).
 
 ### Il programma finito {.unnumbered .unlisted}
 
@@ -975,7 +975,7 @@ print('Lista aggiornata:', shopping_list)
 print('Numero di articoli:', len(shopping_list))
 ~~~~
 
-Quando lo esegui, stamperà:
+Quando lo esegui, otterrai:
 
 ~~~~
 $ python spesa.py
@@ -1017,7 +1017,7 @@ print('Quante:', len(above_threshold))
 print('Media della settimana:', average)
 ~~~~
 
-Se salvi il programma in `temperature.py` e lo esegui, stamperà:
+Se salvi il programma in `temperature.py` e lo esegui, otterrai:
 
 ~~~~
 $ python temperature.py
@@ -1041,6 +1041,8 @@ Scrivere Python nel modo giusto
 |   `for cheese in cheeses`, senza     |   lista: usa `b = a[:]`.             |
 |   indice se non serve.               |                                      |
 +--------------------------------------+--------------------------------------+
+
+Un esempio:
 
 | Fai | Non fare |
 |---|---|
