@@ -364,14 +364,14 @@ Un altro metodo che possiamo usare con le stringhe è `find`, utilizzato per cer
 
 Qui invochiamo `find` su `word` e passiamo come argomento la lettera che stiamo cercando.
 
-Il metodo `find` può trovare sia sottostringhe sia caratteri:
+Con `find` possiamo cercare non solo un singolo carattere, ma anche una sottostringa:
 
 ~~~~ {.python}
 >>> word.find('na')
 2
 ~~~~
 
-Può accettare come secondo argomento l'indice da cui deve iniziare:
+Come secondo argomento possiamo indicare l'indice da cui far partire la ricerca:
 
 \index{argomento opzionale}
 \index{argomento!opzionale}
