@@ -600,11 +600,11 @@ Esercizi
 
 **Esercizio 5:** Slicing delle stringhe
 
-Considera il seguente codice Python che memorizza una stringa:
+Considera questa riga di codice, che assegna una stringa a una variabile:
 
 `str = 'X-DSPAM-Confidence: 0.8475'`
 
-Usa `find` e lo slicing delle stringhe per estrarre la porzione di stringa dopo il carattere dei due punti, poi usa la funzione `float` per convertire la stringa estratta in un numero in virgola mobile.
+Usa `find` e lo slicing per estrarre la parte di stringa che segue i due punti. Poi converti la parte estratta in un numero in virgola mobile con la funzione `float`.
 
 \index{metodo di stringa}
 \index{metodo!stringa}
