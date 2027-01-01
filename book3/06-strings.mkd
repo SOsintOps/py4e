@@ -559,7 +559,7 @@ Glossario
 \index{immutabilità}
 
 **Indice**
-: Un valore intero usato per selezionare un elemento di una sequenza, ad esempio un carattere di una stringa.
+: Un numero intero che indica la posizione di un elemento in una sequenza, ad esempio di un carattere in una stringa. Il primo elemento ha indice zero.
 \index{indice}
 
 **Invocazione**
