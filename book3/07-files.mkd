@@ -160,7 +160,7 @@ Quando si ha bisogno di cercare dei dati all'interno di un file, è molto comune
 \index{schema del filtro}
 \index{schema!filtro}
 
-Ad esempio, se volessimo leggere un file e stampare solo le righe che iniziano con il prefisso `From:`, potremmo usare il metodo delle stringhe `startswith` per selezionare solo le righe con il prefisso desiderato:
+Ad esempio, se vogliamo analizzare un file ed estrarre solo le righe che iniziano con `From:`, possiamo selezionarle utilizzando il metodo `startswith`:
 
 \VerbatimInput{../code3/search1.py}
 
