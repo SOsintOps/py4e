@@ -394,7 +394,7 @@ Glossario
 \index{catturare}
 
 **Controllo qualità**
-: Una persona o un gruppo che si occupa di garantire la qualità complessiva di un prodotto software. Spesso il QA contribuisce a testare un prodotto e a individuarne i problemi prima che sia rilasciato.
+: Il processo che serve a garantire la qualità complessiva di un prodotto software. Se ne occupa una persona o un gruppo (il gruppo QA, da Quality Assurance), che spesso testa il prodotto e ne individua i problemi prima che venga rilasciato.
 \index{controllo qualità}
 \index{QA}
 
