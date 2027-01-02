@@ -84,7 +84,7 @@ Questi due file sono in formato *mbox*, uno standard usato per conservare più m
 
 <https://en.wikipedia.org/wiki/Mbox>
 
-Per suddividere il file in righe, c'è un carattere speciale che rappresenta la "fine della riga", chiamato carattere *newline*.
+In un file di testo la fine di ogni riga è segnata da un carattere speciale, il *newline* (carattere di fine riga). Lo abbiamo già incontrato nel Capitolo 2: è il `\n` che abbiamo scritto alla fine del prompt di `input` per mandare a capo il testo.
 
 \index{newline}
 
