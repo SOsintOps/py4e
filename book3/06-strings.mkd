@@ -139,7 +139,7 @@ Slice di stringhe
 \index{stringa!slice}
 \index{slice!stringa}
 
-Un segmento di una stringa è chiamato *slice*. Selezionare una slice è simile a selezionare un carattere:
+Una porzione di stringa viene chiamata *slice*. La selezione di una slice è simile a quella di un singolo carattere:
 
 ~~~~ {.python}
 >>> s = 'Monty Python'
