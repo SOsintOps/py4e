@@ -202,7 +202,7 @@ Ecco come possiamo organizzare il ciclo per saltare le righe non interessanti:
 
 \VerbatimInput{../code3/search3.py}
 
-L'output del programma è lo stesso. In italiano, le righe non interessanti sono quelle che non iniziano con `From:`, che saltiamo usando `continue`. Per le righe "interessanti" (cioè quelle che iniziano con `From:`) eseguiamo l'elaborazione.
+L'output dello script è uguale a quello precedente. In parole semplici, le righe "non interessanti" sono quelle che non iniziano con `From:` e le saltiamo con `continue`. Quelle "interessanti", che iniziano con `From:`, vengono invece elaborate.
 
 Possiamo usare il metodo delle stringhe `find` per simulare la ricerca di un editor di testo, che trova le righe in cui la stringa cercata compare in un punto qualsiasi della riga. Dato che `find` cerca un'occorrenza di una stringa all'interno di un'altra stringa e restituisce la posizione della stringa oppure `-1` se la stringa non è stata trovata, possiamo scrivere il seguente ciclo per mostrare le righe che contengono la stringa `@uct.ac.za` (cioè che provengono dall'Università di Città del Capo, in Sudafrica):
 
