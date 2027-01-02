@@ -602,10 +602,11 @@ Scrivere Python nel modo giusto
 |   `close` i file che hai aperto in   |   aspetti.                           |
 |   scrittura, in modo da non perdere  |                                      |
 |   gli ultimi dati.                   |                                      |
-| - Controlla il formato dei dati      |                                      |
-|   prima di usarli: punto o virgola   |                                      |
-|   nei numeri, giorno/mese o          |                                      |
-|   mese/giorno nelle date.            |                                      |
+| - Verifica sempre il formato dei     |                                      |
+|   dati in ingresso: se i numeri      |                                      |
+|   inseriti hanno il punto o la       |                                      |
+|   virgola, se le date sono nel       |                                      |
+|   formato europeo o americano, ecc.  |                                      |
 +--------------------------------------+--------------------------------------+
 
 Un esempio:
