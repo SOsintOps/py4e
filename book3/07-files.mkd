@@ -319,7 +319,7 @@ Per scrivere in un file, devi aprirlo passando a `open` due parametri: il primo 
 <_io.TextIOWrapper name='output.txt' mode='w' encoding='utf-8'>
 ~~~~
 
-Se il file esiste già, aprirlo in modalità di scrittura cancella i vecchi dati e riparte da zero, quindi fai attenzione! Se il file non esiste, ne viene creato uno nuovo.
+Fai attenzione! Se il file esiste già, quando viene aperto in modalità di scrittura, i dati in esso contenuti verranno cancellati e si ripartirà da zero. Se invece non esiste, ne verrà creato uno con quel nome.
 
 Il metodo `write` dell'oggetto handle del file inserisce i dati nel file e restituisce il numero di caratteri scritti. La modalità di scrittura predefinita è quella di testo, per scrivere (e leggere) stringhe.
 
