@@ -407,7 +407,7 @@ Glossario
 \index{newline}
 
 **Pythonic**
-: Relativo a una tecnica che funziona in modo elegante in Python. "Usare `try` ed `except` è il modo *Pythonic* di rimediare alla mancanza di un file".
+: Si dice di una soluzione elegante che segue lo stile tipico di Python invece di imitare quello di altri linguaggi.
 \index{Pythonic}
 
 Esercizi
