@@ -358,7 +358,7 @@ Debug
 \index{debug}
 \index{spazio bianco}
 
-Quando leggi e scrivi file, potresti incontrare problemi con gli spazi bianchi. Il debug di questi errori può essere difficile, perché spazi, tabulazioni e newline sono normalmente invisibili:
+Quando leggi o scrivi in un file, gli spazi bianchi possono darti qualche fastidio. Solitamente sono errori piuttosto difficili da individuare, perché spazi, tabulazioni e newline non sono sempre immediatamente visibili:
 
 ~~~~ {.python}
 >>> s = '1 2\t 3\n 4'
