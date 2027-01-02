@@ -19,7 +19,7 @@ Una stringa è una *sequenza* di caratteri. In Python puoi effettuare tantissime
 
 \index{indice}
 
-La seconda istruzione estrae dalla variabile `fruit` il carattere nella posizione di indice 1 e lo assegna alla variabile `letter`.
+La seconda istruzione seleziona il carattere con indice 1 della variabile `fruit` e lo assegna alla variabile `letter`.
 
 L'espressione tra parentesi quadre è chiamata *indice*. L'indice indica quale carattere della sequenza vuoi (da cui il nome).
 
