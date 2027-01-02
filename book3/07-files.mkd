@@ -155,7 +155,7 @@ Ricorda che il metodo `read` andrebbe usato solo se sei sicuro che i dati del fi
 Cercare in un file
 ------------------------
 
-Quando cerchi tra i dati di un file, uno schema molto comune è leggere il file ignorando la maggior parte delle righe ed elaborando solo quelle che soddisfano una particolare condizione. Possiamo combinare lo schema per la lettura di un file con i metodi delle stringhe per costruire semplici meccanismi di ricerca.
+Quando si ha bisogno di cercare dei dati all'interno di un file, è molto comune scorrerlo ignorando la maggior parte delle righe ed elaborando solo quelle che soddisfino determinate condizioni. Possiamo combinare questo schema di lettura con i metodi delle stringhe che abbiamo già visto, per costruire semplici script di ricerca.
 
 \index{schema del filtro}
 \index{schema!filtro}
