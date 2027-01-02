@@ -237,7 +237,7 @@ Se vuoi ottenere lo stesso risultato in Python 3, usa la divisione intera (`//`)
 ~~~~
 
 
-In Python 3 la divisione tra interi funziona in modo molto simile a quanto vedi quando l'espressione viene gestita da una calcolatrice.
+In Python 3 l'operatore `/` dà il risultato che ti aspetteresti da una calcolatrice, mentre l'operatore `//` lo arrotonda per difetto a un numero intero.
 \index{Python 3}
 \index{Python 2}
 \index{divisione in virgola mobile}
