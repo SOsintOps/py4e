@@ -80,7 +80,7 @@ Avremo modo di usarne anche una versione ridotta, più comoda per i nostri eserc
 
 [it.py4e.com/code3/mbox-short.txt](http://it.py4e.com/code3/mbox-short.txt)
 
-Questi due file sono in formato *mbox*, uno standard usato per conservare più messaggi di posta in un unico file di testo. Nelle righe di `mbox.txt` che abbiamo visto poco fa ce ne sono due che si somigliano, ma hanno compiti diversi. La prima riga inizia con `"From "`, con uno spazio dopo la parola: segna l'inizio di un messaggio e lo separa da quello precedente. La quinta inizia con `"From:"`, con i due punti: fa parte del messaggio e indica chi lo ha inviato. Nel Capitolo 8 useremo le righe che iniziano con `"From "` per ricavare il giorno della settimana e il mittente di ogni messaggio. Per maggiori informazioni sul formato mbox, vedi:
+Questi due file sono in formato *mbox*, uno standard usato per conservare più messaggi di posta in un unico file di testo. Nelle righe di `mbox.txt` che abbiamo visto poco fa ce ne sono due che si somigliano, ma hanno compiti diversi. La prima riga inizia con `"From "`, con uno spazio dopo la parola: segna l'inizio di un messaggio e lo separa da quello precedente. La quinta inizia con `"From:"`, con i due punti: fa parte del messaggio e indica chi lo ha inviato. Per maggiori informazioni sul formato mbox, vedi:
 
 <https://en.wikipedia.org/wiki/Mbox>
 
