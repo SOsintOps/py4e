@@ -17,7 +17,7 @@ Nel Capitolo 1, però, abbiamo visto che quando si spegne il computer, tutto ci�
 
 ![Memoria secondaria](height=2.5in@../images/arch)
 
-In questo capitolo iniziamo a lavorare con la *memoria secondaria*, sfruttandola per salvare i nostri dati in file creati ad hoc. La memoria secondaria conserva i dati anche quando si spegne il computer. Una volta salvato un file, possiamo anche portarlo su un altro computer: ad esempio copiandolo su una chiavetta USB, caricandolo su un servizio cloud come OneDrive, Dropbox o OpenCloud, oppure allegandolo a un'email.
+In questo capitolo iniziamo a lavorare con la *memoria secondaria*, sfruttandola per salvare i nostri dati in file creati ad hoc. La memoria secondaria conserva i dati anche quando si spegne il computer. Una volta salvato un file, possiamo anche condividerlo con altri utenti: ad esempio copiandolo su una chiavetta USB, caricandolo su un servizio cloud come OneDrive, Dropbox o OpenCloud, oppure allegandolo a un'email.
 
 Ci concentreremo soprattutto sulla lettura e la scrittura di file di testo, come quelli che creiamo in un editor di testo. Più avanti vedremo come lavorare con i file di database, che sono file binari progettati appositamente per essere letti e scritti tramite un software di database.
 
