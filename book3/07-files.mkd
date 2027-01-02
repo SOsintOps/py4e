@@ -341,7 +341,7 @@ Quando scriviamo in un file, dobbiamo gestire noi la fine di ogni riga, inserend
 30
 ~~~~
 
-Quando hai finito di scrivere, devi chiudere il file per assicurarti che l'ultima parte dei dati sia scritta fisicamente sul disco, così che non vada persa se manca l'alimentazione.
+Quando hai finito di scrivere, devi chiudere il file con il metodo `close`: in questo modo anche gli ultimi dati vengono scritti fisicamente sul disco e non vanno persi se va via la corrente.
 
 ~~~~ {.python}
 >>> fout.close()
