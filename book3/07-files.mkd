@@ -454,8 +454,8 @@ Inserisci nome file: mbox.txt
 Ci sono 1797 righe 'Subject' in mbox.txt
 
 python egg.py
-Inserisci nome file: missing.tyxt
-Impossibile aprire il file: missing.tyxt
+Inserisci nome file: mistero.txt
+Impossibile aprire il file: mistero.txt
 
 python egg.py
 Inserisci nome file: na na boo boo
