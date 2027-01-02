@@ -59,7 +59,7 @@ Più avanti useremo `try` ed `except` per gestire gli errori in modo più elegan
 File di testo e righe
 --------------------
 
-Nel Capitolo 6 abbiamo visto che una stringa è una sequenza di caratteri. Un file di testo, a sua volta, è una sequenza di righe. Prendiamo ad esempio alcune righe del file `mbox.txt`, che contiene i messaggi di posta scambiati dagli sviluppatori di un progetto open source:
+Abbiamo visto che una stringa è una sequenza di caratteri. Un file di testo, a sua volta, è una sequenza di righe. Prendiamo ad esempio alcune righe del file `mbox.txt`, che contiene i messaggi di posta scambiati dagli sviluppatori di un progetto open source:
 
 ~~~~
 From stephen.marquard@uct.ac.za Sat Jan  5 09:14:16 2008
