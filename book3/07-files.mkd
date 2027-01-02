@@ -403,7 +403,7 @@ Glossario
 \index{file di testo}
 
 **Newline**
-: Un carattere speciale usato nei file e nelle stringhe per indicare la fine di una riga.
+: Un carattere speciale usato nei file e nelle stringhe per marcare la fine di una riga. In Python normalmente è `\n`, ma può essere indicato in altre forme in base ai vari sistemi operativi: ad esempio `\n` su Unix, `\r\n` su Windows e `\r` sui vecchi Macintosh.
 \index{newline}
 
 **Pythonic**
