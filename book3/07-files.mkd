@@ -570,7 +570,7 @@ Parola da cercare: Jira
 Riepilogo salvato in risultato.txt
 ~~~~
 
-Il file `risultato.txt` contiene:
+Nel file `risultato.txt` dovresti trovare questo riepilogo:
 
 ~~~~
 File analizzato: mbox-short.txt
