@@ -578,7 +578,9 @@ Parola cercata: jira
 Righe che la contengono: 8
 ~~~~
 
-La parola cercata è `jira`, in minuscolo, perché il programma la converte con `lower()` subito dopo averla letta. Se invece inserisci il nome di un file che non esiste, il programma stampa il messaggio e si ferma:
+La parola cercata appare in minuscolo, `jira`, perché lo script la converte con `lower()` subito dopo l'inserimento.
+
+Se inserisci il nome di un file che non esiste, lo script si fermerà dopo aver stampato un messaggio di errore simile al seguente:
 
 ~~~~
 $ python conta_righe.py
