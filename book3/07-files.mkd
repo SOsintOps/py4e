@@ -115,7 +115,7 @@ Leggere i file
 \index{file!lettura}
 \index{contatore}
 
-Anche se l'*handle del file* non contiene i dati del file, è piuttosto facile costruire un ciclo `for` per leggere e contare ciascuna delle righe di un file:
+Anche se l'*handle del file* non ne contiene i dati, possiamo costruire un semplice ciclo `for` per leggerne e contarne le righe una per una:
 
 \VerbatimInput{../code3/open.py}
 
