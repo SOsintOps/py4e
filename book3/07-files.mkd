@@ -333,7 +333,7 @@ Il metodo `write` dell'handle ci dà la possibilità di scrivere una stringa nel
 
 Ricorda che, se devi aggiungere del testo, finché il file resta aperto l'handle sa a che punto è arrivato. Se chiami di nuovo `write`, i dati che vuoi inserire non sovrascriveranno quelli già presenti, ma verranno accodati.
 
-Dobbiamo assicurarci di gestire la fine di ogni riga mentre scriviamo nel file, inserendo in modo esplicito il carattere newline quando vogliamo terminare una riga. L'istruzione `print` aggiunge automaticamente un newline in coda, ma il metodo `write` non aggiunge il newline automaticamente.
+Quando scriviamo in un file, dobbiamo gestire noi la fine di ogni riga, inserendo il carattere newline nel punto in cui vogliamo andare a capo. L'istruzione `print` lo aggiunge automaticamente alla fine del testo, il metodo `write` no.
 
 ~~~~ {.python}
 >>> line2 = 'the emblem of our land.\n'
