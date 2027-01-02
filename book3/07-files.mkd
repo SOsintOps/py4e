@@ -288,7 +288,7 @@ Ora che abbiamo individuato un difetto dello script, abbiamo modo di correggerlo
 
 \VerbatimInput{../code3/search7.py}
 
-La funzione `exit` termina il programma. È una funzione che chiamiamo e che non restituisce mai il controllo. Ora, quando il nostro utente (o il gruppo QA) digita sciocchezze o nomi di file sbagliati, li "catturiamo" e rimediamo con eleganza:
+La funzione `exit` termina il programma. Quando la chiamiamo, le successive istruzioni non vengono più eseguite. Ora, se il nostro utente o il gruppo QA digita qualche sciocchezza o un nome di file errato, possiamo "catturarlo" e uscirne senza fare una brutta figura:
 
 ~~~~
 python search7.py
