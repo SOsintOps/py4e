@@ -105,7 +105,7 @@ Y
 3
 ~~~~
 
-Alla fine dell'esempio precedente abbiamo usato `len`, già vista nel Capitolo 6, per contare i caratteri della stringa `X\nY`. Il risultato è *tre*: la `X`, il newline e la `Y`.
+Alla fine dell'esempio precedente abbiamo usato `len` per contare i caratteri della stringa `X\nY`. Il risultato è *tre*: la `X`, il newline e la `Y`.
 
 Quando guardiamo le righe di un file come `mbox.txt`, dobbiamo quindi *immaginare* che ognuna finisca con un newline, anche se sullo schermo non lo vediamo. È questo carattere invisibile a dividere il file in righe.
 
