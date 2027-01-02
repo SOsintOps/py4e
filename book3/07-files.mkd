@@ -164,7 +164,7 @@ Ad esempio, se vogliamo analizzare un file ed estrarre solo le righe che inizian
 
 \VerbatimInput{../code3/search1.py}
 
-Quando questo programma viene eseguito, otteniamo il seguente output:
+Quando eseguirai questo script, dovrebbe stamparti a schermo il seguente output:
 
 ~~~~
 From: stephen.marquard@uct.ac.za
@@ -183,7 +183,7 @@ Potremmo usare lo slicing della riga per stampare tutto tranne l'ultimo caratter
 
 \VerbatimInput{../code3/search2.py}
 
-Quando questo programma viene eseguito, otteniamo il seguente output:
+Quando eseguirai questo script, dovrebbe stamparti a schermo il seguente output:
 
 ~~~~
 From: stephen.marquard@uct.ac.za
