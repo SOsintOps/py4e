@@ -119,7 +119,7 @@ Anche se l'*handle del file* non ne contiene i dati, possiamo costruire un sempl
 
 \VerbatimInput{../code3/open.py}
 
-Possiamo usare l'handle del file come sequenza nel nostro ciclo `for`. Il ciclo `for` conta semplicemente il numero di righe del file e lo stampa. La traduzione approssimativa del ciclo `for` in italiano è: "per ogni riga del file rappresentato dall'handle del file, aggiungi uno alla variabile `count`".
+In questo ciclo `for` abbiamo usato l'handle del file come se fosse una sequenza di righe: a ogni iterazione, la variabile `line` contiene una riga del file, partendo dalla prima fino all'ultima. Il ciclo conta semplicemente le righe e alla fine ne viene stampato il numero. Tradotto in italiano, il ciclo `for` dice più o meno: "per ogni riga del file rappresentato dall'handle del file, aggiungi 1 alla variabile `count`".
 
 La funzione `open` non legge l'intero file perché il file potrebbe essere molto grande, con molti gigabyte di dati. L'istruzione `open` impiega lo stesso tempo a prescindere dalla dimensione del file. È il ciclo `for` che in realtà fa leggere i dati dal file.
 
