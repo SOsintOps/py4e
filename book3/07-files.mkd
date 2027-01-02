@@ -302,7 +302,7 @@ Impossibile aprire il file: na na boo boo
 
 \index{Pythonic}
 
-Aver protetto la chiamata a `open` è un buon esempio dell'uso corretto di `try` ed `except` in un programma Python. Quando compiamo delle azioni che corrispondono alla "via di Python", usiamo il termine "Pythonic": potremmo dire che quello appena visto è il modo Pythonic di aprire un file.
+Aver protetto la chiamata a `open` è un ottimo esempio di come usare correttamente `try` ed `except` in uno script Python. Quando compiamo delle azioni che corrispondono alla "via di Python", usiamo il termine "Pythonic": potremmo dire che quello appena visto è il modo Pythonic di aprire un file.
 
 Quando sarai diventato più abile in Python, potrai lanciarti in un botta e risposta con altri programmatori Python per decidere quale di due soluzioni equivalenti a un problema sia "più Pythonic". L'obiettivo di essere "più Pythonic" coglie l'idea che la programmazione è in parte ingegneria e in parte arte. Non sempre ci interessa soltanto far funzionare qualcosa: vogliamo anche che la nostra soluzione sia elegante e che sia apprezzata come elegante dai nostri pari.
 
