@@ -598,9 +598,9 @@ Scrivere Python nel modo giusto
 |   blocco `try`/`except`, in modo da  |   direttamente nel codice dello      |
 |   poter gestire il caso in cui il    |   script, se questo deve essere      |
 |   file non venga trovato.            |   riutilizzato per più file.         |
-| - Chiudi sempre con il metodo        | - Dare per scontato che i dati       |
-|   `close` i file che hai aperto in   |   abbiano sempre il formato che ti   |
-|   scrittura, in modo da non perdere  |   aspetti.                           |
+| - Chiudi sempre con il metodo        | - Dare per scontato che i dati in    |
+|   `close` i file che hai aperto in   |   ingresso abbiano il formato        |
+|   scrittura, in modo da non perdere  |   atteso.                            |
 |   gli ultimi dati.                   |                                      |
 | - Verifica sempre il formato dei     |                                      |
 |   dati in ingresso: se i numeri      |                                      |
