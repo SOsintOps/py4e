@@ -270,7 +270,7 @@ Traceback (most recent call last):
 FileNotFoundError: [Errno 2] No such file or directory: 'na na boo boo'
 ~~~~
 
-Non ridere. Prima o poi gli utenti faranno ogni cosa possibile per rompere i tuoi programmi, per sbaglio o con intenzioni malevole. Infatti, una parte importante di qualsiasi gruppo di sviluppo software è costituita da una o più persone, chiamate *controllo qualità* (Quality Assurance, o QA in breve), il cui lavoro è proprio fare le cose più folli possibili nel tentativo di rompere il software che il programmatore ha creato.
+Meglio se non ti metti a ridere. Prima o poi i tuoi utenti ci metteranno del loro per far piantare i tuoi programmi, per sbaglio o di proposito. Non a caso, in ogni gruppo di sviluppatori software, alcune persone ricoprono un ruolo particolarmente importante occupandosi del *controllo qualità* (Quality Assurance, o QA in breve): il loro compito è effettuare le azioni più assurde con lo scopo di mandare in crisi il software sviluppato dal gruppo.
 
 \index{controllo qualità}
 \index{QA}
