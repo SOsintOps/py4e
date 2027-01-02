@@ -125,7 +125,7 @@ La funzione `open` non legge l'intero file, perché potrebbe essere molto grande
 
 Quando un file viene letto in questo modo, cioè con un ciclo `for`, Python si occupa di dividere i dati in righe separate, utilizzando il carattere newline come marcatore. In altre parole, a ogni iterazione del ciclo, lo script legge una riga fino al newline, includendolo come ultimo carattere, e la assegna alla variabile `line`.
 
-Poiché il ciclo `for` legge i dati una riga alla volta, può leggere e contare in modo efficiente le righe di file molto grandi senza esaurire la memoria principale per memorizzare i dati. Il programma qui sopra può contare le righe di un file di qualsiasi dimensione usando pochissima memoria, dato che ogni riga viene letta, contata e poi scartata.
+Poiché i dati vengono letti una riga alla volta, il ciclo `for` può leggere e contare in modo efficiente le righe di file molto grandi senza saturare la memoria principale. Lo script che abbiamo appena visto può contare le righe di un file di qualsiasi dimensione usando pochissima memoria, perché ogni riga viene letta, contata e poi scartata.
 
 Se sai che il file è relativamente piccolo rispetto alla dimensione della tua memoria principale, puoi leggere l'intero file in un'unica stringa usando il metodo `read` sull'handle del file.
 
