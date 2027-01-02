@@ -306,12 +306,12 @@ Aver protetto la chiamata a `open` è un ottimo esempio di come usare correttame
 
 Quando padroneggerai meglio Python, avrai la possibilità di lanciarti in epiche discussioni con altri sviluppatori per decidere quale tra due soluzioni equivalenti a un problema sia "più Pythonic". Il voler essere quanto più "Pythonic" possibile significa riconoscere che la programmazione è in parte ingegneria, in parte arte. Non sempre ci basta che qualcosa funzioni: vogliamo anche che la nostra soluzione sia elegante e che i nostri pari ne apprezzino questo aspetto.
 
-Scrivere i file
--------------
+Scrivere in un file
+-------------------
 
 \index{file!scrittura}
 
-Per scrivere un file, devi aprirlo con la modalità `'w'` come secondo parametro:
+Per scrivere in un file, devi aprirlo indicando la modalità `'w'` come secondo parametro:
 
 ~~~~ {.python}
 >>> fout = open('output.txt', 'w')
@@ -527,7 +527,7 @@ Prova da solo
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Scrivi un programma che chieda all'utente il nome di un file con `input()` e che, se il file non si può aprire, stampi un messaggio invece del traceback. Poi il programma chiede una parola da cercare e conta quante righe del file la contengono, senza distinguere tra maiuscole e minuscole. Alla fine scrive il risultato (il nome del file, la parola cercata e il numero di righe trovate) in un nuovo file `risultato.txt`, aperto in modalità `'w'` come nel paragrafo "Scrivere i file". Ricordati il newline `\n` alla fine di ogni riga e la chiamata a `close`.
+Scrivi un programma che chieda all'utente il nome di un file con `input()` e che, se il file non si può aprire, stampi un messaggio invece del traceback. Poi il programma chiede una parola da cercare e conta quante righe del file la contengono, senza distinguere tra maiuscole e minuscole. Alla fine scrive il risultato (il nome del file, la parola cercata e il numero di righe trovate) in un nuovo file `risultato.txt`, aperto in modalità `'w'` come nel paragrafo "Scrivere in un file". Ricordati il newline `\n` alla fine di ogni riga e la chiamata a `close`.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 
