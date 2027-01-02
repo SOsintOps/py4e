@@ -121,7 +121,7 @@ Questo ciclo scorre la stringa e visualizza ogni lettera su una riga diversa. La
 
 **Esercizio 1:** Scrivi un ciclo `while` che scorra la stringa a ritroso, dall'ultimo carattere al primo, e stampi ogni lettera su una riga diversa.
 
-Un altro modo per scrivere uno scorrimento è usare un ciclo `for`:
+Un altro modo per scorrere una stringa è l'utilizzo del ciclo `for`:
 
 ~~~~ {.python}
 for char in fruit:
