@@ -74,7 +74,7 @@ La funzione `len` restituisce il numero di caratteri che compongono una stringa:
 6
 ~~~~
 
-Per ottenere l'ultima lettera di una stringa, potresti essere tentato di provare qualcosa del genere:
+Per selezionare l'ultima lettera di una stringa potresti essere tentato di fare qualcosa del genere:
 
 \index{eccezione!IndexError}
 \index{IndexError}
