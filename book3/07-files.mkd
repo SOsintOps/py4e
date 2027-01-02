@@ -179,7 +179,7 @@ From: rjlowe@iupui.edu
 
 Il risultato sembra quello voluto: vediamo solo le righe che iniziano con `From:`. Ma perché sono presenti anche delle righe vuote? Dipendono dal *newline*, il carattere invisibile che chiude ogni riga del file. L'istruzione `print` stampa la stringa contenuta in `line`, che già contiene un newline, e a sua volta ne aggiunge *un altro*. Questo è il motivo per cui sotto ogni riga ne compare una vuota.
 
-Potremmo usare lo slicing della riga per stampare tutto tranne l'ultimo carattere, ma un approccio più semplice è usare il metodo `rstrip`, che rimuove gli spazi bianchi dal lato destro di una stringa, come segue:
+Potremmo utilizzare lo slicing per stampare tutta la riga escludendo l'ultimo carattere, però è più semplice usare il metodo `rstrip`, che permette di eliminare gli spazi bianchi alla fine di una stringa, newline compreso:
 
 \VerbatimInput{../code3/search2.py}
 
