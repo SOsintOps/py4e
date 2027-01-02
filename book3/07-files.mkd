@@ -378,7 +378,7 @@ Può tornare utile la funzione built-in `repr`. Accetta come argomento un oggett
 '1 2\t 3\n 4'
 ~~~~
 
-Questo può essere utile per il debug.
+Questo è estremamente utile per il debug.
 
 Un altro problema che potresti incontrare è che sistemi diversi usano caratteri diversi per indicare la fine di una riga. Alcuni sistemi usano un newline, rappresentato da `\n`. Altri usano un carattere di ritorno carrello, rappresentato da `\r`. Alcuni usano entrambi. Se sposti file tra sistemi diversi, queste incoerenze potrebbero causare problemi.
 
