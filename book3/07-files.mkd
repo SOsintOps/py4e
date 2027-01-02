@@ -11,7 +11,7 @@ Persistenza
 \index{persistenza}
 \index{memoria secondaria}
 
-Finora abbiamo imparato a scrivere programmi e a comunicare le nostre intenzioni alla CPU usando l'esecuzione condizionale, le funzioni e le iterazioni. Abbiamo imparato a creare e usare strutture dati nella *memoria principale*. La CPU e la memoria sono i luoghi in cui il nostro software lavora e viene eseguito. È lì che avviene tutto il "pensiero".
+Finora abbiamo imparato a scrivere programmi e a dare istruzioni alla CPU usando l'esecuzione condizionale, le funzioni e le iterazioni. Abbiamo imparato anche a creare e usare strutture dati nella *memoria principale*. Quando un programma è in esecuzione, tutto il "pensiero" avviene nella CPU e nella memoria.
 
 Ma se ricordi i nostri discorsi sull'architettura hardware, una volta tolta l'alimentazione, tutto ciò che è memorizzato nella CPU o nella memoria principale viene cancellato. Quindi finora i nostri programmi sono stati solo fugaci esercizi divertenti per imparare Python.
 
