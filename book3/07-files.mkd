@@ -477,7 +477,7 @@ Alla fine di questo esercizio avrai scritto uno script in grado di contare il nu
 
 2.  Crea un file di testo e chiamalo `cerca_parola.py`.
 
-3.  Memorizza il nome del file in una variabile `fname`. Poi apri il file con `open` dentro un blocco `try`. Nel blocco `except` stampa un messaggio e termina il programma con `exit()`, come fa `search7.py` in questo capitolo.
+3.  Memorizza nella variabile `fname` il nome del file da leggere, `mbox-short.txt`. Scrivi poi un blocco `try` in cui apri il file con la funzione `open`, e un blocco `except` che, se l'apertura non riesce, stampa un messaggio di errore e termina lo script con `exit()`, come già visto nell'esercizio `search7.py`.
 
 4.  Scegli la parola da cercare, scritta in minuscolo, ad esempio `"java"`, e memorizzala in una variabile `word`.
 
