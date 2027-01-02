@@ -117,7 +117,7 @@ while index < len(fruit):
     index = index + 1
 ~~~~
 
-Questo ciclo scorre la stringa e visualizza ogni lettera su una riga a sé. La condizione del ciclo è `index < len(fruit)`, quindi quando `index` è uguale alla lunghezza della stringa, la condizione è falsa e il corpo del ciclo non viene eseguito. L'ultimo carattere a cui si accede è quello con indice `len(fruit)-1`, che è l'ultimo carattere della stringa.
+Questo ciclo scorre la stringa e visualizza ogni lettera su una riga diversa. La condizione del ciclo è `index < len(fruit)`: quando `index` è uguale alla lunghezza della stringa, la condizione è falsa e il corpo del ciclo non viene eseguito. L'ultimo carattere selezionato è quello con indice `len(fruit)-1`, cioè l'ultimo della stringa.
 
 **Esercizio 1:** Scrivi un ciclo `while` che parta dall'ultimo carattere della stringa e proceda all'indietro fino al primo carattere, stampando ogni lettera su una riga separata, ma al contrario.
 
