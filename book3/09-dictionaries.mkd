@@ -117,7 +117,7 @@ L'operatore `in` usa algoritmi diversi per le liste e per i dizionari. Per le li
 
 **Esercizio 1:** Scarica una copia del file:
 
-[www.py4e.com/code3/words.txt](http://www.py4e.com/code3/words.txt)
+[it.py4e.com/code3/words.txt](http://it.py4e.com/code3/words.txt)
 
 Scrivi un programma che legga le parole di `words.txt` e le memorizzi come chiavi in un dizionario. Non importa quali siano i valori. Poi puoi usare l'operatore `in` come modo rapido per controllare se una stringa è nel dizionario.
 
@@ -227,7 +227,7 @@ La combinazione dei due cicli annidati garantisce che conteremo ogni parola di o
 
 Nell'istruzione `else` usiamo l'alternativa più compatta per incrementare una variabile. `counts[word] += 1` è equivalente a `counts[word] = counts[word] + 1`. Entrambi i modi si possono usare per cambiare di una quantità qualsiasi il valore di una variabile. Esistono alternative simili per `-=`, `*=` e `/=`.
 
-Quando eseguiamo il programma, vediamo una stampa grezza di tutti i conteggi, non in ordine alfabetico ma nell'ordine in cui le parole sono state inserite nel dizionario. (Il file `romeo.txt` è disponibile su [www.py4e.com/code3/romeo.txt](http://www.py4e.com/code3/romeo.txt).)
+Quando eseguiamo il programma, vediamo una stampa grezza di tutti i conteggi, non in ordine alfabetico ma nell'ordine in cui le parole sono state inserite nel dizionario. (Il file `romeo.txt` è disponibile su [it.py4e.com/code3/romeo.txt](http://it.py4e.com/code3/romeo.txt).)
 
 ~~~~
 python count1.py

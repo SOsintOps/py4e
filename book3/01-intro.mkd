@@ -329,7 +329,7 @@ La notizia migliore è che ho già preparato un semplice programma per trovare l
 
 \VerbatimInput{../code3/words.py}
 
-Per ora non hai nemmeno bisogno di conoscere Python per usare questo programma. Quando arriverai alla fine del Capitolo 10 di questo libro potrai capire fino in fondo le straordinarie tecniche Python usate per scriverlo. Per ora sei solo l'utente finale: usa semplicemente il programma e meravigliati della sua ingegnosità e di quanta fatica ti ha risparmiato. Ti basta digitare il codice in un file chiamato `words.py` ed eseguirlo, oppure scaricare il codice sorgente da <http://www.py4e.com/code3/> ed eseguirlo.
+Per ora non hai nemmeno bisogno di conoscere Python per usare questo programma. Quando arriverai alla fine del Capitolo 10 di questo libro potrai capire fino in fondo le straordinarie tecniche Python usate per scriverlo. Per ora sei solo l'utente finale: usa semplicemente il programma e meravigliati della sua ingegnosità e di quanta fatica ti ha risparmiato. Ti basta digitare il codice in un file chiamato `words.py` ed eseguirlo, oppure scaricare il codice sorgente da <http://it.py4e.com/code3/> ed eseguirlo.
 
 \index{programma}
 

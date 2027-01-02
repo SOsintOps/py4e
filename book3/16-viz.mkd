@@ -21,7 +21,7 @@ In questo progetto usiamo l'API di *geocodifica* (geocoding) di OpenStreetMap pe
 
 Per cominciare, scarica l'applicazione da:
 
-[www.py4e.com/code3/opengeo.zip](http://www.py4e.com/code3/opengeo.zip)
+[it.py4e.com/code3/opengeo.zip](http://it.py4e.com/code3/opengeo.zip)
 
 Il primo problema da risolvere è che queste API di geocodifica hanno un *limite di utilizzo* (rate limit), fissato a un certo numero di richieste in un dato periodo di tempo. Se hai molti dati, potresti dover fermare e riavviare più volte la ricerca. Per questo dividiamo il problema in due fasi.
 
@@ -103,7 +103,7 @@ In questa applicazione svolgeremo alcune delle funzioni di un motore di ricerca.
 
 Puoi scaricare ed estrarre questa applicazione da:
 
-[www.py4e.com/code3/pagerank.zip](http://www.py4e.com/code3/pagerank.zip)
+[it.py4e.com/code3/pagerank.zip](http://it.py4e.com/code3/pagerank.zip)
 
 ![Una classificazione delle pagine](height=3.5in@../images/pagerank)
 
@@ -215,7 +215,7 @@ Nel mondo reale a volte devi scaricare i dati della posta dai server. Potrebbe v
 
 Puoi scaricare questa applicazione da:
 
-[https://www.py4e.com/code3/gmane.zip](https://www.py4e.com/code3/gmane.zip)
+[https://it.py4e.com/code3/gmane.zip](https://it.py4e.com/code3/gmane.zip)
 
 Useremo i dati di un servizio gratuito di archiviazione di mailing list che si chiamava *gmane*. Il servizio è stato poi chiuso, ma per questo corso ne è stato conservato un archivio parziale su [http://mbox.dr-chuck.net](http://mbox.dr-chuck.net). Il servizio gmane era molto popolare tra i progetti open source perché offriva un comodo archivio della loro attività di posta, con la possibilità di fare ricerche.
 

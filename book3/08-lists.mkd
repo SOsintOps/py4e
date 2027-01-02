@@ -883,7 +883,7 @@ Shakespeare ha usato oltre 20.000 parole nelle sue opere. Ma come faresti a stab
 
 Usiamo invece Python per riuscirci. Elenca tutte le parole distinte, in ordine alfabetico, memorizzate in un file `romeo.txt` che contiene una parte dell'opera di Shakespeare.
 
-Per cominciare, scarica una copia del file [www.py4e.com/code3/romeo.txt](http://www.py4e.com/code3/romeo.txt). Crea una lista di parole distinte, che conterrà il risultato finale. Scrivi un programma che apra il file `romeo.txt` e lo legga riga per riga. Dividi ogni riga in una lista di parole usando il metodo `split`. Per ogni parola, controlla se è già nella lista delle parole distinte. Se non c'è, aggiungila alla lista. Quando il programma ha finito, ordina e stampa la lista delle parole distinte in ordine alfabetico.
+Per cominciare, scarica una copia del file [it.py4e.com/code3/romeo.txt](http://it.py4e.com/code3/romeo.txt). Crea una lista di parole distinte, che conterrà il risultato finale. Scrivi un programma che apra il file `romeo.txt` e lo legga riga per riga. Dividi ogni riga in una lista di parole usando il metodo `split`. Per ogni parola, controlla se è già nella lista delle parole distinte. Se non c'è, aggiungila alla lista. Quando il programma ha finito, ordina e stampa la lista delle parole distinte in ordine alfabetico.
 
 ~~~~
 ['Arise', 'But', 'It', 'Juliet', 'Who', 'already',
@@ -920,7 +920,7 @@ cwen@iupui.edu
 Ci sono 27 righe nel file con From come prima parola
 ~~~~
 
-Puoi scaricare il file da [www.py4e.com/code3/mbox-short.txt](http://www.py4e.com/code3/mbox-short.txt).
+Puoi scaricare il file da [it.py4e.com/code3/mbox-short.txt](http://it.py4e.com/code3/mbox-short.txt).
 
 **Esercizio 6:**
 
