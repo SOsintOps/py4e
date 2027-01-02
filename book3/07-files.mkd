@@ -250,9 +250,9 @@ Prima di dare una sbirciata al prossimo paragrafo, soffermati un attimo sullo sc
 Usare `try`, `except` e `open`
 -----------------------------------------------------
 
-Ti avevo detto di non sbirciare. Questa è la tua ultima possibilità.
+Ti avevo scritto di non sbirciare. Questa è la tua ultima possibilità.
 
-E se il nostro utente digita qualcosa che non è il nome di un file?
+E se il nostro utente avesse digitato qualcosa che non è un nome di file?
 
 ~~~~
 python search6.py
