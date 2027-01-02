@@ -88,7 +88,7 @@ In un file di testo la fine di ogni riga è segnata da un carattere speciale, il
 
 \index{newline}
 
-In una stringa il newline si scrive `\n`: un backslash (la barra rovesciata, `\`) seguito dalla lettera `n`. Anche se è composto da due caratteri, per Python è un carattere solo. Nell'esempio che segue lo vediamo in due modi: quando digitiamo nell'interprete solo il nome della variabile, `stuff`, Python ci mostra la stringa con il suo `\n`; quando invece usiamo `print`, il newline manda a capo il testo e la stringa appare su due righe:
+In una stringa il newline si scrive `\n`: un backslash (la barra rovesciata, `\`) seguito dalla lettera `n`. Anche se sembra composto da due caratteri, per Python è un carattere solo. Nell'esempio che segue lo vediamo in due modi: quando digitiamo nell'interprete solo il nome della variabile, `stuff`, Python ci mostra la stringa con il suo `\n`; quando invece usiamo `print`, il newline manda a capo il testo e la stringa appare su due righe:
 
 ~~~~ {.python}
 >>> stuff = 'Hello\nWorld!'
