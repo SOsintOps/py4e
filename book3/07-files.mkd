@@ -481,7 +481,7 @@ Alla fine di questo esercizio avrai scritto uno script in grado di contare il nu
 
 4.  Memorizza nella variabile `word` la parola da cercare, ad esempio `"java"`. Scrivila in minuscolo.
 
-5.  Prepara due contatori che partono da zero: `total_lines` e `word_lines`.
+5.  Inizializza a zero due contatori: `total_lines`, per tutte le righe del file, e `word_lines`, per le righe che contengono la parola.
 
 6.  Scorri il file riga per riga con un ciclo `for`. Per ogni riga aumenta di uno `total_lines`. Se la parola è contenuta nella riga convertita in minuscolo con `lower()`, aumenta di uno anche `word_lines`. Così conti anche le righe in cui la parola è scritta `Java` o `JAVA`.
 
