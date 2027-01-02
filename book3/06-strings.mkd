@@ -85,7 +85,7 @@ Per selezionare l'ultima lettera di una stringa potresti essere tentato di fare 
 IndexError: string index out of range
 ~~~~
 
-Il motivo dell'`IndexError` è che in `'banana'` non c'è nessuna lettera con indice 6. Poiché abbiamo iniziato a contare da zero, le sei lettere sono numerate da 0 a 5. Per ottenere l'ultimo carattere, devi sottrarre 1 da `length`:
+Si verifica un `IndexError` perché in `'banana'` nessuna lettera ha indice 6. La variabile `length` contiene il numero di caratteri, cioè 6, mentre il conteggio degli indici parte da 0: le sei lettere sono quindi numerate da 0 a 5. Per selezionare l'ultimo carattere devi sottrarre 1 da `length`:
 
 ~~~~ {.python}
 >>> last = fruit[length-1]
