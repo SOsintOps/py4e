@@ -446,7 +446,7 @@ Puoi scaricare il file da [it.py4e.com/code3/mbox-short.txt](http://it.py4e.com/
 
 **Esercizio 3:**
 
-A volte, quando i programmatori si annoiano o vogliono divertirsi un po', aggiungono un innocuo *Easter egg* al loro programma. Modifica il programma che chiede all'utente il nome del file in modo che stampi un messaggio divertente quando l'utente digita esattamente il nome di file `na na boo boo`. Il programma dovrebbe comportarsi normalmente con tutti gli altri file, che esistano o no. Ecco un esempio di esecuzione del programma:
+A volte, quando i programmatori si annoiano o vogliono divertirsi un po', nascondono un innocuo *Easter egg* (una sorpresa, come nell'uovo di Pasqua) nel codice che stanno sviluppando. Modifica lo script facendo in modo che, se l'utente inserisce `na na boo boo`, venga stampato un messaggio divertente. Se viene inserito un qualsiasi altro nome, che il file esista o meno, lo script deve comportarsi come previsto. Ecco un esempio di esecuzione:
 
 ~~~~
 python egg.py
