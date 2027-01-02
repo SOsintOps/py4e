@@ -30,6 +30,8 @@ Aprire i file
 
 Per leggere o scrivere un file dobbiamo prima *aprirlo*. Quando apriamo un file, chiediamo al sistema operativo, che sa dove si trovano i dati di ogni file, di cercarlo in base al nome e di controllare che esista. Facciamo questo esercizio: apriamo il file `mbox.txt`, che avrai già salvato nella stessa cartella da cui avvii Python. Se non lo hai ancora fatto, scaricalo da [www.py4e.com/code3/mbox.txt](http://www.py4e.com/code3/mbox.txt).
 
+Per aprire il file useremo `open`, una funzione built-in come `print` e `input`. Tra parentesi scriveremo il nome del file che, in questo caso, è una stringa e quindi va tra apici o virgolette:
+
 ~~~~ {.python}
 >>> fhand = open('mbox.txt')
 >>> print(fhand)
@@ -38,7 +40,7 @@ Per leggere o scrivere un file dobbiamo prima *aprirlo*. Quando apriamo un file,
 
 \index{handle del file}
 
-Se la `open` ha successo, il sistema operativo ci restituisce un *handle del file* (file handle). L'handle del file non è il dato vero e proprio contenuto nel file, ma una "maniglia" (handle) che possiamo usare per leggere i dati. Ricevi un handle se il file richiesto esiste e hai i permessi adeguati per leggerlo.
+La funzione `open` non restituisce il testo del file, ma un *handle del file* (file handle), che qui memorizziamo nella variabile `fhand`. In inglese "handle" significa "maniglia": l'handle non viene usato per contenere i dati del file, ma per leggerli. Per questo `print(fhand)` non stampa il contenuto di `mbox.txt`, ma solo una riga che descrive l'handle. Riceviamo l'handle solo se il file esiste e se abbiamo il permesso di leggerlo.
 
 ![Un handle del file](height=2.0in@../images/handle)
 
