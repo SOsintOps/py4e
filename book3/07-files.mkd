@@ -402,6 +402,10 @@ Glossario
 : Un file che contiene solo caratteri leggibili (lettere, cifre, spazi e segni di punteggiatura), divisi in righe dal carattere newline. Sono file di testo, ad esempio, gli script Python (`.py`) e il file `mbox.txt`.
 \index{file di testo}
 
+**Handle del file**
+: L'oggetto restituito dalla funzione `open`, che permette di leggere un file o di scriverci. Non contiene i dati del file.
+\index{handle del file}
+
 **Newline**
 : Un carattere speciale usato nei file e nelle stringhe per marcare la fine di una riga. In Python normalmente è `\n`, ma può essere indicato in altre forme in base ai vari sistemi operativi: ad esempio `\n` su Unix, `\r\n` su Windows e `\r` sui vecchi Macintosh.
 \index{newline}
