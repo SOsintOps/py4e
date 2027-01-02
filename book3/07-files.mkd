@@ -227,7 +227,7 @@ In questo script abbiamo usato anche la forma abbreviata dell'istruzione `if`, c
 Far scegliere all'utente il nome del file
 -------------------------------------
 
-Non vogliamo certo dover modificare il nostro codice Python ogni volta che vogliamo elaborare un file diverso. Sarebbe più pratico chiedere all'utente di inserire la stringa con il nome del file ogni volta che il programma viene eseguito, così che possa usare il nostro programma su file diversi senza cambiare il codice Python.
+Di certo nessuno di noi vuole dover mettere mano al codice che abbiamo appena scritto ogni volta che dobbiamo operare su un file differente. È decisamente più pratico chiedere all'utente di fornire il nome del file a ogni esecuzione. In questo modo può utilizzare il nostro programma su file diversi senza modificare ogni volta il codice.
 
 Farlo è piuttosto semplice: leggiamo il nome del file dall'utente usando `input`, come segue:
 
