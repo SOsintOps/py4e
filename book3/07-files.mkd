@@ -533,7 +533,9 @@ Prova da solo
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Scrivi un programma che chieda all'utente il nome di un file con `input()` e che, se il file non si può aprire, stampi un messaggio invece del traceback. Poi il programma chiede una parola da cercare e conta quante righe del file la contengono, senza distinguere tra maiuscole e minuscole. Alla fine scrive il risultato (il nome del file, la parola cercata e il numero di righe trovate) in un nuovo file `risultato.txt`, aperto in modalità `'w'` come nel paragrafo "Scrivere in un file". Ricordati il newline `\n` alla fine di ogni riga e la chiamata a `close`.
+Scrivi uno script che accetti in ingresso il nome di un file usando la funzione `input` e che, se il nome del file è errato, stampi un messaggio di errore invece di visualizzare il traceback. Se il nome è corretto, lo script deve chiedere all'utente di inserire una parola da cercare e contare le righe del file in cui è contenuta, senza fare distinzione tra maiuscole e minuscole.
+
+Infine, deve scrivere in un nuovo file, `risultato.txt`, il nome del file analizzato, la parola cercata e il numero di righe in cui compare. Per poterci scrivere, apri `risultato.txt` in modalità di scrittura (`'w'`), come spiegato nel paragrafo "Scrivere in un file". Ricordati di aggiungere il newline `\n` alla fine di ogni riga e di chiudere il file con il metodo `close`.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 
