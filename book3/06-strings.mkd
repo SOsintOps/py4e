@@ -21,7 +21,7 @@ Una stringa è una *sequenza* di caratteri. In Python puoi effettuare tantissime
 
 La seconda istruzione seleziona il carattere con indice 1 della variabile `fruit` e lo assegna alla variabile `letter`.
 
-L'espressione tra parentesi quadre è chiamata *indice*. L'indice indica quale carattere della sequenza vuoi (da cui il nome).
+Il valore tra le parentesi quadre viene chiamato *indice*, perché indica quale carattere della stringa vuoi selezionare.
 
 Ma potresti non ottenere ciò che ti aspetti:
 
