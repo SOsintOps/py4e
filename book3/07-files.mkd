@@ -417,7 +417,7 @@ Glossario
 Esercizi
 ---------
 
-**Esercizio 1:** Scrivi un programma che apra il file `mbox-short.txt` e ne stampi il contenuto (riga per riga) tutto in maiuscolo. L'esecuzione del programma avrà questo aspetto:
+**Esercizio 1:** Scrivi un programma che apra il file `mbox-short.txt` e ne stampi il contenuto, una riga alla volta, tutto in maiuscolo. L'output finale dello script dovrà essere come quello mostrato qui sotto:
 
 ~~~~
 python shout.py
