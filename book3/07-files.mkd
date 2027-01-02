@@ -540,7 +540,7 @@ Infine, deve scrivere in un nuovo file, `risultato.txt`, il nome del file analiz
 ### Una possibile soluzione {.unnumbered .unlisted}
 
 ~~~~ {.python}
-fname = input("Nome del file da leggere: ")
+fname = input("Inserisci nome file: ")
 try:
     fhand = open(fname)
 except:
@@ -558,16 +558,16 @@ fout.write("File analizzato: " + fname + "\n")
 fout.write("Parola cercata: " + search_word + "\n")
 fout.write("Righe che la contengono: " + str(found_lines) + "\n")
 fout.close()
-print("Risultato scritto in risultato.txt")
+print("Riepilogo salvato in risultato.txt")
 ~~~~
 
 Se salvi il programma in `conta_righe.py` e lo esegui con `mbox-short.txt` e `Jira`, otterrai:
 
 ~~~~
 $ python conta_righe.py
-Nome del file da leggere: mbox-short.txt
+Inserisci nome file: mbox-short.txt
 Parola da cercare: Jira
-Risultato scritto in risultato.txt
+Riepilogo salvato in risultato.txt
 ~~~~
 
 Il file `risultato.txt` contiene:
@@ -582,7 +582,7 @@ La parola cercata è `jira`, in minuscolo, perché il programma la converte con 
 
 ~~~~
 $ python conta_righe.py
-Nome del file da leggere: manca.txt
+Inserisci nome file: manca.txt
 Il file manca.txt non esiste.
 ~~~~
 

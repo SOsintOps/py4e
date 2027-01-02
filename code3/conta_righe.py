@@ -1,4 +1,4 @@
-fname = input("Nome del file da leggere: ")
+fname = input("Inserisci nome file: ")
 try:
     fhand = open(fname)
 except:
@@ -16,4 +16,4 @@ fout.write("File analizzato: " + fname + "\n")
 fout.write("Parola cercata: " + search_word + "\n")
 fout.write("Righe che la contengono: " + str(found_lines) + "\n")
 fout.close()
-print("Risultato scritto in risultato.txt")
+print("Riepilogo salvato in risultato.txt")
