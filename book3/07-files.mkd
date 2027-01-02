@@ -196,7 +196,7 @@ From: cwen@iupui.edu
 ...
 ~~~~
 
-Man mano che i tuoi programmi di elaborazione dei file diventano più complicati, ti conviene strutturare i cicli di ricerca usando `continue`. L'idea di base del ciclo di ricerca è che cerchi le righe "interessanti" e di fatto salti quelle "non interessanti". E poi, quando troviamo una riga interessante, facciamo qualcosa con quella riga.
+Man mano che i tuoi script diventeranno più complessi, ti suggeriamo di organizzare i cicli di ricerca con l'istruzione `continue`. L'idea di base è cercare ed elaborare solo le righe "interessanti", tralasciando quelle "non interessanti".
 
 Possiamo strutturare il ciclo secondo lo schema in cui si saltano le righe non interessanti, come segue:
 
