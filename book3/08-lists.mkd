@@ -997,7 +997,7 @@ Hai le temperature di una settimana in una lista:
 temperatures = [18, 22, 25, 19, 30, 27, 21]
 ~~~~
 
-Scrivi un programma che metta in una nuova lista le temperature che superano una soglia, ad esempio 23 gradi, e stampi quella lista e quante temperature contiene. Poi calcola la media della settimana con le funzioni `sum` e `len`, come nella sezione "Liste e funzioni", e stampala.
+Scrivi un programma che metta in una nuova lista le temperature che superano una soglia, ad esempio 23 gradi, e stampi quella lista e quante temperature contiene. Poi calcola la media della settimana con le funzioni `sum` e `len`, come nel paragrafo "Liste e funzioni", e stampala.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 

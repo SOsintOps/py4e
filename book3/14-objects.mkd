@@ -385,7 +385,7 @@ Facciamolo assieme
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Alla fine di questo esercizio avrai scritto la tua prima classe, `Book`. Il costruttore imposta il titolo e l'autore, e un metodo tiene il conto di quante volte il libro è stato "letto". Vedrai anche che ogni istanza ha i suoi attributi, come nella sezione "Più istanze".
+Alla fine di questo esercizio avrai scritto la tua prima classe, `Book`. Il costruttore imposta il titolo e l'autore, e un metodo tiene il conto di quante volte il libro è stato "letto". Vedrai anche che ogni istanza ha i suoi attributi, come nel paragrafo "Più istanze".
 
 ### Passaggi {.unnumbered .unlisted}
 
@@ -442,7 +442,7 @@ Prova da solo
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Scrivi una classe `Animal` con un costruttore che imposta l'attributo `name` e con un metodo `sound()` che stampa un verso generico. Poi scrivi una classe `Dog` che estende `Animal` e definisce un suo metodo `sound()`, con lo stesso nome, che stampa l'abbaiare del cane. Crea un'istanza di ciascuna classe e chiama `sound()` su entrambe. Infine stampa il tipo dell'istanza di `Dog` con `type`, come nella sezione "Le classi come tipi".
+Scrivi una classe `Animal` con un costruttore che imposta l'attributo `name` e con un metodo `sound()` che stampa un verso generico. Poi scrivi una classe `Dog` che estende `Animal` e definisce un suo metodo `sound()`, con lo stesso nome, che stampa l'abbaiare del cane. Crea un'istanza di ciascuna classe e chiama `sound()` su entrambe. Infine stampa il tipo dell'istanza di `Dog` con `type`, come nel paragrafo "Le classi come tipi".
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 

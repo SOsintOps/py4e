@@ -615,7 +615,7 @@ Hai una lista di tuple `(name, score)`:
 scores = [('Gaia', 82), ('Marco', 95), ('Marta', 78)]
 ~~~~
 
-Scrivi un programma che ordini i concorrenti dal punteggio più alto al più basso, stampi la classifica e poi il nome del primo classificato. Ricorda che `sort` confronta le tuple a partire dal primo elemento: costruisci una nuova lista di tuple con il punteggio al primo posto, `(score, name)`, come nella sezione "Assegnazione multipla con i dizionari", e ordinala con `reverse=True`.
+Scrivi un programma che ordini i concorrenti dal punteggio più alto al più basso, stampi la classifica e poi il nome del primo classificato. Ricorda che `sort` confronta le tuple a partire dal primo elemento: costruisci una nuova lista di tuple con il punteggio al primo posto, `(score, name)`, come nel paragrafo "Assegnazione multipla con i dizionari", e ordinala con `reverse=True`.
 
 ### Una possibile soluzione {.unnumbered .unlisted}
 

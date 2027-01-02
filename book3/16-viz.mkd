@@ -209,7 +209,7 @@ Visualizzare i dati della posta
 
 A questo punto del libro hai acquisito una discreta familiarità con i file di dati `mbox-short.txt` e `mbox.txt`. Ora è il momento di portare a un livello superiore l'analisi dei dati delle email.
 
-Nel mondo reale a volte devi scaricare i dati della posta dai server. Potrebbe volerci parecchio tempo, e i dati potrebbero essere incoerenti, contenere errori e richiedere molto lavoro di pulizia o di correzione. In questa sezione lavoriamo con l'applicazione più complessa vista finora: scarichiamo quasi un gigabyte di dati e li visualizziamo.
+Nel mondo reale a volte devi scaricare i dati della posta dai server. Potrebbe volerci parecchio tempo, e i dati potrebbero essere incoerenti, contenere errori e richiedere molto lavoro di pulizia o di correzione. In questo paragrafo lavoriamo con l'applicazione più complessa vista finora: scarichiamo quasi un gigabyte di dati e li visualizziamo.
 
 ![Una nuvola di parole della mailing list degli sviluppatori di Sakai](height=3.5in@../images/wordcloud)
 
@@ -332,7 +332,7 @@ Output scritto in gword.js
 Apri gword.htm in un browser per vedere la visualizzazione
 ~~~~
 
-Il programma produce il file `gword.js`, che puoi visualizzare con `gword.htm` per ottenere una *nuvola di parole* (word cloud) simile a quella all'inizio di questa sezione.
+Il programma produce il file `gword.js`, che puoi visualizzare con `gword.htm` per ottenere una *nuvola di parole* (word cloud) simile a quella all'inizio di questo paragrafo.
 
 Una seconda visualizzazione è prodotta da `gline.py`. Il programma calcola la partecipazione via email delle organizzazioni nel corso del tempo.
 
@@ -369,7 +369,7 @@ Alla fine di questo esercizio avrai scritto una versione in miniatura dell'idea 
 
 4.  Costruisci un dizionario `counts` che conta quante volte compare ogni parola, con `counts.get(word, 0) + 1`.
 
-5.  Ordina le parole per frequenza, come nella sezione "Le parole più comuni" del Capitolo 10: costruisci una lista di tuple `(count, word)`, con il conteggio come primo elemento, e ordinala con `sort(reverse=True)`.
+5.  Ordina le parole per frequenza, come nel paragrafo "Le parole più comuni" del Capitolo 10: costruisci una lista di tuple `(count, word)`, con il conteggio come primo elemento, e ordinala con `sort(reverse=True)`.
 
 6.  Stampa il numero totale di parole, il numero di parole distinte e le tre parole più frequenti.
 

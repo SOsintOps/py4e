@@ -121,7 +121,7 @@ Riepilogo dello Structured Query Language
 
 \index{CRUD}
 \index{SQL!CRUD}
-Finora abbiamo usato lo Structured Query Language negli esempi Python e abbiamo visto buona parte delle basi dei comandi SQL. In questa sezione esaminiamo in particolare il linguaggio SQL e diamo una panoramica della sua sintassi.
+Finora abbiamo usato lo Structured Query Language negli esempi Python e abbiamo visto buona parte delle basi dei comandi SQL. In questo paragrafo esaminiamo in particolare il linguaggio SQL e diamo una panoramica della sua sintassi.
 
 Poiché i fornitori di database sono tantissimi, lo Structured Query Language (SQL) è stato standardizzato, così possiamo comunicare in modo portabile con i sistemi di database di fornitori diversi.
 
@@ -180,7 +180,7 @@ Più tabelle e modellazione elementare dei dati
 \index{modello relazionale}
 La vera potenza di un database relazionale si vede quando creiamo più tabelle e le colleghiamo tra loro. Decidere come suddividere i dati dell'applicazione in più tabelle e stabilire le relazioni tra queste si chiama *modellazione dei dati*. Il documento di progetto che mostra le tabelle e le loro relazioni si chiama *modello dei dati*.
 
-La modellazione dei dati è un'abilità piuttosto sofisticata, e in questa sezione introdurremo solo i concetti più elementari della modellazione relazionale dei dati. Per approfondire la modellazione dei dati puoi cominciare da:
+La modellazione dei dati è un'abilità piuttosto sofisticata, e in questo paragrafo introdurremo solo i concetti più elementari della modellazione relazionale dei dati. Per approfondire la modellazione dei dati puoi cominciare da:
 
 <http://en.wikipedia.org/wiki/Relational_model>
 
@@ -593,7 +593,7 @@ Questo esempio mostra tre tabelle e due relazioni *uno-a-molti* che le collegano
 
 <https://en.wikipedia.org/wiki/One-to-many_(data_model)>
 
-Nella prossima sezione vedremo le relazioni molti-a-molti nei modelli dei dati.
+Nel prossimo paragrafo vedremo le relazioni molti-a-molti nei modelli dei dati.
 
 Relazioni molti-a-molti nei database
 ---------------------------------------

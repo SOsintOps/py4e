@@ -348,7 +348,7 @@ Definizioni e usi
 --------------------
 
 \index{definizione di funzione}
-Se mettiamo insieme i frammenti di codice della sezione precedente, il programma completo è questo:
+Se mettiamo insieme i frammenti di codice del paragrafo precedente, il programma completo è questo:
 
 \VerbatimInput{../code3/lyrics.py}
 
