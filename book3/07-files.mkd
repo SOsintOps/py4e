@@ -1,6 +1,6 @@
 
-File
-====
+Lavorare con i file
+===================
 
 \index{file}
 \index{tipo!file}
