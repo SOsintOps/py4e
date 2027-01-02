@@ -245,7 +245,7 @@ Inserisci nome file: mbox-short.txt
 Ci sono 27 righe 'Subject' in mbox-short.txt
 ~~~~
 
-Prima di sbirciare la prossima sezione, dai un'occhiata al programma qui sopra e chiediti: "Cosa potrebbe mai andare storto qui?" oppure: "Cosa potrebbe fare il nostro amichevole utente per far uscire in malo modo il nostro bel programmino con un traceback, facendoci fare una figura non proprio brillante agli occhi dei nostri utenti?"
+Prima di dare una sbirciata al prossimo paragrafo, soffermati un attimo sullo script che hai appena eseguito. Chiediti cosa potrebbe mai andare storto o cosa potrebbe combinare il nostro amato utente per far piantare in malo modo il nostro bel programmino con un traceback e farci fare una figura non esattamente brillante.
 
 Usare `try`, `except` e `open`
 -----------------------------------------------------
