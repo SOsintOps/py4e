@@ -198,7 +198,7 @@ From: cwen@iupui.edu
 
 Man mano che i tuoi script diventeranno più complessi, ti suggeriamo di organizzare i cicli di ricerca con l'istruzione `continue`. L'idea di base è cercare ed elaborare solo le righe "interessanti", tralasciando quelle "non interessanti".
 
-Possiamo strutturare il ciclo secondo lo schema in cui si saltano le righe non interessanti, come segue:
+Ecco come possiamo organizzare il ciclo per saltare le righe non interessanti:
 
 \VerbatimInput{../code3/search3.py}
 
