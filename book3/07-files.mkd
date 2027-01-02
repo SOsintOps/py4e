@@ -138,7 +138,7 @@ Se vedi che il file è di dimensioni molto ridotte rispetto alla memoria princip
 From stephen.marquar
 ~~~~
 
-In questo esempio l'intero contenuto (tutti i 94.626 caratteri) del file `mbox-short.txt` viene letto direttamente nella variabile `inp`. Usiamo lo slicing delle stringhe per stampare i primi 20 caratteri della stringa memorizzata in `inp`.
+In questo caso l'intero contenuto, cioè tutti i 94.626 caratteri del file `mbox-short.txt`, è stato letto e salvato direttamente nella variabile `inp`. Abbiamo usato lo slicing per stampare i primi 20 caratteri della stringa memorizzata in `inp`.
 
 Quando il file viene letto in questo modo, tutti i caratteri, comprese tutte le righe e i caratteri newline, sono un'unica grande stringa nella variabile `inp`. È una buona idea memorizzare l'output di `read` in una variabile, perché ogni chiamata a `read` esaurisce la risorsa:
 
