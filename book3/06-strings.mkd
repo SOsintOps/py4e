@@ -38,7 +38,7 @@ Per la stragrande maggioranza delle persone la prima lettera di `'banana'` è `b
 b
 ~~~~
 
-Quindi `b` è la lettera numero 0 ("zeresima") di `'banana'`, `a` è la lettera numero 1 ("unesima") e `n` è la lettera numero 2 ("duesima").
+Quindi `b` è la lettera numero 0 ("zeresima") di `'banana'`, `a` è la numero 1 ("unesima") e `n` la numero 2 ("duesima").
 
 ![Indici di una stringa](height=0.75in@../images/string)
 
