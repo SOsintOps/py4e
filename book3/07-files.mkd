@@ -275,7 +275,7 @@ Meglio se non ti metti a ridere. Prima o poi i tuoi utenti ci metteranno del lor
 \index{controllo qualità}
 \index{QA}
 
-Il gruppo QA ha il compito di trovare i difetti nei programmi prima che consegniamo il programma agli utenti finali, che magari acquistano il software o ci pagano lo stipendio per scriverlo. Quindi il gruppo QA è il migliore amico del programmatore.
+Il gruppo QA ha il compito di individuare i difetti (bug) di un programma prima che sia fornito agli utenti finali, quelli che compreranno il software o ci pagheranno lo stipendio per scriverlo. Per questo il gruppo QA è il miglior amico-nemico di un programmatore.
 
 \index{istruzione try}
 \index{istruzione!try}
