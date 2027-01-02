@@ -286,7 +286,7 @@ Scrivere un programma
 
 Digitare i comandi nell'interprete Python è un ottimo modo per sperimentare le funzionalità di Python, ma non è quello consigliato per risolvere problemi più complessi.
 
-Quando vogliamo scrivere un programma, usiamo un editor di testo per scrivere le istruzioni Python in un file, solitamente chiamato script. Per convenzione, i file degli script Python hanno nomi che finiscono con `.py`.
+Quando vogliamo scrivere un programma, usiamo un editor di testo^[Abbiamo a disposizione molti editor diversi. Alcuni sono già presenti nel sistema operativo, come Notepad su Windows o TextEdit su macOS (in modalità testo semplice). Insieme a Python di solito si installa anche IDLE, un editor pensato per i programmi Python. Altri si possono scaricare gratuitamente, come Visual Studio Code e Notepad++, o acquistare, come Sublime Text.] per scrivere le istruzioni Python in un file, solitamente chiamato script. Per convenzione, i file degli script Python hanno nomi che finiscono con `.py`.
 
 \index{script}
 

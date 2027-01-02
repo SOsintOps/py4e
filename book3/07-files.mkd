@@ -19,7 +19,7 @@ Nel Capitolo 1, però, abbiamo visto che quando si spegne il computer, tutto ci�
 
 In questo capitolo iniziamo a lavorare con la *memoria secondaria*, sfruttandola per salvare i nostri dati in file creati ad hoc. La memoria secondaria conserva i dati anche quando si spegne il computer. Una volta salvato un file, possiamo anche condividerlo con altri utenti: ad esempio copiandolo su una chiavetta USB, caricandolo su un servizio cloud come OneDrive, Dropbox o OpenCloud, oppure allegandolo a un'email.
 
-Impareremo prima a leggere e scrivere file di testo, come quelli che creiamo con un editor^[Abbiamo a disposizione molti editor diversi. Alcuni sono già presenti nei sistemi operativi che usiamo di solito, come Notepad su Windows. Altri si possono scaricare gratuitamente, come Notepad++ ed Emacs, o acquistare, come Sublime Text.]. Poi, nel Capitolo 15, lavoreremo con i file di database: sono file binari, progettati per essere letti e scritti da un software apposito.
+Impareremo prima a leggere e scrivere file di testo, come quelli che creiamo con un editor. Poi, nel Capitolo 15, lavoreremo con i file di database: sono file binari, progettati per essere letti e scritti da un software apposito.
 
 Aprire i file
 -------------
