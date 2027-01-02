@@ -140,7 +140,7 @@ From stephen.marquar
 
 In questo caso l'intero contenuto, cioè tutti i 94.626 caratteri del file `mbox-short.txt`, è stato letto e salvato direttamente nella variabile `inp`. Abbiamo usato lo slicing per stampare i primi 20 caratteri della stringa memorizzata in `inp`.
 
-Quando il file viene letto in questo modo, tutti i caratteri, comprese tutte le righe e i caratteri newline, sono un'unica grande stringa nella variabile `inp`. È una buona idea memorizzare l'output di `read` in una variabile, perché ogni chiamata a `read` esaurisce la risorsa:
+Quando il file viene letto in questo modo, tutti i suoi caratteri, cioè tutte le righe con i loro newline, entrano a far parte di un'unica grande stringa, contenuta nella variabile `inp`. È una buona idea salvare in una variabile il risultato di `read`, perché ogni chiamata legge il file fino alla fine e la successiva non trova più niente da leggere:
 
 ~~~~ {.python}
 >>> fhand = open('mbox-short.txt')
