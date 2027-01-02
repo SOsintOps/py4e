@@ -479,7 +479,7 @@ Alla fine di questo esercizio avrai scritto uno script in grado di contare il nu
 
 3.  Memorizza nella variabile `fname` il nome del file da leggere, `mbox-short.txt`. Scrivi poi un blocco `try` in cui apri il file con la funzione `open`, e un blocco `except` che, se l'apertura non riesce, stampa un messaggio di errore e termina lo script con `exit()`, come già visto nell'esercizio `search7.py`.
 
-4.  Scegli la parola da cercare, scritta in minuscolo, ad esempio `"java"`, e memorizzala in una variabile `word`.
+4.  Memorizza nella variabile `word` la parola da cercare, ad esempio `"java"`. Scrivila in minuscolo.
 
 5.  Prepara due contatori che partono da zero: `total_lines` e `word_lines`.
 
