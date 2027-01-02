@@ -390,7 +390,7 @@ Glossario
 --------
 
 **Catturare**
-: Impedire che un'eccezione termini un programma usando le istruzioni `try` ed `except`.
+: Utilizzare le istruzioni `try` ed `except` per impedire che un'eccezione interrompa in maniera anomala il funzionamento di uno script.
 \index{catturare}
 
 **Controllo qualità**
