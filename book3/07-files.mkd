@@ -28,7 +28,7 @@ Aprire i file
 \index{funzione open}
 \index{funzione!open}
 
-Quando vogliamo leggere o scrivere un file (ad esempio sul tuo disco rigido), dobbiamo prima *aprire* il file. Aprirlo significa comunicare con il sistema operativo, che sa dove sono memorizzati i dati di ogni file. Quando apri un file, chiedi al sistema operativo di trovare il file in base al nome e di assicurarsi che esista. In questo esempio apriamo il file `mbox.txt`, che dovrebbe essere memorizzato nella stessa cartella in cui ti trovi quando avvii Python. Puoi scaricare questo file da [www.py4e.com/code3/mbox.txt](http://www.py4e.com/code3/mbox.txt).
+Per leggere o scrivere un file dobbiamo prima *aprirlo*. Quando apriamo un file, chiediamo al sistema operativo, che sa dove si trovano i dati di ogni file, di cercarlo in base al nome e di controllare che esista. Facciamo questo esercizio: apriamo il file `mbox.txt`, che avrai già salvato nella stessa cartella da cui avvii Python. Se non lo hai ancora fatto, scaricalo da [www.py4e.com/code3/mbox.txt](http://www.py4e.com/code3/mbox.txt).
 
 ~~~~ {.python}
 >>> fhand = open('mbox.txt')
