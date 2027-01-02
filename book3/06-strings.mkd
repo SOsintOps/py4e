@@ -128,7 +128,7 @@ for char in fruit:
     print(char)
 ~~~~
 
-A ogni passaggio del ciclo, il carattere successivo della stringa viene assegnato alla variabile `char`. Il ciclo continua finché non rimangono più caratteri.
+A ogni iterazione il carattere successivo della stringa viene assegnato alla variabile `char`. Il ciclo termina quando non ci sono più caratteri.
 
 Slice di stringhe
 -------------
