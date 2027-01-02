@@ -613,4 +613,4 @@ Un esempio:
 
 | Fai | Non fare |
 |---|---|
-| `open(fname)` dentro un `try` | `open(fname)` senza `try` |
+| `open(fname)` in un blocco `try`/`except` | `open(fname)` senza `try`/`except` |
