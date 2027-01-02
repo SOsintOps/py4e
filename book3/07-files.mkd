@@ -105,7 +105,7 @@ Y
 3
 ~~~~
 
-Puoi anche vedere che la lunghezza della stringa `X\nY` è di *tre* caratteri, perché il carattere newline è un carattere solo.
+Alla fine dell'esempio precedente abbiamo usato `len`, già vista nel Capitolo 6, per contare i caratteri della stringa `X\nY`. Il risultato è *tre*: la `X`, il newline e la `Y`.
 
 Quindi, quando guardiamo le righe di un file, dobbiamo *immaginare* che alla fine di ogni riga ci sia un carattere speciale invisibile, chiamato newline, che segna la fine della riga.
 
