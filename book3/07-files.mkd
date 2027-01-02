@@ -121,7 +121,7 @@ Anche se l'*handle del file* non ne contiene i dati, possiamo costruire un sempl
 
 In questo ciclo `for` abbiamo usato l'handle del file come se fosse una sequenza di righe: a ogni iterazione, la variabile `line` contiene una riga del file, partendo dalla prima fino all'ultima. Il ciclo conta semplicemente le righe e alla fine ne viene stampato il numero. Tradotto in italiano, il ciclo `for` dice più o meno: "per ogni riga del file rappresentato dall'handle del file, aggiungi 1 alla variabile `count`".
 
-La funzione `open` non legge l'intero file perché il file potrebbe essere molto grande, con molti gigabyte di dati. L'istruzione `open` impiega lo stesso tempo a prescindere dalla dimensione del file. È il ciclo `for` che in realtà fa leggere i dati dal file.
+La funzione `open` non legge l'intero file, perché potrebbe essere molto grande e contenere molti gigabyte di dati. Per questo impiega sempre lo stesso tempo, qualunque sia la dimensione del file. A leggere i dati dal file è in realtà il ciclo `for`.
 
 Quando il file viene letto in questo modo con un ciclo `for`, Python si occupa di suddividere i dati del file in righe separate usando il carattere newline. Python legge ogni riga fino al newline e include il newline come ultimo carattere nella variabile `line` a ogni iterazione del ciclo `for`.
 
