@@ -233,7 +233,7 @@ Farlo è piuttosto semplice, perché basta chiedere il nome del file all'utente 
 
 \VerbatimInput{../code3/search6.py}
 
-Leggiamo il nome del file dall'utente, lo mettiamo in una variabile chiamata `fname` e apriamo quel file. Ora possiamo eseguire il programma più volte su file diversi.
+Dopo aver memorizzato nella variabile `fname` il nome del file inserito dall'utente, apriamo il file e lo analizziamo utilizzando il ciclo `for`. Ora abbiamo la possibilità di eseguire lo script su file differenti senza apportare nessuna modifica:
 
 ~~~~
 python search6.py
