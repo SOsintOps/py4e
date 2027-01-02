@@ -23,7 +23,7 @@ La seconda istruzione seleziona il carattere con indice 1 della variabile `fruit
 
 Il valore tra le parentesi quadre viene chiamato *indice*, perché indica quale carattere della stringa vuoi selezionare.
 
-Ma potresti non ottenere ciò che ti aspetti:
+Il risultato, però, potrebbe non essere quello che ti aspetti:
 
 ~~~~ {.python}
 >>> print(letter)
