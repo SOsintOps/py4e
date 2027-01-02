@@ -107,9 +107,7 @@ Y
 
 Alla fine dell'esempio precedente abbiamo usato `len`, già vista nel Capitolo 6, per contare i caratteri della stringa `X\nY`. Il risultato è *tre*: la `X`, il newline e la `Y`.
 
-Quindi, quando guardiamo le righe di un file, dobbiamo *immaginare* che alla fine di ogni riga ci sia un carattere speciale invisibile, chiamato newline, che segna la fine della riga.
-
-Quindi il carattere newline separa in righe i caratteri del file.
+Quando guardiamo le righe di un file come `mbox.txt`, dobbiamo quindi *immaginare* che ognuna finisca con un newline, anche se sullo schermo non lo vediamo. È questo carattere invisibile a dividere il file in righe.
 
 Leggere i file
 -------------
