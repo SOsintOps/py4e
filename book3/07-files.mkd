@@ -208,7 +208,7 @@ Con il metodo `find` possiamo simulare la ricerca che faremmo con un editor di t
 
 \VerbatimInput{../code3/search4.py}
 
-Il programma produce il seguente output:
+Ecco cosa stampa lo script:
 
 ~~~~
 From stephen.marquard@uct.ac.za Sat Jan  5 09:14:16 2008
