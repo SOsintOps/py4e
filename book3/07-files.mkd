@@ -44,17 +44,17 @@ La funzione `open` non restituisce il testo del file, ma un *handle del file* (f
 
 ![Un handle del file](height=2.0in@../images/handle)
 
-Se il file non esiste, `open` fallirà con un traceback e non otterrai un handle per accedere al contenuto del file:
+Se il file non esiste, `open` non restituisce nessun handle e Python mostra un traceback:
 
 ~~~~ {.python}
->>> fhand = open('stuff.txt')
+>>> fhand = open('robaccia.txt')
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
-    fhand = open('stuff.txt')
-FileNotFoundError: [Errno 2] No such file or directory: 'stuff.txt'
+    fhand = open('robaccia.txt')
+FileNotFoundError: [Errno 2] No such file or directory: 'robaccia.txt'
 ~~~~
 
-Più avanti useremo `try` ed `except` per gestire con più eleganza la situazione in cui tentiamo di aprire un file che non esiste.
+Più avanti useremo `try` ed `except` per gestire gli errori in modo più elegante: in questo capitolo li applicheremo anche a file che non esistono. (Ricordi che nel Capitolo 3 li abbiamo già usati?)
 
 File di testo e righe
 --------------------
