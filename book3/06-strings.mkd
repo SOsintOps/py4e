@@ -149,7 +149,7 @@ Monty
 Python
 ~~~~
 
-L'operatore `[n:m]` restituisce la parte della stringa che va dal carattere numero `n` al carattere numero `m`, compreso il primo ma escluso l'ultimo.
+L'operatore `[n:m]` restituisce la parte della stringa che va dal carattere con indice `n` a quello con indice `m`, comprendendo il primo ma escludendo l'ultimo.
 
 Se ometti il primo indice (prima dei due punti), la slice parte dall'inizio della stringa. Se ometti il secondo indice, la slice arriva fino alla fine della stringa:
 
