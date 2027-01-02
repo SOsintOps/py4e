@@ -380,7 +380,7 @@ Può tornare utile la funzione built-in `repr`. Accetta come argomento un oggett
 
 Questo è estremamente utile per il debug.
 
-Un altro problema che potresti incontrare è che sistemi diversi usano caratteri diversi per indicare la fine di una riga. Alcuni sistemi usano un newline, rappresentato da `\n`. Altri usano un carattere di ritorno carrello, rappresentato da `\r`. Alcuni usano entrambi. Se sposti file tra sistemi diversi, queste incoerenze potrebbero causare problemi.
+C'è un'altra questione da tenere a mente: i vari sistemi operativi possono marcare la fine di una riga con un carattere diverso. Alcuni usano il newline, cioè `\n`. Altri usano il ritorno carrello, cioè `\r`. Altri ancora li usano tutti e due. Se sposti un file da un sistema all'altro, queste differenze possono creare problemi.
 
 \index{carattere di fine riga}
 
