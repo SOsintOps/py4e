@@ -371,7 +371,7 @@ Quando leggi o scrivi in un file, gli spazi bianchi possono darti qualche fastid
 \index{funzione!repr}
 \index{rappresentazione sotto forma di stringa}
 
-La funzione built-in `repr` può aiutare. Accetta come argomento un oggetto qualsiasi e restituisce una rappresentazione dell'oggetto sotto forma di stringa. Per le stringhe, rappresenta i caratteri di spazio bianco usando sequenze con il backslash:
+Può tornare utile la funzione built-in `repr`. Accetta come argomento un oggetto qualsiasi e ne restituisce una rappresentazione sotto forma di stringa. Se l'oggetto è già una stringa, mostra tabulazioni e newline come lettere precedute dal backslash (`\t` e `\n`):
 
 ~~~~ {.python}
 >>> print(repr(s))
