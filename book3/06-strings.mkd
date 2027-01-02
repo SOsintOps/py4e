@@ -107,7 +107,7 @@ Scorrere una stringa con un ciclo
 \index{ciclo!for}
 \index{istruzione!for}
 
-Molti calcoli comportano l'elaborazione di una stringa un carattere alla volta. Spesso partono dall'inizio, selezionano un carattere dopo l'altro, ci fanno qualcosa e proseguono fino alla fine. Questo schema di elaborazione è chiamato *scorrimento* (traversal). Un modo per scrivere uno scorrimento è usare un ciclo `while`:
+Molte operazioni richiedono di elaborare una stringa un carattere alla volta. Spesso si parte dall'inizio, si seleziona un carattere, si esegue un'azione su di esso e si passa al successivo, fino alla fine. Questo schema di elaborazione si chiama *scorrimento* (traversal). Un modo per scriverlo è usare un ciclo `while`:
 
 ~~~~ {.python}
 index = 0
