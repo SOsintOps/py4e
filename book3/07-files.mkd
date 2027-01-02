@@ -284,7 +284,7 @@ Il gruppo QA ha il compito di individuare i difetti (bug) di un programma prima 
 \index{eccezione!IOError}
 \index{IOError}
 
-Quindi, ora che vediamo il difetto nel programma, possiamo correggerlo con eleganza usando la struttura `try`/`except`. Dobbiamo presumere che la chiamata a `open` possa fallire e aggiungere il codice di recupero per quando la `open` fallisce, come segue:
+Ora che abbiamo individuato un difetto dello script, abbiamo modo di correggerlo con eleganza usando la struttura `try`/`except`. Dobbiamo mettere in conto che la chiamata a `open` possa fallire e predisporre del codice che sia in grado di gestire questo caso:
 
 \VerbatimInput{../code3/search7.py}
 
