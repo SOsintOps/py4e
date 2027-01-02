@@ -297,7 +297,7 @@ Ci sono 1797 righe 'Subject' in mbox.txt
 
 python search7.py
 Inserisci nome file: na na boo boo
-Impossibile aprire il file: na na boo boo
+Impossibile aprire il file na na boo boo
 ~~~~
 
 \index{Pythonic}
@@ -455,7 +455,7 @@ Ci sono 1797 righe 'Subject' in mbox.txt
 
 python egg.py
 Inserisci nome file: mistero.txt
-Impossibile aprire il file: mistero.txt
+Impossibile aprire il file mistero.txt
 
 python egg.py
 Inserisci nome file: na na boo boo

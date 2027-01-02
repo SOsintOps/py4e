@@ -6,7 +6,7 @@ if fname == 'na na boo boo':
 try:
     fhand = open(fname)
 except:
-    print('Impossibile aprire il file:', fname)
+    print('Impossibile aprire il file', fname)
     exit()
 count = 0
 for line in fhand:
