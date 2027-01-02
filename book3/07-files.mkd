@@ -399,7 +399,7 @@ Glossario
 \index{QA}
 
 **File di testo**
-: Una sequenza di caratteri memorizzata su un supporto permanente, come un disco rigido.
+: Un file che contiene solo caratteri leggibili (lettere, cifre, spazi e segni di punteggiatura), divisi in righe dal carattere newline. Sono file di testo, ad esempio, gli script Python (`.py`) e il file `mbox.txt`.
 \index{file di testo}
 
 **Newline**
