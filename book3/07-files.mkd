@@ -561,7 +561,7 @@ fout.close()
 print("Riepilogo salvato in risultato.txt")
 ~~~~
 
-Se salvi il programma in `conta_righe.py` e lo esegui con `mbox-short.txt` e `Jira`, otterrai:
+Salva lo script come `conta_righe.py` ed eseguilo una volta, inserendo i seguenti valori: `mbox-short.txt` e `Jira`. Dovresti ottenere questo risultato:
 
 ~~~~
 $ python conta_righe.py
