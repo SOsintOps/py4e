@@ -161,7 +161,7 @@ Se ometti il primo indice, quello prima dei due punti, la slice parte dall'inizi
 'ana'
 ~~~~
 
-Se il primo indice è maggiore o uguale al secondo, il risultato è una *stringa vuota*, rappresentata da due virgolette:
+Fammi passare questa semplificazione: se il primo indice è maggiore o uguale al secondo, ottieni una *stringa vuota*, rappresentata da due virgolette.
 
 \index{virgolette}
 
