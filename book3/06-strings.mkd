@@ -30,7 +30,7 @@ Il risultato, però, potrebbe non essere quello che ti aspetti:
 a
 ~~~~
 
-Per la stragrande maggioranza delle persone la prima lettera di `'banana'` è `b`, non `a`. In Python però l'indice ha uno scostamento di 1 rispetto a quello che ci si aspetterebbe, dato che il conteggio parte dal valore 0.
+Per la stragrande maggioranza delle persone la prima lettera di `'banana'` è `b`, non `a`. In Python però l'indice indica di quanti caratteri ci si sposta dall'inizio della stringa: la prima lettera è proprio all'inizio, quindi il suo indice è 0.
 
 ~~~~ {.python}
 >>> letter = fruit[0]
