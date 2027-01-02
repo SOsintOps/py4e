@@ -436,7 +436,7 @@ Puoi scaricare il file da [it.py4e.com/code3/mbox-short.txt](http://it.py4e.com/
 X-DSPAM-Confidence: 0.8475
 ~~~~
 
-Quando incontri una riga che inizia con `X-DSPAM-Confidence:`, scomponi la riga per estrarre il numero in virgola mobile che contiene. Conta queste righe e poi calcola il totale dei valori di "spam confidence" di queste righe. Quando raggiungi la fine del file, stampa il valore medio di "spam confidence".
+Fai in modo che lo script, quando trova una riga che inizia con `X-DSPAM-Confidence:`, la scomponga per estrarre il numero in virgola mobile che contiene. Conta il numero totale di queste righe e calcola il totale dei loro valori di "spam confidence". Una volta raggiunta la fine del file, stampa la media di questi valori.
 
 ~~~~
 Spam confidence media: 0.750718518519
