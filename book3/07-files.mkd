@@ -321,7 +321,7 @@ Per scrivere in un file, devi aprirlo passando a `open` due parametri: il primo 
 
 Fai attenzione! Se il file esiste già, quando viene aperto in modalità di scrittura, i dati in esso contenuti verranno cancellati e si ripartirà da zero. Se invece non esiste, ne verrà creato uno con quel nome.
 
-Il metodo `write` dell'oggetto handle del file inserisce i dati nel file e restituisce il numero di caratteri scritti. La modalità di scrittura predefinita è quella di testo, per scrivere (e leggere) stringhe.
+Il metodo `write` dell'handle ci dà la possibilità di scrivere una stringa nel file e ci restituisce il numero di caratteri scritti (`24`, nell'esempio qui sotto). Se non indichiamo una modalità diversa, `open` tratterà il file come se fosse un testo: per questo possiamo scrivere (e leggere) stringhe.
 
 ~~~~ {.python}
 >>> line1 = "This here's the wattle,\n"
