@@ -222,7 +222,7 @@ Author: david.horwitz@uct.ac.za
 ...
 ~~~~
 
-Qui usiamo anche la forma contratta dell'istruzione `if`, in cui mettiamo il `continue` sulla stessa riga dell'`if`. Questa forma contratta dell'`if` funziona come se il `continue` fosse sulla riga successiva e indentato.
+In questo script abbiamo usato anche la forma abbreviata dell'istruzione `if`, con `continue` sulla stessa riga. Funziona esattamente come se `continue` fosse nella riga successiva, indentato.
 
 Far scegliere all'utente il nome del file
 -------------------------------------
