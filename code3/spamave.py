@@ -12,4 +12,4 @@ for line in fhand:
     count = count + 1
     total = total + conf
 average = total / count
-print('Average spam confidence:', average)
+print('Confidenza media del filtro antispam:', average)
