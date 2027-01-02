@@ -45,7 +45,7 @@ Quindi `b` è la lettera numero 0 ("zeresima") di `'banana'`, `a` è la numero 1
 \index{indice!che parte da zero}
 \index{zero!come primo indice}
 
-Puoi usare come indice qualsiasi espressione, comprese variabili e operatori, ma il valore dell'indice deve essere un intero. Altrimenti ottieni:
+Come indice puoi usare una qualsiasi espressione, anche con variabili e operatori, purché il risultato sia un valore intero (integer). In caso contrario verrà visualizzato un errore simile al seguente:
 
 \index{indice}
 \index{eccezione!TypeError}
