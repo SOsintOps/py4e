@@ -384,7 +384,7 @@ C'è un'altra questione da tenere a mente: i vari sistemi operativi possono marc
 
 \index{carattere di fine riga}
 
-Per la maggior parte dei sistemi ci sono applicazioni per convertire da un formato all'altro. Puoi trovarle (e leggere altro su questo problema) su [https://www.wikipedia.org/wiki/Newline](https://wikipedia.org/wiki/Newline). Oppure, naturalmente, potresti scriverne una tu.
+Esistono applicazioni per la maggior parte dei sistemi operativi che ti permettono di convertire i file da un formato all'altro. Ne puoi trovare alcune, insieme ad altre informazioni sull'argomento, su [https://www.wikipedia.org/wiki/Newline](https://wikipedia.org/wiki/Newline). Oppure, naturalmente, puoi scrivertene una tu.
 
 Glossario
 --------
