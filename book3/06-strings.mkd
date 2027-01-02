@@ -151,7 +151,7 @@ Python
 
 L'operatore `[n:m]` restituisce la parte della stringa che va dal carattere con indice `n` a quello con indice `m`, comprendendo il primo ma escludendo l'ultimo.
 
-Se ometti il primo indice (prima dei due punti), la slice parte dall'inizio della stringa. Se ometti il secondo indice, la slice arriva fino alla fine della stringa:
+Se ometti il primo indice, quello prima dei due punti, la slice parte dall'inizio della stringa. Se ometti il secondo, arriva fino alla fine:
 
 ~~~~ {.python}
 >>> fruit = 'banana'
