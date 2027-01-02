@@ -373,7 +373,7 @@ Alla fine di questo esercizio avrai scritto una versione in miniatura dell'idea 
 
 6.  Stampa il numero totale di parole, il numero di parole distinte e le tre parole più frequenti.
 
-7.  Esegui il programma con `python parole.py` (su Linux e macOS il comando è di solito `python3 parole.py`).
+7.  Esegui lo script con `python parole.py` (su Linux e macOS il comando è di solito `python3 parole.py`).
 
 ### Lo script finale {.unnumbered .unlisted}
 

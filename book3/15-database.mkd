@@ -927,7 +927,7 @@ Alla fine di questo esercizio avrai creato un piccolo database SQLite con una ta
 
 7.  Elimina tutte le righe con `DELETE FROM Book`, chiama di nuovo `conn.commit()` e chiudi la connessione con `conn.close()`.
 
-8.  Esegui il programma con `python biblioteca.py` (su Linux e macOS il comando è di solito `python3 biblioteca.py`).
+8.  Esegui lo script con `python biblioteca.py` (su Linux e macOS il comando è di solito `python3 biblioteca.py`).
 
 ### Lo script finale {.unnumbered .unlisted}
 

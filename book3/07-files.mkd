@@ -485,9 +485,9 @@ Alla fine di questo esercizio avrai scritto uno script in grado di contare il nu
 
 6.  Leggi il file riga per riga utilizzando un ciclo `for` e, a ogni passaggio, aumenta di 1 la variabile `total_lines`. Converti la riga in minuscolo utilizzando `lower()` e controlla con l'operatore `in` se la stringa contiene la parola che stai cercando. In questo caso, aumenta di 1 anche `word_lines`. Riducendo tutto in minuscolo, riuscirai a contare anche le righe in cui la parola è scritta con una o più lettere maiuscole.
 
-7.  Al termine del ciclo, stampa il valore dei due contatori, ciascuno preceduto da un'etichetta che spieghi che cosa indica, ad esempio `"Righe totali:"`.
+7.  Al termine del ciclo, stampa il valore dei due contatori, ciascuno preceduto da un'etichetta che spieghi cosa indica, ad esempio `"Righe totali:"`.
 
-8.  Esegui il programma con `python cerca_parola.py` (su Linux e macOS il comando è di solito `python3 cerca_parola.py`).
+8.  Esegui lo script con `python cerca_parola.py` (su Linux e macOS il comando è di solito `python3 cerca_parola.py`).
 
 ### Lo script finale {.unnumbered .unlisted}
 

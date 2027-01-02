@@ -735,7 +735,7 @@ Alla fine di questo esercizio avrai scritto una funzione produttiva che converte
 
 5.  Passa quella temperatura alla tua funzione e stampa sia il valore in Celsius sia quello in Fahrenheit.
 
-6.  Esegui il programma con `python temperatura.py` (su Linux e macOS il comando è di solito `python3 temperatura.py`) un paio di volte.
+6.  Esegui lo script con `python temperatura.py` (su Linux e macOS il comando è di solito `python3 temperatura.py`) un paio di volte.
 
 ### Lo script finale {.unnumbered .unlisted}
 

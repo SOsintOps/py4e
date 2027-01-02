@@ -625,11 +625,11 @@ Alla fine di questo esercizio avrai scritto il tuo primo programma, che stampa t
 
 2.  Scrivi tre istruzioni `print`, una per riga, che stampino il tuo nome, il tuo passatempo preferito e perché stai imparando Python. Ricordati di mettere il testo tra virgolette.
 
-3.  Esegui il programma con `python biglietto.py` (su Linux e macOS il comando è di solito `python3 biglietto.py`) e controlla che stampi le tre righe.
+3.  Esegui lo script con `python biglietto.py` (su Linux e macOS il comando è di solito `python3 biglietto.py`) e controlla che stampi le tre righe.
 
-4.  Ora togli di proposito la virgoletta di chiusura da una delle tre righe ed esegui di nuovo il programma. Leggi con calma il `SyntaxError` che Python mostra: dice dove si trova il problema?
+4.  Ora togli di proposito la virgoletta di chiusura da una delle tre righe ed esegui di nuovo lo script. Leggi con calma il `SyntaxError` che Python mostra: dice dove si trova il problema?
 
-5.  Rimetti la virgoletta al suo posto ed esegui di nuovo il programma: deve tornare a funzionare come al passaggio 3.
+5.  Rimetti la virgoletta al suo posto ed esegui di nuovo lo script: deve tornare a funzionare come al passaggio 3.
 
 Ad esempio, se al passaggio 4 togli la virgoletta di chiusura dalla seconda riga, Python mostra:
 

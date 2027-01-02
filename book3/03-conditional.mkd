@@ -597,11 +597,11 @@ Alla fine di questo esercizio avrai scritto un programma che assegna un giudizio
 
 4.  Stampa il giudizio.
 
-5.  Esegui il programma con `python giudizio.py` (su Linux e macOS il comando è di solito `python3 giudizio.py`) e inserisci `28`. Poi eseguilo di nuovo e, al posto di un numero, digita `abc`: cosa succede?
+5.  Esegui lo script con `python giudizio.py` (su Linux e macOS il comando è di solito `python3 giudizio.py`) e inserisci `28`. Poi eseguilo di nuovo e, al posto di un numero, digita `abc`: cosa succede?
 
 6.  Metti le istruzioni dei passaggi 2-4 dentro un blocco `try`, con l'indentazione, e aggiungi un blocco `except` che stampi un messaggio gentile al posto del traceback.
 
-7.  Esegui di nuovo il programma e digita `abc`: ora stampa il tuo messaggio.
+7.  Esegui di nuovo lo script e digita `abc`: ora stampa il tuo messaggio.
 
 Al passaggio 5, quando digiti `abc`, Python mostrerà:
 

@@ -958,7 +958,7 @@ Alla fine di questo esercizio avrai scritto un programma che gestisce una lista 
 
 6.  Stampa il numero di articoli con `len`.
 
-7.  Esegui il programma con `python spesa.py` (su Linux e macOS il comando è di solito `python3 spesa.py`).
+7.  Esegui lo script con `python spesa.py` (su Linux e macOS il comando è di solito `python3 spesa.py`).
 
 ### Lo script finale {.unnumbered .unlisted}
 

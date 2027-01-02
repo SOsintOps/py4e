@@ -418,7 +418,7 @@ Alla fine di questo esercizio avrai scritto un ciclo `while` che conta quanti nu
 
 7.  Dopo il ciclo, stampa quanti numeri positivi sono stati inseriti.
 
-8.  Esegui il programma con `python conta_positivi.py` (su Linux e macOS il comando è di solito `python3 conta_positivi.py`).
+8.  Esegui lo script con `python conta_positivi.py` (su Linux e macOS il comando è di solito `python3 conta_positivi.py`).
 
 ### Lo script finale {.unnumbered .unlisted}
 

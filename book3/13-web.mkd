@@ -311,7 +311,7 @@ Alla fine di questo esercizio avrai scritto un programma che analizza una rubric
 
 6.  Scorri la lista con un ciclo `for`. Per ogni contatto prendi il testo del nome con `find('nome').text` e quello del telefono con `find('telefono').text`, poi stampali.
 
-7.  Esegui il programma con `python rubrica.py` (su Linux e macOS il comando è di solito `python3 rubrica.py`).
+7.  Esegui lo script con `python rubrica.py` (su Linux e macOS il comando è di solito `python3 rubrica.py`).
 
 ### Lo script finale {.unnumbered .unlisted}
 

@@ -577,7 +577,7 @@ Alla fine di questo esercizio avrai scritto una funzione che restituisce due val
 
 6.  Chiama di nuovo la funzione, questa volta senza assegnare il risultato a due variabili, e stampa la tupla intera.
 
-7.  Esegui il programma con `python voti.py` (su Linux e macOS il comando è di solito `python3 voti.py`).
+7.  Esegui lo script con `python voti.py` (su Linux e macOS il comando è di solito `python3 voti.py`).
 
 ### Lo script finale {.unnumbered .unlisted}
 

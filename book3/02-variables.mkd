@@ -721,7 +721,7 @@ Alla fine di questo esercizio avrai scritto un programma che chiede all'utente i
 
 6.  Stampa un saluto e poi l'anno, unendo testo e valori con l'operatore `+`. Per unire un numero a una stringa devi prima trasformare il numero in una stringa con la funzione `str()`: ad esempio `str(2097)` restituisce la stringa `'2097'`. Vedremo meglio la funzione `str()` nel Capitolo 4.
 
-7.  Esegui il programma con `python secolo.py` (su Linux e macOS il comando è di solito `python3 secolo.py`) e rispondi alle due domande.
+7.  Esegui lo script con `python secolo.py` (su Linux e macOS il comando è di solito `python3 secolo.py`) e rispondi alle due domande.
 
 ### Lo script finale {.unnumbered .unlisted}
 
