@@ -93,7 +93,7 @@ Si verifica un `IndexError` perché in `'banana'` nessuna lettera ha indice 6. L
 a
 ~~~~
 
-In alternativa, puoi usare indici negativi, che contano all'indietro dalla fine della stringa. L'espressione `fruit[-1]` restituisce l'ultima lettera, `fruit[-2]` la penultima, e così via.
+In alternativa puoi usare gli indici negativi, che contano a ritroso a partire dalla fine della stringa: `fruit[-1]` seleziona l'ultima lettera, `fruit[-2]` la penultima e così via.
 
 \index{indice!negativo}
 \index{indice negativo}
