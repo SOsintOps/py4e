@@ -229,7 +229,7 @@ Far scegliere all'utente il nome del file
 
 Di certo nessuno di noi vuole dover mettere mano al codice che abbiamo appena scritto ogni volta che dobbiamo operare su un file differente. È decisamente più pratico chiedere all'utente di fornire il nome del file a ogni esecuzione. In questo modo può utilizzare il nostro programma su file diversi senza modificare ogni volta il codice.
 
-Farlo è piuttosto semplice: leggiamo il nome del file dall'utente usando `input`, come segue:
+Farlo è piuttosto semplice, perché basta chiedere il nome del file all'utente con `input`:
 
 \VerbatimInput{../code3/search6.py}
 
