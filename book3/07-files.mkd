@@ -473,7 +473,7 @@ Alla fine di questo esercizio avrai scritto uno script in grado di contare il nu
 
 ### Passaggi {.unnumbered .unlisted}
 
-1.  Scarica il file `mbox-short.txt` da [it.py4e.com/code3/mbox-short.txt](http://it.py4e.com/code3/mbox-short.txt) e salvalo nella cartella in cui scriverai il programma.
+1.  Scarica il file `mbox-short.txt` da [it.py4e.com/code3/mbox-short.txt](http://it.py4e.com/code3/mbox-short.txt) e salvalo nella cartella in cui creerai lo script.
 
 2.  Crea un file chiamato `cerca_parola.py`.
 
