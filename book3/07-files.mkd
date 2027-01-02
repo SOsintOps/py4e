@@ -511,7 +511,7 @@ print("Righe totali:", total_lines)
 print("Righe che contengono '" + word + "':", word_lines)
 ~~~~
 
-Quando lo esegui, otterrai:
+Quando esegui lo script, dovresti ottenere il seguente risultato:
 
 ~~~~
 $ python cerca_parola.py
