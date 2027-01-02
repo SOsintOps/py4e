@@ -469,7 +469,7 @@ Facciamolo assieme
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Alla fine di questo esercizio avrai scritto uno script in grado di contare il numero di righe di un file di testo che contengono una certa parola. Utilizzeremo `try` ed `except` per evitare che lo script si fermi mostrando un traceback se il file indicato non esiste, un ciclo `for` per leggere il file riga per riga e infine l'operatore `in` per cercare la stringa di interesse.
+Alla fine di questo esercizio avrai scritto uno script in grado di contare il numero di righe di un file di testo che contengono una certa parola. Utilizzeremo `try` ed `except` per evitare che lo script si fermi mostrando un traceback se il file specificato non esiste, un ciclo `for` per leggere il file riga per riga e infine l'operatore `in` per cercare la stringa di interesse.
 
 ### Passaggi {.unnumbered .unlisted}
 
