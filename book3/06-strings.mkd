@@ -173,7 +173,7 @@ Fammi passare questa semplificazione: se il primo indice è maggiore o uguale al
 
 Una stringa vuota non contiene caratteri e ha lunghezza 0, ma per il resto è una stringa come tutte le altre.
 
-**Esercizio 2:** Dato che `fruit` è una stringa, cosa significa `fruit[:]`?
+**Esercizio 2:** Se `fruit` è una stringa, cosa restituisce `fruit[:]`?
 
 \index{copia!slice}
 \index{slice!copia}
