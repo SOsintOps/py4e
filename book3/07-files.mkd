@@ -598,8 +598,10 @@ Scrivere Python nel modo giusto
 |   blocco `try`/`except`, in modo da  |   codice, se il programma deve       |
 |   poter gestire il caso in cui il    |   leggere file diversi.              |
 |   file non venga trovato.            | - Dare per scontato che i dati       |
-| - Chiudi con `close()` i file che    |   abbiano sempre il formato che ti   |
-|   hai aperto in scrittura.           |   aspetti.                           |
+| - Chiudi sempre con il metodo        |   abbiano sempre il formato che ti   |
+|   `close` i file che hai aperto in   |   aspetti.                           |
+|   scrittura, in modo da non perdere  |                                      |
+|   gli ultimi dati.                   |                                      |
 | - Controlla il formato dei dati      |                                      |
 |   prima di usarli: punto o virgola   |                                      |
 |   nei numeri, giorno/mese o          |                                      |
