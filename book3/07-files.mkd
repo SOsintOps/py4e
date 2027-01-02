@@ -72,11 +72,11 @@ Details: http://source.sakaiproject.org/viewsvn/?view=rev&rev=39772
 ...
 ~~~~
 
-L'intero file delle interazioni di posta è disponibile su:
+Continuiamo a usare il file che abbiamo scaricato per l'esercizio precedente:
 
 [www.py4e.com/code3/mbox.txt](http://www.py4e.com/code3/mbox.txt)
 
-e una versione ridotta del file è disponibile su:
+Avremo modo di usarne anche una versione ridotta, più comoda per i nostri esercizi. Scaricala dal link qui sotto e salvala nella stessa cartella:
 
 [www.py4e.com/code3/mbox-short.txt](http://www.py4e.com/code3/mbox-short.txt)
 
