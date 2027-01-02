@@ -594,13 +594,13 @@ Scrivere Python nel modo giusto
 +--------------------------------------+--------------------------------------+
 | Fai                                  | Non fare                             |
 +======================================+======================================+
-| - Utilizza la funzione `open` in un  | - Scrivere il nome del file nel      |
-|   blocco `try`/`except`, in modo da  |   codice, se il programma deve       |
-|   poter gestire il caso in cui il    |   leggere file diversi.              |
-|   file non venga trovato.            | - Dare per scontato che i dati       |
-| - Chiudi sempre con il metodo        |   abbiano sempre il formato che ti   |
-|   `close` i file che hai aperto in   |   aspetti.                           |
-|   scrittura, in modo da non perdere  |                                      |
+| - Utilizza la funzione `open` in un  | - Scrivere il nome del file          |
+|   blocco `try`/`except`, in modo da  |   direttamente nel codice dello      |
+|   poter gestire il caso in cui il    |   script, se questo deve essere      |
+|   file non venga trovato.            |   riutilizzato per più file.         |
+| - Chiudi sempre con il metodo        | - Dare per scontato che i dati       |
+|   `close` i file che hai aperto in   |   abbiano sempre il formato che ti   |
+|   scrittura, in modo da non perdere  |   aspetti.                           |
 |   gli ultimi dati.                   |                                      |
 | - Verifica sempre il formato dei     |                                      |
 |   dati in ingresso: se i numeri      |                                      |
