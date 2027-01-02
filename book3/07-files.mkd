@@ -321,12 +321,12 @@ Per scrivere in un file, devi aprirlo passando a `open` due parametri: il primo 
 
 Fai attenzione! Se il file esiste già, quando viene aperto in modalità di scrittura, i dati in esso contenuti verranno cancellati e si ripartirà da zero. Se invece non esiste, ne verrà creato uno con quel nome.
 
-Il metodo `write` dell'handle ci dà la possibilità di scrivere una stringa nel file e ci restituisce il numero di caratteri scritti (`24`, nell'esempio qui sotto). Se non indichiamo una modalità diversa, `open` tratterà il file come se fosse un testo: per questo possiamo scrivere (e leggere) stringhe.
+Il metodo `write` dell'handle ci dà la possibilità di scrivere una stringa nel file e ci restituisce il numero di caratteri scritti (`23`, nell'esempio qui sotto). Se non indichiamo una modalità diversa, `open` tratterà il file come se fosse un testo: per questo possiamo scrivere (e leggere) stringhe.
 
 ~~~~ {.python}
->>> line1 = "This here's the wattle,\n"
+>>> line1 = "Questa qui è l'acacia,\n"
 >>> fout.write(line1)
-24
+23
 ~~~~
 
 \index{newline}
@@ -336,9 +336,9 @@ Ricorda che, se devi aggiungere del testo, finché il file resta aperto l'handle
 Quando scriviamo in un file, dobbiamo gestire noi la fine di ogni riga, inserendo il carattere newline nel punto in cui vogliamo andare a capo. L'istruzione `print` lo aggiunge automaticamente alla fine del testo, il metodo `write` no.
 
 ~~~~ {.python}
->>> line2 = 'the emblem of our land.\n'
+>>> line2 = "l'emblema della nostra terra.\n"
 >>> fout.write(line2)
-24
+30
 ~~~~
 
 Quando hai finito di scrivere, devi chiudere il file per assicurarti che l'ultima parte dei dati sia scritta fisicamente sul disco, così che non vada persa se manca l'alimentazione.
