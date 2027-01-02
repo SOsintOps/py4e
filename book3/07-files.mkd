@@ -347,7 +347,7 @@ Quando hai finito di scrivere, devi chiudere il file con il metodo `close`: in q
 >>> fout.close()
 ~~~~
 
-Potremmo chiudere anche i file che apriamo in lettura, ma possiamo essere un po' trasandati se apriamo solo pochi file, dato che Python si assicura che tutti i file aperti vengano chiusi quando il programma termina. Quando scriviamo dei file, vogliamo chiuderli in modo esplicito per non lasciare nulla al caso.
+Potremmo chiudere anche i file aperti in lettura. Se però sono pochi, possiamo lasciar correre: alla fine del programma ci pensa Python a chiudere quelli rimasti aperti. Con i file aperti in scrittura, invece, è meglio non lasciare nulla al caso e chiuderli sempre noi.
 
 \index{metodo close}
 \index{metodo!close}
