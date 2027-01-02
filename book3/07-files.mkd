@@ -256,11 +256,11 @@ E se il nostro utente avesse digitato qualcosa che non è un nome di file?
 
 ~~~~
 python search6.py
-Inserisci nome file: missing.txt
+Inserisci nome file: manca.txt
 Traceback (most recent call last):
   File "search6.py", line 2, in <module>
     fhand = open(fname)
-FileNotFoundError: [Errno 2] No such file or directory: 'missing.txt'
+FileNotFoundError: [Errno 2] No such file or directory: 'manca.txt'
 
 python search6.py
 Inserisci nome file: na na boo boo
