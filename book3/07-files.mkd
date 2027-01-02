@@ -150,7 +150,7 @@ Quando il file viene letto in questo modo, tutti i suoi caratteri, cioè tutte l
 0
 ~~~~
 
-Ricorda che il metodo `read` va usato solo se i dati del file entrano comodamente nella memoria principale del tuo computer. Se il file è troppo grande per entrare nella memoria principale, dovresti scrivere il programma in modo che legga il file a pezzi usando un ciclo `for` o `while`.
+Ricorda che il metodo `read` andrebbe usato solo se sei sicuro che i dati del file possano entrare comodamente nella memoria principale del tuo computer. Se ritieni che il file sia troppo grande, è meglio scrivere lo script in modo che lo legga un pezzo alla volta, utilizzando un ciclo `for` o `while`.
 
 Cercare in un file
 ------------------------
