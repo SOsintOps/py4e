@@ -519,7 +519,9 @@ Righe totali: 1910
 Righe che contengono 'java': 83
 ~~~~
 
-Quasi tutte queste righe sono percorsi di file del codice sorgente Java, citati nei messaggi. Se `mbox-short.txt` non è nella stessa cartella del programma, `open` fallisce e il programma stampa soltanto:
+Le righe trovate indicano file e cartelle contenenti codice Java, citati nei messaggi di posta.
+
+Se `mbox-short.txt` non si trova nella stessa cartella dello script, `open` non riuscirà ad aprirlo e verrà stampato un messaggio di errore simile al seguente:
 
 ~~~~
 $ python cerca_parola.py
