@@ -130,7 +130,7 @@ while True:
 
     if not text.startswith("From "):
         print(text)
-        print("Did not find From ")
+        print("Non ho trovato la riga From")
         fail = fail + 1
         if fail > 5 : break
         continue
