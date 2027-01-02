@@ -311,7 +311,7 @@ Scrivere in un file
 
 \index{file!scrittura}
 
-Per scrivere in un file, devi aprirlo indicando la modalità `'w'` come secondo parametro:
+Per scrivere in un file, devi aprirlo passando a `open` due parametri: il primo è il nome del file, il secondo è la modalità `'w'`:
 
 ~~~~ {.python}
 >>> fout = open('output.txt', 'w')
