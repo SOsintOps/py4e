@@ -10,7 +10,7 @@ Una stringa è una sequenza
 \index{operatore parentesi quadre}
 \index{operatore!parentesi quadre}
 
-Una stringa è una *sequenza* di caratteri. Puoi accedere ai caratteri uno alla volta con l'operatore parentesi quadre:
+Una stringa è una *sequenza* di caratteri. In Python puoi effettuare tantissime operazioni sui caratteri che la compongono. Ad esempio, puoi selezionare i singoli caratteri utilizzando l'operatore parentesi quadre. Prendi queste due istruzioni:
 
 ~~~~ {.python}
 >>> fruit = 'banana'
