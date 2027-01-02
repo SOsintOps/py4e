@@ -462,7 +462,7 @@ Inserisci nome file: na na boo boo
 GNE GNE GNE - Ci sei cascato!
 ~~~~
 
-Non ti stiamo incoraggiando a mettere Easter egg nei tuoi programmi; questo è solo un esercizio.
+Non ti stiamo invitando a nascondere Easter egg nei tuoi script: è solo un esercizio. Niente esclude, però, che ne abbiamo nascosto qualcuno anche in questo libro.
 
 Facciamolo assieme
 ------------------
