@@ -331,7 +331,7 @@ Il metodo `write` dell'handle ci dà la possibilità di scrivere una stringa nel
 
 \index{newline}
 
-Di nuovo, l'oggetto file tiene traccia del punto in cui si trova, quindi se chiami ancora `write`, aggiunge i nuovi dati alla fine.
+Ricorda che, se devi aggiungere del testo, finché il file resta aperto l'handle sa a che punto è arrivato. Se chiami di nuovo `write`, i dati che vuoi inserire non sovrascriveranno quelli già presenti, ma verranno accodati.
 
 Dobbiamo assicurarci di gestire la fine di ogni riga mentre scriviamo nel file, inserendo in modo esplicito il carattere newline quando vogliamo terminare una riga. L'istruzione `print` aggiunge automaticamente un newline in coda, ma il metodo `write` non aggiunge il newline automaticamente.
 
