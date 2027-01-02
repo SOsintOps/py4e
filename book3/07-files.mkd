@@ -469,7 +469,7 @@ Facciamolo assieme
 
 ### Obiettivo {.unnumbered .unlisted}
 
-Alla fine di questo esercizio avrai scritto un programma che apre un file di testo con `try` ed `except`, così non si ferma con un traceback se il file non c'è. Il programma legge il file riga per riga e conta quante righe contengono una certa parola, con l'operatore `in` che hai visto per le stringhe nel Capitolo 6.
+Alla fine di questo esercizio avrai scritto uno script in grado di contare il numero di righe di un file di testo che contengono una certa parola. Utilizzeremo `try` ed `except` per evitare che lo script si fermi mostrando un traceback se il file indicato non esiste, un ciclo `for` per leggere il file riga per riga e infine l'operatore `in` per cercare la stringa di interesse.
 
 ### Passaggi {.unnumbered .unlisted}
 
