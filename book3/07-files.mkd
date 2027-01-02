@@ -127,7 +127,7 @@ Quando un file viene letto in questo modo, cioè con un ciclo `for`, Python si o
 
 Poiché i dati vengono letti una riga alla volta, il ciclo `for` può leggere e contare in modo efficiente le righe di file molto grandi senza saturare la memoria principale. Lo script che abbiamo appena visto può contare le righe di un file di qualsiasi dimensione usando pochissima memoria, perché ogni riga viene letta, contata e poi scartata.
 
-Se sai che il file è relativamente piccolo rispetto alla dimensione della tua memoria principale, puoi leggere l'intero file in un'unica stringa usando il metodo `read` sull'handle del file.
+Se vedi che il file è di dimensioni molto ridotte rispetto alla memoria principale del tuo computer, puoi leggerlo tutto in un'unica stringa usando il metodo `read` sull'handle del file:
 
 ~~~~ {.python}
 >>> fhand = open('mbox-short.txt')
